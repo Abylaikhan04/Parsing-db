@@ -1,11 +1,3 @@
--- STEP 2/3: Almaty — restaurant↔dish links (INSERT restaurant_dishes)
--- Source: Google Places + restaurant websites
--- UTC generated_at: 2025-12-29 06:29:28
-
-SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
-START TRANSACTION;
-SET time_zone = "+00:00";
-/*!40101 SET NAMES utf8mb4 */;
-INSERT INTO `restaurant_dishes` (`id`,`restaurant_id`,`dish_id`) VALUES
--- no links
-COMMIT;
+version https://git-lfs.github.com/spec/v1
+oid sha256:e36fe67444cf67fdc7d453d924a2ed611a6836278c48b46f69fac52139ea3bc1
+size 383

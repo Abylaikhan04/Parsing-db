@@ -1,18 +1,3 @@
--- Set real image URL for known restaurants where placeholder was used
-START TRANSACTION;
-
--- Update restaurants that currently have the placeholder URL
-UPDATE `restaurants`
-SET `image_url` = 'https://www.cosmorelax.ru/upload/medialibrary/c4e/c4e755b7d3b8b9e9b0f9f9d2ec104227.jpg'
-WHERE `image_url` = 'https://www.cosmorelax.ru/upload/medialibrary/c4e/...'
-   OR `id` IN (1,42);
-
--- Update restaurant_images entries that used the placeholder
-UPDATE `restaurant_images`
-SET `url` = 'https://www.cosmorelax.ru/upload/medialibrary/c4e/c4e755b7d3b8b9e9b0f9f9d2ec104227.jpg'
-WHERE `url` = 'https://www.cosmorelax.ru/upload/medialibrary/c4e/...'
-   OR `restaurant_id` IN (1,42);
-
-COMMIT;
-
--- Note: review affected rows before applying on production. Backup recommended.
+version https://git-lfs.github.com/spec/v1
+oid sha256:52c6db3ca909435e0d946199e588055799a3f9c3a9a39e7198b332650129e3ec
+size 782

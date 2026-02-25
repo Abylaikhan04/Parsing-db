@@ -1,14 +1,3 @@
--- =====================================================
--- ШАГ 1: УДАЛЕНИЕ ТОЛЬКО ИНТЕГРАЦИЙ АЛМАТЫ
--- Шымкент остаётся!
--- =====================================================
-
--- Удаляем только интеграции Алматы
-DELETE FROM `restaurant_dishes` WHERE `city` = 'Almaty';
-
--- Проверка (должны остаться только Shymkent)
-SELECT 
-    `city`,
-    COUNT(*) as 'Количество интеграций'
-FROM `restaurant_dishes`
-GROUP BY `city`;
+version https://git-lfs.github.com/spec/v1
+oid sha256:3b9599ead567d4aebcfe759e21739aae2b8d0321a902f02efc08d83a5d50f018
+size 561

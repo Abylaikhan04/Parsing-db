@@ -1,5 +1,3 @@
--- ТЕСТОВЫЕ РЕСТОРАНЫ ШЫМКЕНТ (5 шт.)
--- Сгенерировано: 2026-01-07 12:21:44
-
-INSERT INTO restaurants (id, name, address, phone, rating, latitude, longitude, two_gis_id, created_at) VALUES (51, 'Burger King Hyper House', 'ул. ​Дулати, 202', NULL, 8.0, 42.34594627, 69.61372331, NULL, NOW());
-INSERT INTO restaurants (id, name, address, phone, rating, latitude, longitude, two_gis_id, created_at) VALUES (52, 'Coffee BOOM Желтоксан', 'ул.Желтоксан 17а', NULL, 8.2, 42.324754, 69.596866, '70000001039282973', NOW());
+version https://git-lfs.github.com/spec/v1
+oid sha256:28c3e675baba1b11a41b7806e4ee594765e6ee7c01113d813ec03efa860605de
+size 589

@@ -1,33 +1,3 @@
--- =========================================
--- СОЗДАНИЕ ТАБЛИЦЫ ПОЛЬЗОВАТЕЛЕЙ
--- =========================================
-
-CREATE TABLE IF NOT EXISTS `users` (
-  `id` INT(11) NOT NULL AUTO_INCREMENT,
-  `email` VARCHAR(255) NOT NULL UNIQUE,
-  `password` VARCHAR(255) NOT NULL,
-  `name` VARCHAR(255) NOT NULL,
-  `phone` VARCHAR(100) DEFAULT NULL,
-  `type` ENUM('business', 'regular') NOT NULL DEFAULT 'regular',
-  `restaurant_id` INT(11) DEFAULT NULL,
-  `created_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
-  `updated_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
-  PRIMARY KEY (`id`),
-  KEY `idx_email` (`email`),
-  KEY `idx_restaurant_id` (`restaurant_id`),
-  CONSTRAINT `fk_users_restaurant` FOREIGN KEY (`restaurant_id`) REFERENCES `restaurants` (`id`) ON DELETE SET NULL
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-
--- =========================================
--- ГОТОВО! ✅
--- =========================================
--- Таблица users создана со следующими полями:
--- - id: уникальный идентификатор
--- - email: email пользователя (уникальный)
--- - password: хешированный пароль
--- - name: имя пользователя
--- - phone: телефон (опционально)
--- - type: тип пользователя (business или regular)
--- - restaurant_id: связь с рестораном (для business)
--- - created_at: дата создания
--- - updated_at: дата обновления
+version https://git-lfs.github.com/spec/v1
+oid sha256:8f91a9636b3d15537cd8a4d948d79a0b5b568ede2ddde64b06dc243c5a56984e
+size 1637

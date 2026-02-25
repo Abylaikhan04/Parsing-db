@@ -1,7 +1,3 @@
-{
-    "config": {
-        "allow-plugins": {
-            "plesk/composer-command-info": true
-        }
-    }
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:6ec147479e31b34f2bece3f99f607a3911f515bb6014cd1822ecf9100c09521d
+size 111

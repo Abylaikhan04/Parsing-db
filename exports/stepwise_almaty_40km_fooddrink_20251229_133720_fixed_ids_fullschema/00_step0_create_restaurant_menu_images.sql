@@ -1,22 +1,3 @@
--- STEP 0/3 (optional): create restaurant_menu_images table
--- Source: Google Places + restaurant websites
--- UTC generated_at: 2025-12-29 08:37:27
-
-SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
-START TRANSACTION;
-SET time_zone = "+00:00";
-/*!40101 SET NAMES utf8mb4 */;
--- Stores Places photo references (img_url = photo resource name).
--- OCR is local (no 3rd-party OCR API).
-
-CREATE TABLE IF NOT EXISTS `restaurant_menu_images` (
-  `id` int(11) NOT NULL AUTO_INCREMENT,
-  `restaurant_id` int(11) NOT NULL,
-  `img_url` varchar(2048) NOT NULL,
-  `source` varchar(32) DEFAULT 'google_places',
-  `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
-  `ocr_text` longtext DEFAULT NULL,
-  PRIMARY KEY (`id`),
-  KEY `idx_restaurant_menu_images_restaurant_id` (`restaurant_id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
-COMMIT;
+version https://git-lfs.github.com/spec/v1
+oid sha256:075735382410ef6ea9ca181a525d0e38fae86a1cfda3205b4e4283f626e91819
+size 873

@@ -1,10 +1,3 @@
--- STEP 2/3: Алматы — рестораны с РЕАЛЬНЫМ меню (UPDATE restaurants)
--- Source: Google Places + restaurant websites
--- UTC generated_at: 2025-12-29 05:39:50
-
-SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
-START TRANSACTION;
-SET time_zone = "+00:00";
-/*!40101 SET NAMES utf8mb4 */;
--- no updates
-COMMIT;
+version https://git-lfs.github.com/spec/v1
+oid sha256:c6f87956eaff263d8978fd4374d518b8cc2c6b45cb750d3b3bedf0807551ae3e
+size 336

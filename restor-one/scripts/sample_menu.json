@@ -1,7 +1,3 @@
-{
-  "items": [
-    {"name": "Борщ", "price": 350, "currency": "RUB", "weight": "300g", "available": true},
-    {"name": "Цезарь", "price": 490, "currency": "RUB", "weight": "250g", "available": true},
-    {"name": "Американо", "price": 180, "currency": "RUB", "weight": "200ml", "available": true}
-  ]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:3399ad880a9cd421070d1841cac8ee005eed73f1441be419368d41cd872d5a23
+size 330

@@ -1,11 +1,3 @@
--- STEP 3/3 (optional): cleanup (disabled by default)
--- Source: Google Places + restaurant websites
--- UTC generated_at: 2025-12-29 06:25:46
-
-SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
-START TRANSACTION;
-SET time_zone = "+00:00";
-/*!40101 SET NAMES utf8mb4 */;
--- This pipeline keeps ALL restaurants.
--- If you ever want to delete restaurants without dishes, generate DELETE statements here.
-COMMIT;
+version https://git-lfs.github.com/spec/v1
+oid sha256:4fc722a32c3bd9dce85af626c9da9534570622f58f4fb2eca7a6be1bb0a3d127
+size 409

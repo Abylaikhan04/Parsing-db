@@ -1,10 +1,3 @@
--- STEP 2/3: Almaty — restaurants with real menu (UPDATE restaurants)
--- Source: Google Places + restaurant websites
--- UTC generated_at: 2025-12-29 05:58:28
-
-SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
-START TRANSACTION;
-SET time_zone = "+00:00";
-/*!40101 SET NAMES utf8mb4 */;
--- no updates
-COMMIT;
+version https://git-lfs.github.com/spec/v1
+oid sha256:61728d746893d7e09b3a87862dbbe4df52350d4e3421be9ed8e236d822fb9ab3
+size 309
