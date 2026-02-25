@@ -1,0 +1,4389 @@
+[
+  {
+    "address": "ул. ​Дулати, 202",
+    "badges": [],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "UjSgJQjZp{jZoyfkbcfkyCfkXTf+W?f6j?f6",
+      "url": "https://imageproxy.wolt.com/mes-image/5897d758-c66b-4489-b42d-44876e87a832/151f9e46-6b33-4c32-acca-37df16dbc955"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 40,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "35-45"
+    },
+    "estimate_range": "35-45",
+    "franchise": "",
+    "id": "620cb7a485a1d8589e021b05",
+    "location": [
+      69.61372331,
+      42.34594627
+    ],
+    "name": "Burger King Hyper House",
+    "online": true,
+    "price_range": 1,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.0,
+      "volume": 326
+    },
+    "short_description": "Taste is king 👑",
+    "short_description_v2": {
+      "lang": "en",
+      "value": "Taste is king 👑"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "burger-king-hyper-house",
+    "tags": [
+      "бургер",
+      "халяль"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "6932ad49833a056878c2f060",
+        "image": {
+          "blurhash": "UuQm3KoJ%NR*g3RPn$o#?wozM_WBi_xvW=RO",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/67613c5f87b770fd17592c18/d8fe5290-d1ae-11f0-8af5-3e90abfdf1d0_7078face_1739_49ec_9651_a332bd3d0966_1764918335.jpg"
+        },
+        "name": "Криспи Чикен 1+1",
+        "price": 340000
+      },
+      {
+        "currency": "KZT",
+        "id": "6932ad49833a056878c2f00c",
+        "image": {
+          "blurhash": "U-Q9l%WB%NW=kCV[aej[?wWBM_oJaMofbaaz",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/67613c5f87b770fd17592c18/168c8a90-dbfb-11f0-828d-8e36d16fc688__d0_9a_d1_80_d0_b8_d1_81_d0_bf_d0_b8_20_d0_a7_d0_b8_d0_ba_d0_b5_d0_bd_20_d0_ba_d0_be_d0_bc_d0_b1_d0_be.jpg"
+        },
+        "name": "Криспи Чикен Комбо",
+        "price": 300000
+      },
+      {
+        "currency": "KZT",
+        "id": "6932ad49833a056878c2f011",
+        "image": {
+          "blurhash": "UwP~~3a#-=ofx^j[ROaz.Ta{t6j?Rjazoga{",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f801b018d9635756218d711/2024efd0-d1e1-11f0-b3dc-e213553106e3_75000065_1764941889.jpg"
+        },
+        "name": "Воппер 2+1",
+        "price": 735200
+      },
+      {
+        "currency": "KZT",
+        "id": "6932ad49833a056878c2f004",
+        "image": {
+          "blurhash": "U-QI}AWE%go1oeV[WBaz?wWARPfkRSofoea{",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/67613c5f87b770fd17592c18/16722b64-dbfb-11f0-828d-8e36d16fc688__d0_92_d0_be_d0_bf_d0_b5_d1_80_20_d0_ba_d0_be_d0_bc_d0_b1_d0_be.jpg"
+        },
+        "name": "Воппер Комбо",
+        "price": 380000
+      },
+      {
+        "currency": "KZT",
+        "id": "6932ad49833a056878c2f032",
+        "image": {
+          "blurhash": "UzQ9WQj]%~jZxtj[WCay?waxROj?M~a{s:ay",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/67613c5f87b770fd17592c18/16a8b468-dbfb-11f0-828d-8e36d16fc688__d0_92_d0_be_d0_bf_d0_bf_d0_b5_d1_80.jpg"
+        },
+        "name": "Воппер",
+        "price": 255000
+      },
+      {
+        "currency": "KZT",
+        "id": "6932ad49833a056878c2f001",
+        "image": {
+          "blurhash": "UxPsIpwIx^Xmk?s.oJWY.AjERPR+VsxvbIWA",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f801b018d9635756218d711/20267026-d1e1-11f0-b3dc-e213553106e3_75000071_1764941850.jpg"
+        },
+        "name": "Стейкхаус 2шт + Наггетсы 6шт",
+        "price": 600000
+      },
+      {
+        "currency": "KZT",
+        "id": "694407a6e92cc4eb50478a5b",
+        "image": {
+          "blurhash": "UTP$1.ET?bs7=9XBRPt5~pfkEQn~9FactRRl",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/630602496b4586fe334395e4/df0935c8-dcd6-11f0-bbab-22ad50ac0c5e_1001201_1766145749.jpg"
+        },
+        "name": "Спанч боб комбо",
+        "price": 375000
+      },
+      {
+        "currency": "KZT",
+        "id": "6932ad49833a056878c2f05c",
+        "image": {
+          "blurhash": "U}R2;{j]tSj[t7jtaza|.AayV@ayRjayj?jt",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/67613c5f87b770fd17592c18/16b65f32-dbfb-11f0-828d-8e36d16fc688__d0_9b_d0_be_d0_bd_d0_b3_20_d0_a7_d0_b8_d0_ba_d0_b5_d0_bd.jpg"
+        },
+        "name": "Лонг Чикен",
+        "price": 200000
+      },
+      {
+        "currency": "KZT",
+        "id": "6932ad49833a056878c2f057",
+        "image": {
+          "blurhash": "UtRCh}R+x^ogt8RjV?of.AWARhkBM_t6o#WC",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/630602496b4586fe334395e4/4dadfc76-d0f1-11f0-a6bc-163a4074c76f_81001144_1763730657.jpg"
+        },
+        "name": "Наггетс бургер с сыром комбо",
+        "price": 235000
+      },
+      {
+        "currency": "KZT",
+        "id": "6932ad49833a056878c2f012",
+        "image": {
+          "blurhash": "UvQcVIn$?wR+ozayaej[?dbIITs.nQj[baaz",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/67613c5f87b770fd17592c18/16b2702a-dbfb-11f0-828d-8e36d16fc688__d0_9a_d1_80_d0_b8_d1_81_d0_bf_d0_b8_20_d0_a7_d0_b8_d0_ba_d0_b5_d0_bd.jpg"
+        },
+        "name": "Криспи Чикен",
+        "price": 175000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "проспект Бауыржан Момышулы 17",
+    "badges": [],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "USRe,Hay^+t7q]fQRPa|y?fQNGf6cYj[bbay",
+      "url": "https://imageproxy.wolt.com/mes-image/467f4bed-d8e5-49a3-924c-5dc0f2abfb2e/ceb13536-78f7-4e1d-a47f-a7031dde7cb3"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 45,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "40-50"
+    },
+    "estimate_range": "40-50",
+    "franchise": "",
+    "id": "5f6a27c7e5cb79cc98fca0ec",
+    "location": [
+      69.586609,
+      42.32213253
+    ],
+    "name": "KFC Lemon",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.0,
+      "volume": 720
+    },
+    "short_description": "Фирменная курочка от Полковника Сандерса! 🍗",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Фирменная курочка от Полковника Сандерса! 🍗"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "kfc-momyshuly-shymkent",
+    "tags": [
+      "курица",
+      "крылышки"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "693fe21802dcf092046424ba",
+        "image": {
+          "blurhash": "UfR:4%oc%hS5%MayWAj@?wWXIAs+Dioft7WB",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/658d4e6ac417c9bac3183972/5db1eb8c-d998-11f0-9452-229c1249f9a1_20822.png"
+        },
+        "name": "Шефбургер",
+        "price": 200000
+      },
+      {
+        "currency": "KZT",
+        "id": "66877a5aaf3fa8554472a357",
+        "image": {
+          "blurhash": "U+QS#ct7?^NG-oRjR-t7W-ofafWBogWBV@of",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/658d4e6ac417c9bac3183972/52c017f8-d998-11f0-88b7-4235aee58199_511012c.png"
+        },
+        "name": "Байтс баскет",
+        "price": 280000
+      },
+      {
+        "currency": "KZT",
+        "id": "693fe21802dcf092046424b8",
+        "image": {
+          "blurhash": "UVR{utn~-=X9-;bHRPae?wWYMws,4ToI%Nbc",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/658d4e6ac417c9bac3183972/5db07fb8-d998-11f0-9452-229c1249f9a1_20817.png"
+        },
+        "name": "Твистер",
+        "price": 205000
+      },
+      {
+        "currency": "KZT",
+        "id": "693fe21802dcf09204642486",
+        "image": {
+          "blurhash": "UhQ]f?t7?wRP%gkDV?V@?wV@IAtRDiV?t8t8",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/658d4e6ac417c9bac3183972/55d60420-cb60-11f0-b400-2e907adce9b9_20786.png"
+        },
+        "name": "Шефбургер Бокс",
+        "price": 385000
+      },
+      {
+        "currency": "KZT",
+        "id": "693fe21802dcf09204642464",
+        "image": {
+          "blurhash": "UxRCuat7XTjs%MWBj]j[?wWBnNaz9Ft6WAae",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/65323408485c0040348b4b86/a8d3c32c-7dbf-11f0-b88f-0e698019dae7_20877.png"
+        },
+        "name": "Стрипсы 4 шт.",
+        "price": 170000
+      },
+      {
+        "currency": "KZT",
+        "id": "693fe21802dcf0920464249c",
+        "image": {
+          "blurhash": "UpOy-IxZ%hs-?uofRjWB.TbcROR+RoRkoJof",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6604046841e60d2f29d27f78/d03e6194-24ee-11f0-82bc-3aed1a93b5cb_20717.jpg"
+        },
+        "name": "Кранч Мастер Комбо",
+        "price": 334000
+      },
+      {
+        "currency": "KZT",
+        "id": "693fe21802dcf0920464247a",
+        "image": {
+          "blurhash": "UkR31ct7?wRj%gf+V@ad?wWBIAt7I9ado#g4",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/658d4e6ac417c9bac3183972/55cdb3ba-cb60-11f0-b400-2e907adce9b9_20785.png"
+        },
+        "name": "Дабл Шефбургер Бокс",
+        "price": 465000
+      },
+      {
+        "currency": "KZT",
+        "id": "693fe21802dcf092046424b6",
+        "image": {
+          "blurhash": "UxP?aVR*?wxt?ajbWEWBtSofMwR*W?bGjEf8",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/620c8d107674e68d1131bfe1/da3b5778-3165-11f0-a3b0-66529dbff63f_110094.jpeg"
+        },
+        "name": "Кранч Мастер",
+        "price": 209000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "Байтурсынов 87а",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 30,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "25-35"
+    },
+    "estimate_range": "25-35",
+    "franchise": "",
+    "id": "656eb002cc4025d219f242e0",
+    "location": [
+      69.60463315,
+      42.34495022
+    ],
+    "name": "Шеф Донер Байтурсынова",
+    "online": true,
+    "price_range": 1,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.4,
+      "volume": 223
+    },
+    "short_description": "ЛАВАШ | ШАУРМА | 💯ХАЛАЛ",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "ЛАВАШ | ШАУРМА | 💯ХАЛАЛ"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "chef-doner-baitursynov",
+    "tags": [
+      "донер",
+      "шаурма"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "65782033bb092da2d49f0e5d",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/65649432ec8ee822f580ef3d/c9fda4ca-8e13-11ee-a4b1-3629079c8f9c______________.jpg"
+        },
+        "name": "Лаваш говяжий",
+        "price": 180000
+      },
+      {
+        "currency": "KZT",
+        "id": "4b1d1f13aed9c4c04715166b",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/67963594db1fd457dbd4840a"
+        },
+        "name": "Комбо 1",
+        "price": 315000
+      },
+      {
+        "currency": "KZT",
+        "id": "0b741e4d56145b936d56af55",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6796361268839465740a4fd8"
+        },
+        "name": "Комбо 2",
+        "price": 335000
+      },
+      {
+        "currency": "KZT",
+        "id": "14da67556abf4f6e098dc3af",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6796374fdb1fd457dbd48424"
+        },
+        "name": "Комбо 4",
+        "price": 280000
+      },
+      {
+        "currency": "KZT",
+        "id": "65782033bb092da2d49f0e63",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/65649432ec8ee822f580ef3d/76fccfac-8e14-11ee-a9ea-f20b3bf52764___________.jpg"
+        },
+        "name": "Чизбургер",
+        "price": 215000
+      },
+      {
+        "currency": "KZT",
+        "id": "756c5c4b1779581fc1347fdd",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6796368adb1fd457dbd48416"
+        },
+        "name": "Комбо 3",
+        "price": 335000
+      },
+      {
+        "currency": "KZT",
+        "id": "65782033bb092da2d49f0e62",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/65649432ec8ee822f580ef3d/6ddf0df4-8e14-11ee-b0a5-d6e9cee57906_______.jpg"
+        },
+        "name": "Бургер",
+        "price": 195000
+      },
+      {
+        "currency": "KZT",
+        "id": "2ddb520dfe285ed14060d7dc",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/679637a9db1fd457dbd48431"
+        },
+        "name": "Комбо 5",
+        "price": 305000
+      },
+      {
+        "currency": "KZT",
+        "id": "3ea834db2aa509afc4f4c23e",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/67963800db68145dcd763f84"
+        },
+        "name": "Комбо 6",
+        "price": 305000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "Улица Байтурсынова, 81",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 30,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "25-35"
+    },
+    "estimate_range": "25-35",
+    "franchise": "",
+    "id": "67690d630742832677e91ce9",
+    "location": [
+      69.60131307,
+      42.3391284
+    ],
+    "name": "Doner №1 Байтурсынова",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.0,
+      "volume": 156
+    },
+    "short_description": "Фаст фуд, донер, бургер🍔",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Фаст фуд, донер, бургер🍔"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "doner-1-baitursynova",
+    "tags": [
+      "донер",
+      "бургер"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "a89f27a2119f9448ef7c7bec",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68a5c2e672cf20388ef40d48"
+        },
+        "name": "Lavash Set №1",
+        "price": 284000
+      },
+      {
+        "currency": "KZT",
+        "id": "1c49905e6ab55061d013d463",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68a5c31e2bf4cafab97c2369"
+        },
+        "name": "Lavash Set №2",
+        "original_price": 333000,
+        "price": 299700
+      },
+      {
+        "currency": "KZT",
+        "id": "955c5c99beb332036ec1ee56",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68a02de9f52a4fe9d4d15720"
+        },
+        "name": "Двойная шаурма с шашлыком",
+        "price": 199000
+      },
+      {
+        "currency": "KZT",
+        "id": "1154f3aa848512c97bc258cb",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68a02e413b13bfd3a588c292"
+        },
+        "name": "Комбо шашлык шаурма",
+        "price": 398000
+      },
+      {
+        "currency": "KZT",
+        "id": "3a09a1e5f817df76d932a236",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68aeb33596fbe9c58f97fd70"
+        },
+        "name": "Double Shawarma",
+        "original_price": 488000,
+        "price": 439200
+      },
+      {
+        "currency": "KZT",
+        "id": "62f85fffab433364155f4e80",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68a02e413b13bfd3a588c292"
+        },
+        "name": "Комбо шашлык шаурма",
+        "original_price": 398000,
+        "price": 278600
+      },
+      {
+        "currency": "KZT",
+        "id": "60a9d52cdfcfb6b1b0fc5750",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68a02e103b13bfd3a588c28e"
+        },
+        "name": "Гранд лаваш куриный",
+        "price": 199000
+      },
+      {
+        "currency": "KZT",
+        "id": "7693d3df9322be09e4a90ffa",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68a02e393b13bfd3a588c291"
+        },
+        "name": "Гранд лаваш говяжий",
+        "price": 209000
+      },
+      {
+        "currency": "KZT",
+        "id": "34454924f6702a3e0c5fc346",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6909a7d5ff98801ac6a4807f"
+        },
+        "name": "Чизбургер говяжий",
+        "price": 189000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "ул. Кожанова, 67",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 35,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "30-40"
+    },
+    "estimate_range": "30-40",
+    "franchise": "",
+    "id": "62b1aa48963c0b9ab8927e3d",
+    "location": [
+      69.58573496,
+      42.33356829
+    ],
+    "name": "CHEF'S STREET FOOD Кожанова",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 7.2,
+      "volume": 177
+    },
+    "short_description": "Бургер 🍔 Хот-доги 🌭",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Бургер 🍔 Хот-доги 🌭"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "chefs-street-food",
+    "tags": [
+      "бургер",
+      "хотдог"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "67629d9563e3ebb6b9a8917e",
+        "image": {
+          "blurhash": "UG9Pu_WC0is.9voe-TWC0~jb=^W.}=WC5Ss:",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/637e0d49331537afa345f91e/7ae8b2f8-edf8-11ef-832a-020857ef10b6_18322eee9c0bdfe4c01b24413581eef6.jpeg"
+        },
+        "name": "Чизбургер",
+        "price": 217000
+      },
+      {
+        "currency": "KZT",
+        "id": "67629d9563e3ebb6b9a89166",
+        "image": {
+          "blurhash": "U97Tn2~9NH59sooLazWC0O0$xZ=_J7NuoLxZ",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/62ceb05cf52fa609a2ff30c8/c3c197b2-4b70-11f0-b42f-b67a8d3eff4b_0df1ae8181112b75af3bee98dcfd0b8c.webp"
+        },
+        "name": "Бургер Чикен стрипс ",
+        "price": 217000
+      },
+      {
+        "currency": "KZT",
+        "id": "67629d9563e3ebb6b9a89182",
+        "image": {
+          "blurhash": "UE8M?M~9s.E3oLoLoKjZ0g58R+-nR*R+S3bH",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/62ceb05cf52fa609a2ff30c8/a22d22b0-be03-11ef-8f1f-f68ebca39e05_c383ca11df92d04e6c34040fa0d8528e.webp"
+        },
+        "name": "Биг Бургер",
+        "price": 277000
+      },
+      {
+        "currency": "KZT",
+        "id": "67629d9563e3ebb6b9a8915e",
+        "image": {
+          "blurhash": "UVB..D~9%0IpV@V[jZkB0h9cNHt6o|kWW;f5",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/62b1aafd34c66655704bc56e/0362ad30-bd27-11ef-895f-ae2e87742ce6_a9fad41685225b50952650bca30fdf2c.webp"
+        },
+        "name": "Монстр Бургер",
+        "price": 344500
+      },
+      {
+        "currency": "KZT",
+        "id": "67629d9563e3ebb6b9a8916e",
+        "image": {
+          "blurhash": "UD83z%}?s:ENR*WCjtoL0h59WC-T%0xZj[WV",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/62b1aafd34c66655704bc56e/036d09e2-bd27-11ef-895f-ae2e87742ce6_576160a07b9ceccb49646306702c5fac.webp"
+        },
+        "name": "Техас бургер ",
+        "price": 247000
+      },
+      {
+        "currency": "KZT",
+        "id": "67629d9563e3ebb6b9a891ba",
+        "image": {
+          "blurhash": "UEE2d;Md%M,nD%N{9a-:00o#$$S5.8$x~V0L",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/62b1aafd34c66655704bc56e/039de490-bd27-11ef-895f-ae2e87742ce6_1f5810e3194def2b549354580034c939.webp"
+        },
+        "name": "Суши Бургер Филадельфия",
+        "price": 298000
+      },
+      {
+        "currency": "KZT",
+        "id": "67629d9563e3ebb6b9a89174",
+        "image": {
+          "blurhash": "UIA9$b%10ME34;Rk-.xZ9vR+-UxE~AxZ9aNH",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/62ceb05cf52fa609a2ff30c8/7db5e788-f8ea-11ef-bf71-f67814cf85ca_3bc0c3dca754940c213b6e89cf872b67.jpeg"
+        },
+        "name": "Дабл гамбургер",
+        "price": 232000
+      },
+      {
+        "currency": "KZT",
+        "id": "67629d9563e3ebb6b9a8917a",
+        "image": {
+          "blurhash": "UB7m+z~9jG9bRlWCa|bF0N58kB-ox?xroLjI",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/66d70da06e4a7418bf46a3f7/936fa798-4b70-11f0-997b-32eb754c4724_223ee21d276f76ba1c2070137369d964.webp"
+        },
+        "name": "Смокет Бургер",
+        "price": 266000
+      },
+      {
+        "currency": "KZT",
+        "id": "67629d9563e3ebb6b9a891e2",
+        "image": {
+          "blurhash": "U9CY%C5902t6E2t6ofWC00=_~UR*^*M|Rjs:",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/62b1aafd34c66655704bc56e/03b415ee-bd27-11ef-895f-ae2e87742ce6_5b4841d37479540b8b6a374a19967c89.webp"
+        },
+        "name": "Мясной сендвич ",
+        "price": 266500
+      },
+      {
+        "currency": "KZT",
+        "id": "67c57334602ae61a3f937afd",
+        "image": {
+          "blurhash": "UGF5W~N1JDn,~qRls.WY0it7-5X8r;xtNHRj",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/62b1aafd34c66655704bc56e/038f0fce-bd27-11ef-895f-ae2e87742ce6_be6891e45ec6e1d6d587bff8c86efa2d.webp"
+        },
+        "name": "Буритто мексикано",
+        "price": 197000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "Улица Байтурсынова, 81",
+    "badges": [],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "jtZdLoGXCpCpGYCGtCtCT;pluptC",
+      "url": "https://imageproxy.wolt.com/assets/689350958b81cd790d2a7329"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 30,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "25-35"
+    },
+    "estimate_range": "25-35",
+    "franchise": "",
+    "id": "67485bc1aeb4ee66df4b1405",
+    "location": [
+      69.60133256,
+      42.33921036
+    ],
+    "name": "Craft Lavash Байтурсынова",
+    "online": true,
+    "price_range": 1,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.0,
+      "volume": 235
+    },
+    "short_description": "ЛАВАШ🌯 БУРГЕР🍔 ЧИКЕН🍗 ГРИЛЬ",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "ЛАВАШ🌯 БУРГЕР🍔 ЧИКЕН🍗 ГРИЛЬ"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "craft-baitursynov",
+    "tags": [],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "50c6227c26e5c33b0ccde81e",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68a0a2b23b13bfd3a588cc0d"
+        },
+        "name": "Lavash COMBO 1",
+        "original_price": 284000,
+        "price": 198800
+      },
+      {
+        "currency": "KZT",
+        "id": "a510e39c23beb7c47b9dd156",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/680282da89cb3aafde9959c5"
+        },
+        "name": "Шашлык шаурма комбо",
+        "original_price": 398000,
+        "price": 278600
+      },
+      {
+        "currency": "KZT",
+        "id": "544799537f5937b57bf270cf",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68a0a2b23b13bfd3a588cc0d"
+        },
+        "name": "Lavash COMBO 1",
+        "price": 284000
+      },
+      {
+        "currency": "KZT",
+        "id": "fc863a71b4a6a0b3fcd858c6",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6858b5b0fde5cbbcef538a0d"
+        },
+        "name": "STUDENT COMBO 2",
+        "original_price": 333000,
+        "price": 299700
+      },
+      {
+        "currency": "KZT",
+        "id": "fee523324f6e88331afd1ff2",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/674e537db9a969369e4f0d68"
+        },
+        "name": "Ozge Лаваш Куриный",
+        "price": 199000
+      },
+      {
+        "currency": "KZT",
+        "id": "081f8e8f314d2f4627dfe1f9",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/674e537fb9a969369e4f0d71"
+        },
+        "name": "Чикен 16 шт",
+        "price": 399000
+      },
+      {
+        "currency": "KZT",
+        "id": "d0b79786d0aaec0ff3f9a75f",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/680282da89cb3aafde9959c5"
+        },
+        "name": "Шашлык шаурма комбо",
+        "price": 398000
+      },
+      {
+        "currency": "KZT",
+        "id": "d449a9914f3483c8dcddfb8e",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68a0a2a83b13bfd3a588cc0c"
+        },
+        "name": "PARTY COMBO",
+        "original_price": 1257000,
+        "price": 879900
+      },
+      {
+        "currency": "KZT",
+        "id": "615be1c69792ff6ad3124efa",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/674e537fb9a969369e4f0d72"
+        },
+        "name": "Чикен 8 шт",
+        "price": 229000
+      },
+      {
+        "currency": "KZT",
+        "id": "45d54daada2822ac5c9e4235",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/687fa2a08f90c33b8797feb7"
+        },
+        "name": "Двойная шаурма с шашлыком",
+        "price": 199000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "ул. Байтурсынова, 81",
+    "badges": [],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "U17w.[9F4nM{t7j[WBj[00?b_3xuIUWBxuay",
+      "url": "https://imageproxy.wolt.com/mes-image/479dfedf-0142-47b5-bb6b-33d1ea83c0c1/b0e2c642-c273-4c5c-9db5-a24372e80894"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 40,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "35-45"
+    },
+    "estimate_range": "35-45",
+    "franchise": "",
+    "id": "668e6a30d5b50bb317670cdf",
+    "location": [
+      69.60140965,
+      42.33928623
+    ],
+    "name": "Шеф Бургер Байтурсынова",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 7.4,
+      "volume": 94
+    },
+    "short_description": "Если вы в поиске самых лучших бургеров🍔",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Если вы в поиске самых лучших бургеров🍔"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "chef-burger-baitursynov",
+    "tags": [
+      "бургер",
+      "сэндвич",
+      "хотдог"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "693fb3c76db642eaf06cad60",
+        "image": {
+          "blurhash": "j4tRFmeY0h;I;;XKl4cPiYXtPb8P",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/668f748c59c4836d4f925703/c471afc4-d984-11f0-bab9-c261773252a8_image_2025_12_10_17_09_15.jpg"
+        },
+        "name": "Комбо Дабл Чикен c Coca-Cola",
+        "price": 345000
+      },
+      {
+        "currency": "KZT",
+        "id": "31203424179e8f551d101b04",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/60ed864e4cba9b4498361d0e/1bf8f4bc-b2ad-11ec-9a6f-a6549319427a__________.jpeg"
+        },
+        "name": "Bigburger",
+        "price": 240000
+      },
+      {
+        "currency": "KZT",
+        "id": "693fb3a0deb3822b68334fc4",
+        "image": {
+          "blurhash": "j4tRFmeY0h;I;;XKl4cPiYXtPb8P",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/668f748c59c4836d4f925703/ad552d3e-d984-11f0-a618-76cf9f24ccdd_image_2025_12_10_17_09_15.jpg"
+        },
+        "name": "Комбо Чикенбургер c Coca-Cola",
+        "price": 320000
+      },
+      {
+        "currency": "KZT",
+        "id": "bfb62ecf69889f18d4335fef",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/60ed864e4cba9b4498361d0e/275dd1aa-b1dc-11ec-b2cf-6aaae4dd3b6c__________.jpeg"
+        },
+        "name": "Чизбургер",
+        "price": 190000
+      },
+      {
+        "currency": "KZT",
+        "id": "6944fc573e4b76f7c900b840",
+        "image": {
+          "blurhash": "jaBmF1;t4Ad4QQIReGhC8PF5Lbvc",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/668f748ce4e8f6e1f6a2d403/ad1d67c8-e849-11ef-b003-ee1e4be5f151______________________new.jpg"
+        },
+        "name": "Чизстейк Фрэнд Чикен 💥",
+        "price": 250000
+      },
+      {
+        "currency": "KZT",
+        "id": "18df5dcf674346d4018347bc",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/668f748ce4e8f6e1f6a2d403/ad1d67c8-e849-11ef-b003-ee1e4be5f151______________________new.jpg"
+        },
+        "name": "Чизстейк Фрэнд Чикен",
+        "price": 250000
+      },
+      {
+        "currency": "KZT",
+        "id": "6943d2719728a0dee4ed6bb6",
+        "image": {
+          "blurhash": "j9ASs:;s8R8ARmkRpXJ5PbNCl5Nm",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/668f748ce4e8f6e1f6a2d403/eb2de060-e849-11ef-8b60-6ef3247a7b79_______________new.jpg"
+        },
+        "name": "Бургер Зингер 🍔",
+        "price": 195000
+      },
+      {
+        "currency": "KZT",
+        "id": "89cc06269eca55cf690f1355",
+        "image": {
+          "blurhash": "jbDndg;J8QcPRBR9d5hlh4l4KXnc",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/668f748ce4e8f6e1f6a2d403/524008d8-e849-11ef-ae5f-02978ba28431____________.jpg"
+        },
+        "name": "Чикенбургер",
+        "price": 180000
+      },
+      {
+        "currency": "KZT",
+        "id": "df9cfef98e3205bd33ce8db6",
+        "image": {
+          "blurhash": "j9BT1e;K8zEQTch9d4F4XJTscQh4",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/668f748ce4e8f6e1f6a2d403/64ea3814-e849-11ef-8f4f-92c816fd503e________.jpg"
+        },
+        "name": "Великан",
+        "price": 280000
+      },
+      {
+        "currency": "KZT",
+        "id": "8068d75828089b4ee5bbeb8a",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/60ed864e4cba9b4498361d0e/f0783d00-b1dc-11ec-9d1a-ea019acb9bb2_______________.jpeg"
+        },
+        "name": "Мексиканбургер",
+        "price": 190000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "ул. Гани Иляева, 23",
+    "badges": [],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "UnPZout7~qRjIUj[xuWV?bWBITogxuayRjjt",
+      "url": "https://imageproxy.wolt.com/mes-image/1cd77ed8-3b3d-48ff-9129-0fe2d41ead65/e71edf50-a1fe-4952-b5b1-94e47d76a6d1"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 35,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "30-40"
+    },
+    "estimate_range": "30-40",
+    "franchise": "",
+    "id": "611264cbba96af9265cb587b",
+    "location": [
+      69.59186891,
+      42.32257093
+    ],
+    "name": "TEADOT Иляева",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 4,
+      "score": 9.2,
+      "volume": 165
+    },
+    "short_description": "Чайный дом TEADOT 🥤☕️",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Чайный дом TEADOT 🥤☕️"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "teadot-respublika",
+    "tags": [
+      "бабл ти",
+      "смузи",
+      "напитки"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "6112661374e88519c31899dd",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68234af7064177c254ef517f"
+        },
+        "name": "Холодный Орео",
+        "price": 220000
+      },
+      {
+        "currency": "KZT",
+        "id": "6112661374e88519c31899e3",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68234b124a03164df2e7e8f1"
+        },
+        "name": "Теплый Орео",
+        "price": 220000
+      },
+      {
+        "currency": "KZT",
+        "id": "6112661374e88519c31899e7",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68234ac44a03164df2e7e8e8"
+        },
+        "name": "Тайский чай с жемчугом",
+        "price": 210000
+      },
+      {
+        "currency": "KZT",
+        "id": "6112661374e88519c31899cc",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68234ade064177c254ef517a"
+        },
+        "name": "Молочный чай с жемчугом",
+        "price": 190000
+      },
+      {
+        "currency": "KZT",
+        "id": "6112661374e88519c31899cf",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68234a7ffcd288ef092d1b93"
+        },
+        "name": "Улун с жемчугом",
+        "price": 190000
+      },
+      {
+        "currency": "KZT",
+        "id": "6112661374e88519c31899d3",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68234aac4a03164df2e7e8e2"
+        },
+        "name": "4 сезона с жемчугом",
+        "price": 190000
+      },
+      {
+        "currency": "KZT",
+        "id": "641ea282bf06cdfe4d6fa657",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6112660a5714dc57834f1014/902914e4-cae3-11ed-ac5b-0e0bdb42452c_c37b5e5e_24d7_49ec_ae2d_1749fc157b3d.jpeg"
+        },
+        "name": "Матча bubble gum",
+        "price": 200000
+      },
+      {
+        "currency": "KZT",
+        "id": "66250a8dc85815ae9642f070",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6112660a5714dc57834f1014/1cde6c2a-ffdd-11ee-8db9-aa70b0b31aca_whatsapp_image_2024_04_21_at_18.45.08.jpeg"
+        },
+        "name": "Bubble grape",
+        "price": 230000
+      },
+      {
+        "currency": "KZT",
+        "id": "6112661374e88519c31899eb",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea6a7cd4907da65d159f567/d28ce446-9387-11ea-9b8b-0a5864671695_2_2.jpeg"
+        },
+        "name": "Зеленый чай с малиной",
+        "price": 190000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "ул.Б.Момышулы 17 кв 19,",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 40,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "35-45"
+    },
+    "estimate_range": "35-45",
+    "franchise": "",
+    "id": "65780f8a26ab350824ca7e9c",
+    "location": [
+      69.58617877,
+      42.32196503
+    ],
+    "name": "Burger of Smak",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.8,
+      "volume": 458
+    },
+    "short_description": "🍔Сочные бургеры\n🌯Вкусный лаваш\n🍕Свежая пицца",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "🍔Сочные бургеры\n🌯Вкусный лаваш\n🍕Свежая пицца"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "smakburgers",
+    "tags": [
+      "бургер",
+      "пицца"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "657afafdbe5b24be833055b0",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/65780ff725f6cfb2b68875f6/d7038e02-a040-11ee-9ae6-02b499397c30_img_7410.jpeg"
+        },
+        "name": "Чикен острый, 1 кг (13-14 шт)",
+        "price": 345000
+      },
+      {
+        "currency": "KZT",
+        "id": "19a232fbd5c325dcec334792",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6891b1a035bd89a245a093a7"
+        },
+        "name": "Биг лаваш говяжий с сыром",
+        "price": 199000
+      },
+      {
+        "currency": "KZT",
+        "id": "dc3d5fb7ce06a8ee62ca2723",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6891b16f1a1f930b4656c6c2"
+        },
+        "name": "Лаваш говяжий с сыром",
+        "price": 170000
+      },
+      {
+        "currency": "KZT",
+        "id": "4d01e5b4f1c793540947b1be",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6891b18535bd89a245a093a0"
+        },
+        "name": "Биг лаваш куриный с сыром",
+        "price": 198000
+      },
+      {
+        "currency": "KZT",
+        "id": "657af744f6ec040afc642a16",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6830203c0399ffae086249a5"
+        },
+        "name": "Пепперони",
+        "price": 255000
+      },
+      {
+        "currency": "KZT",
+        "id": "c10fa9dc05f7229c59d18d52",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6891b19235bd89a245a093a3"
+        },
+        "name": "Лаваш куриный с сыром",
+        "price": 170000
+      },
+      {
+        "currency": "KZT",
+        "id": "e34e19eec960fc5a96edfc3b",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6891b19a35bd89a245a093a5"
+        },
+        "name": "Биг лаваш куриный",
+        "price": 195000
+      },
+      {
+        "currency": "KZT",
+        "id": "657af73aaf78f1eb96a858b6",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/65780ff725f6cfb2b68875f6/b200c19e-a02a-11ee-858d-5265773c2946_img_7370.jpeg"
+        },
+        "name": "Грибная с курицей",
+        "price": 265000
+      },
+      {
+        "currency": "KZT",
+        "id": "943ee85f89b1c0ae3895079d",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6891b1af35bd89a245a093aa"
+        },
+        "name": "Лаваш ассорти с сыром",
+        "price": 170000
+      },
+      {
+        "currency": "KZT",
+        "id": "65d3c07f1291464cfbbe420a",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/65780ff725f6cfb2b68875f6/55875db0-cf69-11ee-a49b-d26b87adacf6_img_9212.png"
+        },
+        "name": "Snack set",
+        "price": 285000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "Микрорайон Терискей, дом 1",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 50,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "45-55"
+    },
+    "estimate_range": "45-55",
+    "franchise": "",
+    "id": "66e190ca7674cbcdf5a2a7f3",
+    "location": [
+      69.63860418,
+      42.33935941
+    ],
+    "name": "Сезим на севере Шымкент",
+    "online": true,
+    "price_range": 1,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.8,
+      "volume": 147
+    },
+    "short_description": "Кафе с 20-ти летней историей, чикен и гриль № 1 в городе🥩🍢🍖",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Кафе с 20-ти летней историей, чикен и гриль № 1 в городе🥩🍢🍖"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "sezim-na-severe-shymkent",
+    "tags": [
+      "курица",
+      "гриль",
+      "кебаб"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "12686b62b83db1cc4413b0d8",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68f9ee4252f5fcdd085a969a"
+        },
+        "name": "Курица - гриль",
+        "price": 564500
+      },
+      {
+        "currency": "KZT",
+        "id": "03eebed6bfaa1bb27470eb9c",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6835be8ac1dac14301beab7f"
+        },
+        "name": "Курица чикен без перца 1 порция",
+        "price": 564500
+      },
+      {
+        "currency": "KZT",
+        "id": "dca5bba1339d4161068a460a",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6835be11c929c9d2f46d441f"
+        },
+        "name": "Курица чикен с перцем 1 порция",
+        "price": 564500
+      },
+      {
+        "currency": "KZT",
+        "id": "ce6174e63d96c815d7811b65",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6836c2dd09159a0bfd65051f"
+        },
+        "name": "Крылышки с перцем 1 порция",
+        "price": 788000
+      },
+      {
+        "currency": "KZT",
+        "id": "fd0101b45f3c5e3f4da1441a",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6835d15ef6adf52ef446cfc6"
+        },
+        "name": "Крылышки с перцем 0,5 порция",
+        "price": 461000
+      },
+      {
+        "currency": "KZT",
+        "id": "3893310aacda65852802271d",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6836bcee09159a0bfd650502"
+        },
+        "name": "Крылышки без перца 0,5 порция",
+        "price": 461000
+      },
+      {
+        "currency": "KZT",
+        "id": "2a00cdc9652cc5b140c49a37",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6835bf3af6adf52ef446c8cd"
+        },
+        "name": "Курица чикен без перца 0,5 порция",
+        "price": 320000
+      },
+      {
+        "currency": "KZT",
+        "id": "fc1be9fee241fb8fc0ade444",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6835d1ddc929c9d2f46d49e1"
+        },
+        "name": "Крылышки без перца 1 порция",
+        "price": 788000
+      },
+      {
+        "currency": "KZT",
+        "id": "6d6082bd88b37b178967ff3d",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6835bf13c1dac14301beabad"
+        },
+        "name": "Курица чикен с перцем 0,5 порция",
+        "price": 320000
+      },
+      {
+        "currency": "KZT",
+        "id": "892af619c7c765637ac4b9a5",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6835d2d4c1dac14301beb1c4"
+        },
+        "name": "Ножки острые 0,5 порция",
+        "price": 461000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "ул. Туркестанская, 6",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 50,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "45-55"
+    },
+    "estimate_range": "45-55",
+    "franchise": "",
+    "id": "61b992eb671a84a13e691b06",
+    "location": [
+      69.59743632,
+      42.31530671
+    ],
+    "name": "Zheti Tandyr",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.0,
+      "volume": 579
+    },
+    "short_description": "Центр вкусного плова и разнообразных восточных блюд🧿",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Центр вкусного плова и разнообразных восточных блюд🧿"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "zheti-tandyr",
+    "tags": [],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "68a5a8e9b3cf7c50b94a6776",
+        "image": {
+          "blurhash": "UeMZ:kM{_NoLt7ayoLWU_NofMxkCs:WVR*oL",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/61b993034cfe8e3467726028/939389cc-7db3-11f0-b370-a6e008332e29_9530bf6164e98d0a798600dd6b340387.jpeg"
+        },
+        "name": "Лагман Цомян с говядиной",
+        "price": 239500
+      },
+      {
+        "currency": "KZT",
+        "id": "68a5a8e9b3cf7c50b94a6762",
+        "image": {
+          "blurhash": "UZOffEIV*0t3xuj[bEWB*0oeZ}RnovWBRkkC",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/61b993034cfe8e3467726028/8726d816-d1a4-11f0-bebc-e232a09168c1_fd5a7ad4f5c140b152357ddeace45a2f.jpeg"
+        },
+        "name": "Гуляш порц",
+        "price": 278500
+      },
+      {
+        "currency": "KZT",
+        "id": "68a5a8e9b3cf7c50b94a675a",
+        "image": {
+          "blurhash": "USOWE9M{_4jstRayWBay?wf6ITa}aeWVWXj[",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/61b993034cfe8e3467726028/93791fb0-7db3-11f0-b370-a6e008332e29_88dc407807d287ae293309244d12ff5e.jpeg"
+        },
+        "name": "Манты порц",
+        "price": 254500
+      },
+      {
+        "currency": "KZT",
+        "id": "68a5a8e9b3cf7c50b94a6728",
+        "image": {
+          "blurhash": "USPs9WD%t.s:%MofayV@.Ts;VWf+RjRjj[oz",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/61b993034cfe8e3467726028/c0c3f66a-897b-11f0-b60b-fe36e547a94a_8224fb71445805b4762d2ec7255d70be.jpeg"
+        },
+        "name": "Суп Куриный",
+        "price": 192500
+      },
+      {
+        "currency": "KZT",
+        "id": "68a5a8e9b3cf7c50b94a676e",
+        "image": {
+          "blurhash": "UVOW7]Ri?wf+V@WVoff6_4a#IAjYo|ayV@bH",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/61b993034cfe8e3467726028/2dedad00-dccc-11f0-a10e-06ae95aaf53f_c2de7226b1984ab5ea57733e4d28b829.jpeg"
+        },
+        "name": "Жаркое из говядины",
+        "price": 332500
+      },
+      {
+        "currency": "KZT",
+        "id": "68a5a8e9b3cf7c50b94a6782",
+        "image": {
+          "blurhash": "UdNAF*Rj_3jtxuayaeay~qj[IAj[e.ayWVj[",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/61b993034cfe8e3467726028/2df93efe-dccc-11f0-a10e-06ae95aaf53f_ec578e8602436619a7b1cddc4ffe125a.jpeg"
+        },
+        "name": "Гуйру лагман с говядиной",
+        "price": 247500
+      },
+      {
+        "currency": "KZT",
+        "id": "68a5a8e9b3cf7c50b94a6760",
+        "image": {
+          "blurhash": "UWN,PURi.TR*xtj@RlR*.9WVR4s:M~WBxWs:",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/61b993034cfe8e3467726028/937f37e2-7db3-11f0-b370-a6e008332e29_84f8e9649b21bb1773f9c34e0e87951f.jpeg"
+        },
+        "name": "Бифштекс с гарниром на выбор",
+        "price": 330500
+      },
+      {
+        "currency": "KZT",
+        "id": "68a5a8e9b3cf7c50b94a6774",
+        "image": {
+          "blurhash": "UMOpMjRj.9IAx]j?V@a}_NRjDi%MMxbItRae",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/61b993034cfe8e3467726028/d81f22a6-a8d6-11f0-a286-0e5695f7b260_b26fa0ce37d0c532b85d70973bf3fe30.jpeg"
+        },
+        "name": "Тушенка",
+        "price": 382500
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "Спортивный 24",
+    "badges": [],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "j2ZPIOJiUhLuHcqCF4FGY0G:b;IO",
+      "url": "https://imageproxy.wolt.com/assets/68f60caa796cdd035bce57cf"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 30,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "25-35"
+    },
+    "estimate_range": "25-35",
+    "franchise": "",
+    "id": "68e9065d640762bce34e915f",
+    "location": [
+      69.59919143097883,
+      42.33572565135671
+    ],
+    "name": "Red's Doner Байтурсынова",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 7.4,
+      "volume": 34
+    },
+    "short_description": "Кусай, Наслаждайся, Возвращайся",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Кусай, Наслаждайся, Возвращайся"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "reds-doner-baitursynova",
+    "tags": [
+      "донер"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "6fcc85610403119b86741d53",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6798242268839465740a7300"
+        },
+        "name": "Донер куриный стандарт с сыром",
+        "price": 179000
+      },
+      {
+        "currency": "KZT",
+        "id": "18ae4b830d7bba1382306177",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6798241168839465740a72fa"
+        },
+        "name": "Донер говяжий стандарт",
+        "price": 179000
+      },
+      {
+        "currency": "KZT",
+        "id": "6d85773317e52856b73d7f3d",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6798241d68839465740a72fe"
+        },
+        "name": "Донер куриный 1.5 с сыром",
+        "price": 209000
+      },
+      {
+        "currency": "KZT",
+        "id": "575b4ea7eae8516636f46ef5",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6798241e68839465740a72ff"
+        },
+        "name": "Донер куриный 1.5",
+        "price": 199000
+      },
+      {
+        "currency": "KZT",
+        "id": "2f00bd30f4942c3de1347e8a",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6798241368839465740a72fb"
+        },
+        "name": "Донер говяжий 1.5",
+        "price": 219000
+      },
+      {
+        "currency": "KZT",
+        "id": "2817c1c7f037ddd4504b0260",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6798242468839465740a7301"
+        },
+        "name": "Донер куриный стандарт",
+        "price": 169000
+      },
+      {
+        "currency": "KZT",
+        "id": "ab17f83f6ea49f8c5d03a975",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6798240d68839465740a72f9"
+        },
+        "name": "Донер ассорти 1.5 с сыром",
+        "price": 205000
+      },
+      {
+        "currency": "KZT",
+        "id": "ef083b7b888a6dfb305e4137",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6798241668839465740a72fc"
+        },
+        "name": "Донер говяжий стандарт с сыром",
+        "price": 199000
+      },
+      {
+        "currency": "KZT",
+        "id": "533177971f6f7b93089e0eef",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6798241968839465740a72fd"
+        },
+        "name": "Донер говяжий 1.5 с сыром",
+        "price": 229000
+      },
+      {
+        "currency": "KZT",
+        "id": "c691a8dd2f26e498ee1aca7d",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6798240c68839465740a72f8"
+        },
+        "name": "Донер ассорти 1.5",
+        "price": 209000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "​ТРЦ Mega Planet​ Проспект Тауке хана, 13",
+    "badges": [],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "UQSr}*r;s+oLoza}aya|?wS%R.ayM{jsoLj[",
+      "url": "https://imageproxy.wolt.com/mes-image/575e1288-d40b-474c-a8d1-d0ebd65c1d82/0568ce7c-9262-4f7e-ac1d-8de452d73bf4"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 45,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "40-50"
+    },
+    "estimate_range": "40-50",
+    "franchise": "",
+    "id": "6707cf9548babbb578effc2d",
+    "location": [
+      69.59591866,
+      42.31920013
+    ],
+    "name": "Hardee's Mega Planet",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.0,
+      "volume": 377
+    },
+    "short_description": "Бургеры приготовленные на открытом огне 🔥",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Бургеры приготовленные на открытом огне 🔥"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "hardees-mega-planet",
+    "tags": [],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "6721bd0725cf317793bc3306",
+        "image": {
+          "blurhash": "U9Du#mI9ysr@4=D$wvS000X.rCSh~T_4S5s=",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/61162a95360c845790b105d5/14b0c0ac-bd79-11ef-ae24-429e80d63c3e_29502.png"
+        },
+        "name": "Феймос Стар Бургер Комбо",
+        "price": 405000
+      },
+      {
+        "currency": "KZT",
+        "id": "68acb3e50b563e6fc6e584fb",
+        "image": {
+          "blurhash": "UCBfCAx]0%oJV?M{Ipj[01Vs};WXtS%M?Gaf",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ece0711c1786656724ac553/1f740198-bd79-11ef-a297-665fbde07391_530005.png"
+        },
+        "name": "Чикен тендерс 5 шт",
+        "price": 214000
+      },
+      {
+        "currency": "KZT",
+        "id": "68acb3e50b563e6fc6e584d7",
+        "image": {
+          "blurhash": "UxP$]*bH%#oL?bf6Rjay?wjtROj[9Zj[s.f7",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ece0711c1786656724ac553/1f4ffd5c-bd79-11ef-a297-665fbde07391_130169.png"
+        },
+        "name": "Феймос Стар Бургер",
+        "price": 255000
+      },
+      {
+        "currency": "KZT",
+        "id": "6721bd0725cf317793bc3320",
+        "image": {
+          "blurhash": "UgRVkH%2pIbI?wbGR5jY%$S5snofHqjFo~kC",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/61162a95360c845790b105d5/14c68766-bd79-11ef-ae24-429e80d63c3e_29513.png"
+        },
+        "name": "Санта Фе Чикен Комбо",
+        "price": 369000
+      },
+      {
+        "currency": "KZT",
+        "id": "6721bd0725cf317793bc3326",
+        "image": {
+          "blurhash": "UmR{Syxao~azx^j?RPay.TS4i^j[H=a~tSof",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/61162a95360c845790b105d5/14cc6bcc-bd79-11ef-ae24-429e80d63c3e_29512.jpg"
+        },
+        "name": "Чикен Филе Бургер Комбо",
+        "price": 350000
+      },
+      {
+        "currency": "KZT",
+        "id": "6721bd0725cf317793bc3398",
+        "image": {
+          "blurhash": "UGDSEyxuFz%29ZM|n~t600WB#QIo~VxtSiIp",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ece0711c1786656724ac553/1f7662d0-bd79-11ef-a297-665fbde07391_530112.png"
+        },
+        "name": "Cheesy Тендерсы 5шт",
+        "price": 224000
+      },
+      {
+        "currency": "KZT",
+        "id": "6721bd0725cf317793bc330a",
+        "image": {
+          "blurhash": "UuQvamxa%gWB%NbFM{jZ?wR,RPofD$j]xufl",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/61162a95360c845790b105d5/14b3aeb6-bd79-11ef-ae24-429e80d63c3e_29503.jpg"
+        },
+        "name": "Халапеньо Бургер Комбо",
+        "price": 415000
+      },
+      {
+        "currency": "KZT",
+        "id": "6763280760c04140b926e7cc",
+        "image": {
+          "blurhash": "UaRV,_nh?vS6pJWXa0s.?wW?IAs+VDn$krR-",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5e9499e9c468a86cbb848cc6/2b95a0da-bd79-11ef-9aab-ae23190614a9_29593.jpg"
+        },
+        "name": "Детское меню с Куриным Бургером",
+        "price": 250000
+      },
+      {
+        "currency": "KZT",
+        "id": "6721bd0725cf317793bc33a4",
+        "image": {
+          "blurhash": "UaRC#tjE_3WstmWXVss._NW?IAs+Mcn$tlS4",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5e9499e9c468a86cbb848cc6/2b937d1e-bd79-11ef-9aab-ae23190614a9_29560.jpg"
+        },
+        "name": "Детское меню с Говяжьим Бургером",
+        "price": 250000
+      },
+      {
+        "currency": "KZT",
+        "id": "6721bd0725cf317793bc3310",
+        "image": {
+          "blurhash": "UqR3D;t7-=WB%Mj[Rjay?wWVIToLD%a#xukB",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/61162a95360c845790b105d5/14b7f8d6-bd79-11ef-ae24-429e80d63c3e_29506.png"
+        },
+        "name": "Cупер Стар Комбо",
+        "price": 505000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "улица Адырбекова, 54/1",
+    "badges": [],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "j2OsH9XK00GW;;GGgQpC00h4;;Gp",
+      "url": "https://imageproxy.wolt.com/assets/67335eba29cd4b694e52af9e"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 50,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "45-55"
+    },
+    "estimate_range": "45-55",
+    "franchise": "",
+    "id": "66e18a05d00f1011e5b030c8",
+    "location": [
+      69.61320911,
+      42.31664142
+    ],
+    "name": "Каусар",
+    "online": true,
+    "price_range": 1,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.0,
+      "volume": 359
+    },
+    "short_description": "Семейный ресторан с доступными ценами",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Семейный ресторан с доступными ценами"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "kausar-shymkent",
+    "tags": [
+      "напитки"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "7dd5b2cfc139d366dc1d2fc3",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/66fea8e107aa114f2b3b055b"
+        },
+        "name": "Бешбармак \"Эконом\"",
+        "price": 288000
+      },
+      {
+        "currency": "KZT",
+        "id": "2eb80f0fcebc34233cd81879",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/66fea8c107aa114f2b3b0558"
+        },
+        "name": "Ташкентский плов",
+        "price": 192000
+      },
+      {
+        "currency": "KZT",
+        "id": "05a740a713a4421ed55a801e",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/66fea37d83d41760a6ad0a47"
+        },
+        "name": "Нарын с казы",
+        "price": 212500
+      },
+      {
+        "currency": "KZT",
+        "id": "91bc47674eb336c4dcde6a29",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/66e45666591b350916dfde31"
+        },
+        "name": "Гуйру сао-мянь",
+        "price": 224000
+      },
+      {
+        "currency": "KZT",
+        "id": "21364afcbdb52c28e0798079",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/66e458d0591b350916dfde51"
+        },
+        "name": "Бешбармак \"Элит\"",
+        "price": 383000
+      },
+      {
+        "currency": "KZT",
+        "id": "007be04176f64519c56cc896",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/66fea41d83d41760a6ad0a50"
+        },
+        "name": "Салат оливье с мясом",
+        "price": 186000
+      },
+      {
+        "currency": "KZT",
+        "id": "54bd1ad6a4f403292a72ee8c",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/66fea8356ab10a46a4604691"
+        },
+        "name": "Гуйру лагман",
+        "price": 224000
+      },
+      {
+        "currency": "KZT",
+        "id": "bf7a30bbba51024721e8ff72",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/66fea38c83d41760a6ad0a48"
+        },
+        "name": "Суп \"Солянка\"",
+        "price": 215000
+      },
+      {
+        "currency": "KZT",
+        "id": "751f5bc23199bbdc88cb9a90",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/66e4549a591b350916dfde25"
+        },
+        "name": "Шурпа из баранины",
+        "price": 212500
+      },
+      {
+        "currency": "KZT",
+        "id": "c9f8a72862d537478df59ed8",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/66fea03c6ab10a46a4604599"
+        },
+        "name": "Паста \"Альфредо\"",
+        "price": 282000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "Momyshuly 3",
+    "badges": [],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "ji:e3ykPHcLcGXkQtCCGT;CGp4pl",
+      "url": "https://imageproxy.wolt.com/assets/6732087c5521ce1fc34416c5"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 45,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "40-50"
+    },
+    "estimate_range": "40-50",
+    "franchise": "",
+    "id": "5f8066e4d12b5470347e8aaf",
+    "location": [
+      69.58899089,
+      42.31767892
+    ],
+    "name": "The Papa Momyshuly",
+    "online": true,
+    "price_range": 1,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.6,
+      "volume": 134
+    },
+    "short_description": "Фастфуд высокого качества 🍔🍟🌯",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Фастфуд высокого качества 🍔🍟🌯"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "the-papa-momyshuly",
+    "tags": [
+      "бургер",
+      "десерт",
+      "пицца"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "fb1d8727f0fe3ed35ad08ead",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f8064d80907964433e949b1/af8a949a-1e16-11ed-9315-46968a11484b_______.jpeg"
+        },
+        "name": "Фирменная пицца \"Салями\"",
+        "price": 259000
+      },
+      {
+        "currency": "KZT",
+        "id": "ebd168f56301b9a346ec8832",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f8064d80907964433e949b1/245fbc5c-1e15-11ed-a1b9-aac40a523eb3__________.jpeg"
+        },
+        "name": "Фирменная  пицца \"Пепперони\"",
+        "price": 259000
+      },
+      {
+        "currency": "KZT",
+        "id": "95ecc0d25b1de6fcbb8d4c2f",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f8064d80907964433e949b1/25d6afa4-0d6d-11ed-9104-626c59ab3a79_____.jpeg"
+        },
+        "name": "Филадельфия",
+        "price": 329000
+      },
+      {
+        "currency": "KZT",
+        "id": "151960c5b0d45e21cf7bc633",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f8064d80907964433e949b1/ca4e9d1e-1e14-11ed-887c-7aff4a9c600a__________.jpeg"
+        },
+        "name": "Фирменная пицца  \"Маргарита\"",
+        "price": 259000
+      },
+      {
+        "currency": "KZT",
+        "id": "f652e291b33db0a502c6dad4",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/673cfe7efb6ca60cbd8e1a5b"
+        },
+        "name": "Фирменная пицца \"TheПАПА\"",
+        "price": 279000
+      },
+      {
+        "currency": "KZT",
+        "id": "8fa8959e10db447878fe3536",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f8064d80907964433e949b1/2cd12ca2-0d6e-11ed-b6f4-a260fd0c6f86____________.jpeg"
+        },
+        "name": "Ролл Цезарь",
+        "price": 299000
+      },
+      {
+        "currency": "KZT",
+        "id": "1ad7bc88284f7243b4d74271",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f8064d80907964433e949b1/6bb83708-0d6e-11ed-907f-527b77f118f6___________________.jpeg"
+        },
+        "name": "Ролл Унаги Вулкан",
+        "price": 319000
+      },
+      {
+        "currency": "KZT",
+        "id": "83b2d469561ca89907025ec9",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/673d3212fb6ca60cbd8e1bc2"
+        },
+        "name": "Фирменная пицца Альфредо",
+        "price": 279000
+      },
+      {
+        "currency": "KZT",
+        "id": "a60efa86ba9509226ac35f76",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/691c5e7cc4640902761921bb"
+        },
+        "name": "Ролл Сэндвич Лосось",
+        "price": 299000
+      },
+      {
+        "currency": "KZT",
+        "id": "01d9f69b95791aad68a8183e",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/67cb4faccc4a3916eb9609bf"
+        },
+        "name": "Стрипсы куриные",
+        "price": 219000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "пр. Байдибек би, 25",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 45,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "40-50"
+    },
+    "estimate_range": "40-50",
+    "franchise": "",
+    "id": "6215fffcac7fea1e5b9957c2",
+    "location": [
+      69.61519719,
+      42.35385787
+    ],
+    "name": "Eldorado",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 7.0,
+      "volume": 118
+    },
+    "short_description": "Eldorado",
+    "short_description_v2": {
+      "lang": "en",
+      "value": "Eldorado"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "eldorado-1",
+    "tags": [
+      "пицца",
+      "суши"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "662d383d926d7ed8e3a2a4bf",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6238b4d9fc33149c04aa85da/0ae39394-04bd-11ef-b88f-ba6c7041bd5e_dsc00069.jpg"
+        },
+        "name": "Цезарь запеченный",
+        "price": 310000
+      },
+      {
+        "currency": "KZT",
+        "id": "a709cd8d868f8fc24505a69b",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6238b4d9fc33149c04aa85da/333921ba-04b3-11ef-a0df-e2d75a14fee3_dsc09940.jpg"
+        },
+        "name": "November Deal: Сырная пицца",
+        "price": 285000
+      },
+      {
+        "currency": "KZT",
+        "id": "6238d68568faf4ec5588dd7a",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6238b4d9fc33149c04aa85da/cf223974-ac60-11ed-a895-cea6e8a4a67e_dsc09783.jpeg"
+        },
+        "name": "Пепперонни",
+        "price": 365000
+      },
+      {
+        "currency": "KZT",
+        "id": "6238d6600f142d05f09d4a2a",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6238b4d9fc33149c04aa85da/471eda28-ac60-11ed-bc59-22b7b450ade1_dsc09577.jpeg"
+        },
+        "name": "Мексикано",
+        "price": 375000
+      },
+      {
+        "currency": "KZT",
+        "id": "6238d7aee4e2490b499d4c69",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6238b4d9fc33149c04aa85da/5a84ea50-abd2-11ed-b8db-aeac2c916702_dsc00023.jpeg"
+        },
+        "name": "Ролл Филадельфия",
+        "price": 320000
+      },
+      {
+        "currency": "KZT",
+        "id": "6238d6407bd7c29e43d4b7fd",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6238b4d9fc33149c04aa85da/f124f134-ac5f-11ed-b316-1a790aedf367_dsc09565.jpeg"
+        },
+        "name": "Болоньезе",
+        "price": 375000
+      },
+      {
+        "currency": "KZT",
+        "id": "6238d6a6a4b6e66f51e79ade",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6238b4d9fc33149c04aa85da/3bd244fa-ac62-11ed-bd81-a269bad45869_dsc09834.jpeg"
+        },
+        "name": "Салями",
+        "price": 365000
+      },
+      {
+        "currency": "KZT",
+        "id": "6238d7ded84633d939e47050",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6238b4d9fc33149c04aa85da/b57d27de-ac62-11ed-ae2b-12af756d3937_dsc09973.jpeg"
+        },
+        "name": "Эльдорадо",
+        "price": 365000
+      },
+      {
+        "currency": "KZT",
+        "id": "6238d860b9e1691550aa5e73",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6238b4d9fc33149c04aa85da/6cca51c8-ac63-11ed-90b5-065cd3f8f7d7_dsc09359.jpeg"
+        },
+        "name": "Чикен крылья",
+        "price": 320000
+      },
+      {
+        "currency": "KZT",
+        "id": "6238d62686245beee3e73720",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6238b4d9fc33149c04aa85da/a44232c8-ac5f-11ed-a17d-cea6e8a4a67e_dsc09582.jpeg"
+        },
+        "name": "Маргарита",
+        "price": 265000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "пр.Республики 6а",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 60,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "55-65"
+    },
+    "estimate_range": "55-65",
+    "franchise": "",
+    "id": "653a622b4a2ad7c26ae5d2c2",
+    "location": [
+      69.58251203,
+      42.31895958
+    ],
+    "name": "Алтын Топчан",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.4,
+      "volume": 662
+    },
+    "short_description": "Галерея Восточной кухни✨",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Галерея Восточной кухни✨"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "zolotoi-topchan",
+    "tags": [],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "107999da7e8e6617cff6b59b",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/67599b3333d8b646b50326a4"
+        },
+        "name": "Бесбармак",
+        "price": 272000
+      },
+      {
+        "currency": "KZT",
+        "id": "d297c157fac9577e433df7ff",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6759fbf833d8b646b5032eb6"
+        },
+        "name": "Манты",
+        "price": 179000
+      },
+      {
+        "currency": "KZT",
+        "id": "4facd39b9eef54241ac51de7",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6757f241466c2308cf8821cb"
+        },
+        "name": "Хачапури по мегрельски",
+        "price": 195000
+      },
+      {
+        "currency": "KZT",
+        "id": "3d9cdd45f4c49edb5eb31bf7",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6759c6010ec5bc0fde36d6c4"
+        },
+        "name": "Мужской каприз",
+        "price": 180000
+      },
+      {
+        "currency": "KZT",
+        "id": "0d709d19dbf23ea01d77f2ac",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6757f288466c2308cf8821d4"
+        },
+        "name": "Фри с мясом",
+        "price": 185000
+      },
+      {
+        "currency": "KZT",
+        "id": "6d11686ac50ad570c5066712",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6757f1d9466c2308cf8821bd"
+        },
+        "name": "Пицца пепперони",
+        "price": 240000
+      },
+      {
+        "currency": "KZT",
+        "id": "a85c75c23cb1066446fd24e9",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6757f1ea33d8b646b502f85c"
+        },
+        "name": "Хачапури по аджарски",
+        "price": 200000
+      },
+      {
+        "currency": "KZT",
+        "id": "21438cdb08221ae35e226521",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6757ef1d0ec5bc0fde369d1f"
+        },
+        "name": "Гуйру цомян",
+        "price": 166000
+      },
+      {
+        "currency": "KZT",
+        "id": "cc062de89ede7ca406e58e3d",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6757f12633d8b646b502f852"
+        },
+        "name": "Пицца курица с грибами",
+        "price": 210000
+      },
+      {
+        "currency": "KZT",
+        "id": "cd24d4d4b99aa3b81f0d8e12",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6759f9bb466c2308cf885e07"
+        },
+        "name": "Хасып 500 гр",
+        "price": 210000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "Бейбитшилик 6",
+    "badges": [
+      {
+        "text": "Новый",
+        "variant": "primary"
+      }
+    ],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "j3mQNYhG0zqGWWlDhDKG02KF;JK6",
+      "url": "https://imageproxy.wolt.com/assets/691c60c2765a8ef53e40e3c2"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 45,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "40-50"
+    },
+    "estimate_range": "40-50",
+    "franchise": "",
+    "id": "691c53e1a11de086e07a5f77",
+    "location": [
+      69.58503578125124,
+      42.31872470929096
+    ],
+    "name": "Salam Bro Arbat",
+    "online": true,
+    "price_range": 1,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.2,
+      "volume": 23
+    },
+    "short_description": "Вкуснейшие бургеры вас заждались 🍔",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Вкуснейшие бургеры вас заждались 🍔"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "salam-bro-arbat",
+    "tags": [
+      "бургер"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "417d75195d1713f6383d8287",
+        "image": {
+          "blurhash": "jjMqGscyLcqVX;l4h4GXrcncOSKr",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6305ea21e89249bf93bcdb2f/d8c3d73c-fca4-11ed-8eb1-0246db7b83d3___________2_2.jpg"
+        },
+        "name": "Комбо для двоих №3 (кур+кур)",
+        "price": 515000
+      },
+      {
+        "currency": "KZT",
+        "id": "76049926c93a1af004d9fa64",
+        "image": {
+          "blurhash": "jjMqGscyLcqVX;l4h4GXrcncOSKr",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6305ea21e89249bf93bcdb2f/cfd6d99e-fca4-11ed-99ee-0246db7b83d3___________2_2.jpg"
+        },
+        "name": "Комбо для двоих №2 (гов+гов)",
+        "price": 525000
+      },
+      {
+        "currency": "KZT",
+        "id": "9e05aecb604dea837b6a5cfb",
+        "image": {
+          "blurhash": "jhMW:B8yLdDbX;h4h4LbhBLtOGl5",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6305ea21e89249bf93bcdb2f/c52301f8-fca4-11ed-9c17-be6257f753e7___________2_1.jpg"
+        },
+        "name": "Комбо для двоих №1 (гов+кур)",
+        "price": 515000
+      },
+      {
+        "currency": "KZT",
+        "id": "30caaae8a88a0b65357e5371",
+        "image": {
+          "blurhash": "jeJa6g4hT;Oj;;TcncuXPdTdgQKX",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6305ea21e89249bf93bcdb2f/6e02c568-fca2-11ed-aa08-76b6e84c6cce_2_______________.png"
+        },
+        "name": "Чизбургер двойной говяжий",
+        "price": 205000
+      },
+      {
+        "currency": "KZT",
+        "id": "0a2a7b8ffc600c0936f38d5d",
+        "image": {
+          "blurhash": "jfHFG74ynKOA;;JRnclmTuTtF4KY",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6305ea21e89249bf93bcdb2f/32bd0838-fca2-11ed-abd1-f65e6f265ec0_2_______________.png"
+        },
+        "name": "Гамбургер двойной говяжий",
+        "price": 185000
+      },
+      {
+        "currency": "KZT",
+        "id": "ca8aa32b6e73b14083b3c322",
+        "image": {
+          "blurhash": "jgJqag4yP;OA;;PbncGXPdTdF4GI",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6305ea21e89249bf93bcdb2f/276d242c-fca2-11ed-b3cc-b656accce599_2_______________.png"
+        },
+        "name": "Гамбургер двойной куриный",
+        "price": 170000
+      },
+      {
+        "currency": "KZT",
+        "id": "c9f6c337afc423ca52c91c5e",
+        "image": {
+          "blurhash": "jcFoZY;;bu9I;;qXLcKFPucPJ4lk",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6305ea21e89249bf93bcdb2f/78013e46-fca2-11ed-919c-fa4760f82b46_2________________.jpg"
+        },
+        "name": "Гамбургер Микс",
+        "price": 180000
+      },
+      {
+        "currency": "KZT",
+        "id": "7cd85158402213b13817d829",
+        "image": {
+          "blurhash": "jfGFq24hjuOQ;;pkjcBVPdTtNlGY",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6305ea21e89249bf93bcdb2f/6392f666-fca2-11ed-a4fd-66a6b28f4273_2_______________.png"
+        },
+        "name": "Чизбургер двойной куриный",
+        "price": 190000
+      },
+      {
+        "currency": "KZT",
+        "id": "22cdca6e101a4b46fc31117b",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6305ea21e89249bf93bcdb2f/457ca13a-fca3-11ed-b253-ca245699a4cd________.jpg"
+        },
+        "name": "Наггетсы 20 шт",
+        "price": 279000
+      },
+      {
+        "currency": "KZT",
+        "id": "69817f3124914afb5daea22c",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/670e772535b6997fcf836785"
+        },
+        "name": "NANO Burger (куриный острый)",
+        "price": 169000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "проспект Тауке Хана, 81",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 55,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "50-60"
+    },
+    "estimate_range": "50-60",
+    "franchise": "",
+    "id": "60b89f845fb4e376050d342c",
+    "location": [
+      69.61457029,
+      42.31446611
+    ],
+    "name": "Мантная №1",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.6,
+      "volume": 328
+    },
+    "short_description": "Мантная №1 🥟",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Мантная №1 🥟"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "manty-tauke-khan",
+    "tags": [
+      "ближневосточный"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "682222860a2f2e8df7a3f83b",
+        "image": {
+          "blurhash": "URO3wcW?pKt8-;ogRjRjThjYoIj?t7aeRjfk",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/60b89fba2bcaec229430fefc/728671ee-2f4e-11f0-a65b-76d25d15c27f_b9acc28a7c2154fdcb6647ceec609ee4.jpeg"
+        },
+        "name": "Манты домашние (6шт)",
+        "price": 199000
+      },
+      {
+        "currency": "KZT",
+        "id": "682222860a2f2e8df7a3f839",
+        "image": {
+          "blurhash": "UGIqu+wPr_~p8xxCxCen00%fx@oc%fS$tQMx",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/60b89fba2bcaec229430fefc/12e4de38-c463-11f0-bdd5-c6b9a137ebc4_1616467dd9f93f6c51802d3875442b22.jpeg"
+        },
+        "name": "Сет семейный №3",
+        "price": 800000
+      },
+      {
+        "currency": "KZT",
+        "id": "6878f976f892a44304453a35",
+        "image": {
+          "blurhash": "UGFrkc~o-;M~8_kXRPoc009GM{Ri^*Iot8t8",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/60b89fba2bcaec229430fefc/b2180940-4c53-11f0-880c-ea94f730f13a_eff09e3dd66b73b668aa59afe4350593.jpeg"
+        },
+        "name": "Сет семейный №1",
+        "price": 1080000
+      },
+      {
+        "currency": "KZT",
+        "id": "682222860a2f2e8df7a3f83d",
+        "image": {
+          "blurhash": "UGNK9c%LyZs.x]s:Rjoft:oJMbWEM{oft6WB",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/60b89fba2bcaec229430fefc/4dd67ce4-6311-11f0-b915-469637e98c06_e51bbf995c85fa6270ca3a6ce11121e1.jpeg"
+        },
+        "name": "Манты с мясом и картофелем (6шт)",
+        "price": 199000
+      },
+      {
+        "currency": "KZT",
+        "id": "682222860a2f2e8df7a3f83f",
+        "image": {
+          "blurhash": "USNwG:jrx^of-:jZRjaypfofjEj[WrkCWAj@",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/60b89fba2bcaec229430fefc/728aa52a-2f4e-11f0-a65b-76d25d15c27f_223d404f905f3478238b76eb72775ca8.jpeg"
+        },
+        "name": "Манты с рубленым мясом (6шт)",
+        "price": 199000
+      },
+      {
+        "currency": "KZT",
+        "id": "682222860a2f2e8df7a3f831",
+        "image": {
+          "blurhash": "U8Jj@-?dF}4;009D4.NMyst-Djn}?Fv#-=bv",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/60b89fba2bcaec229430fefc/749a2c1c-4373-11f0-a9ae-be3b61210366_8e18b1787af114696154d9bc3fa0148d.jpeg"
+        },
+        "name": "Комбо \"Домашние манты\"  ",
+        "price": 320000
+      },
+      {
+        "currency": "KZT",
+        "id": "68b68a000393dd687de3dcf9",
+        "image": {
+          "blurhash": "UION5qxut:oex]ofRjj]cbjsVWWCM{bHt7bH",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/60b89fba2bcaec229430fefc/50b18284-87c3-11f0-a114-5e598ba6e749_ddc4cfba8b26369dcfe47f4533aed479.jpeg"
+        },
+        "name": "Манты с мясом и тыквой (6шт)",
+        "price": 199000
+      },
+      {
+        "currency": "KZT",
+        "id": "682222860a2f2e8df7a3f837",
+        "image": {
+          "blurhash": "U9HK|Sh$8yR|90%O~p9Y4U_2-njY%eT0E1V]",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/60b89fba2bcaec229430fefc/7281d0da-2f4e-11f0-a65b-76d25d15c27f_1fdfeb0b2b3ea5a487b0faa309ef2ece.jpeg"
+        },
+        "name": "Сет семейный №2",
+        "price": 1230000
+      },
+      {
+        "currency": "KZT",
+        "id": "6852d271f93090c713c3ccd1",
+        "image": {
+          "blurhash": "UHK15YmkO@xtM|W?S%kWysi^m-kW$~xt$gof",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/60b89fba2bcaec229430fefc/b21cfa90-4c53-11f0-880c-ea94f730f13a_4ff250fc6340dc507c020c17cb8554da.jpeg"
+        },
+        "name": "Средний жареный сет",
+        "price": 600000
+      },
+      {
+        "currency": "KZT",
+        "id": "682222860a2f2e8df7a3f845",
+        "image": {
+          "blurhash": "UZNA3Pof*0t7x]aeV@a|*0ofMxjZV[j[oyay",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/60b89fba2bcaec229430fefc/728f615a-2f4e-11f0-a65b-76d25d15c27f_2fe04db670012850dcd24e6dfdd38ea4.jpeg"
+        },
+        "name": "Жареные манты с рубленым мясом (6шт)",
+        "price": 199000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "Проспект Бауыржан Момышулы, 147/2",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 35,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "30-40"
+    },
+    "estimate_range": "30-40",
+    "franchise": "",
+    "id": "64fb081c1157ca97810cc1b2",
+    "location": [
+      69.57209539,
+      42.34373942
+    ],
+    "name": "DÖNERIM by Billy",
+    "online": true,
+    "price_range": 1,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.8,
+      "volume": 109
+    },
+    "short_description": "DÖNERIM by Billy - TAZALYQ. DÄM. SAPA. 🇰🇿",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "DÖNERIM by Billy - TAZALYQ. DÄM. SAPA. 🇰🇿"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "dnerim-by-billy",
+    "tags": [
+      "донер",
+      "шаурма"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "813b059350bc91eae64e0ce4",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68db9ed90edc8469365384ff"
+        },
+        "name": "Комбо Tez-Tez N*1",
+        "original_price": 259000,
+        "price": 194250
+      },
+      {
+        "currency": "KZT",
+        "id": "64fecaedad1ee00d466ce2d4",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/64fb082d4bb9d9b7350a1c7a/f42034e0-6c6f-11ee-99d0-a642f2ddcf54_fb6820df_d59a_4ed6_92fb_f454db9b5790.jpeg"
+        },
+        "name": "Донер стандарт тауық етімен",
+        "price": 170000
+      },
+      {
+        "currency": "KZT",
+        "id": "64fecaa4fdfc44a95fc06271",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/67a013f63a026e62a62223b5"
+        },
+        "name": "Донер стандарт сиыр етімен",
+        "price": 190000
+      },
+      {
+        "currency": "KZT",
+        "id": "64fecb0d8b2f083f40f051ed",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/64fb082d4bb9d9b7350a1c7a/f042c0ee-6c70-11ee-90d1-aac7effbb28c_2c205fa3_ae6c_4818_b93e_1b872edb5c33.jpeg"
+        },
+        "name": "Донер 1.5 есе тауық етімен",
+        "price": 239000
+      },
+      {
+        "currency": "KZT",
+        "id": "64fecabf5c0b098550ad5c80",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/64fb082d4bb9d9b7350a1c7a/a809ec32-ed6a-11ee-a408-3ed99c620997_img_7746.png"
+        },
+        "name": "Донер 1.5 есе сиыр етімен",
+        "price": 249000
+      },
+      {
+        "currency": "KZT",
+        "id": "64fecad696cd273fbc9df21c",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/64fb082d4bb9d9b7350a1c7a/0bd0ee90-6b4e-11ee-92dd-92c6aac71c0f_c2f5cf6d_4212_404a_83db_aa1016b7e73d.png"
+        },
+        "name": "Донер 2 есе сиыр етімен",
+        "price": 289000
+      },
+      {
+        "currency": "KZT",
+        "id": "27baf4641e734ca1a155039a",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/67d392e71f118e363e6251f3"
+        },
+        "name": "Микс 1,5 есе етімен донер тауық+сиыр",
+        "price": 249000
+      },
+      {
+        "currency": "KZT",
+        "id": "b7775a312e3f7608fad2cfcf",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/67d7e16f16ab34274eb7828f"
+        },
+        "name": "Микс донер Говяжье+куриное мясо Стандарт",
+        "price": 190000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "проспект Республика 12/2",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 45,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "40-50"
+    },
+    "estimate_range": "40-50",
+    "franchise": "",
+    "id": "68946464f28e52fa3be0e873",
+    "location": [
+      69.5798702,
+      42.3159728
+    ],
+    "name": "SYR STREET FOOD",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.6,
+      "volume": 188
+    },
+    "short_description": "😋Шеберлікпен жасалған дәм🔥",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "😋Шеберлікпен жасалған дәм🔥"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "syr-street-food",
+    "tags": [
+      "бургер"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "68d3d44cd7cf0b36854f2d78",
+        "image": {
+          "blurhash": "UOMtEg-;%hM{r=M{IUof?wWBR4tQD$xu%MWB",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/689cf7d8296830b19ed3dae2/423f874c-9938-11f0-8448-06a893d71dfe_bbc44e8e50f8923a774d835b32a3df49.jpeg"
+        },
+        "name": "Бургер Монстр",
+        "price": 249000
+      },
+      {
+        "currency": "KZT",
+        "id": "68d3d44cd7cf0b36854f2d82",
+        "image": {
+          "blurhash": "UPOM?B%M%#R*xFRjMxs:.TbHR4s:Dht7x^Wq",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/689cf7d8296830b19ed3dae2/424a346c-9938-11f0-8448-06a893d71dfe_5f89e99e5c45b9600967248565af6ccb.jpeg"
+        },
+        "name": "Биг бургер говяжий",
+        "price": 209000
+      },
+      {
+        "currency": "KZT",
+        "id": "68d3d44cd7cf0b36854f2d5e",
+        "image": {
+          "blurhash": "UUL|=Y?v%$s:o0WBozt7*0adMwR%X8t7V@R*",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/689cf7d8296830b19ed3dae2/421dc224-9938-11f0-8448-06a893d71dfe_a546f6950717212f10efcfeb3549b0ae.jpeg"
+        },
+        "name": "Том ям с морепродуктами",
+        "price": 289000
+      },
+      {
+        "currency": "KZT",
+        "id": "68d3d44cd7cf0b36854f2dae",
+        "image": {
+          "blurhash": "UDEU41xa0#axxZazS2f602Rj}Xa#Efoewya|",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/689cf7d8296830b19ed3dae2/42793190-9938-11f0-8448-06a893d71dfe_3f5416b63325d8ae2b6b2cb866fb953c.jpeg"
+        },
+        "name": "Пицца Пепперони",
+        "price": 270000
+      },
+      {
+        "currency": "KZT",
+        "id": "68d3d44cd7cf0b36854f2d64",
+        "image": {
+          "blurhash": "URMQbO?H%~W;%MoLR*t8ysozMcs.SzxuV@Ri",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/689cf7d8296830b19ed3dae2/4222b81a-9938-11f0-8448-06a893d71dfe_ce3e1a933e7bcdf18837a12e3c9aea7f.jpeg"
+        },
+        "name": "Том ям с креветками",
+        "price": 245000
+      },
+      {
+        "currency": "KZT",
+        "id": "68d3d44cd7cf0b36854f2dd0",
+        "image": {
+          "blurhash": "UoLp~wR*Sie-smxuS4ad?wjYn%t6JBIVxDWY",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/689cf7d8296830b19ed3dae2/42a44092-9938-11f0-8448-06a893d71dfe_17bc8125d6a87b9c33eec89dabdb5b00.jpeg"
+        },
+        "name": "Цезарь  запеченный",
+        "price": 230000
+      },
+      {
+        "currency": "KZT",
+        "id": "68d3d44cd7cf0b36854f2d90",
+        "image": {
+          "blurhash": "UVNAVL%M%$Rl$%RjM{j[.TbIMds,E0t7xaf7",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/689cf7d8296830b19ed3dae2/4253e372-9938-11f0-8448-06a893d71dfe_569fdb7bf993ddc73aea7b14b1538515.jpeg"
+        },
+        "name": "Биг чикен бургер ",
+        "price": 199000
+      },
+      {
+        "currency": "KZT",
+        "id": "68d3d44cd7cf0b36854f2d88",
+        "image": {
+          "blurhash": "UfL|[fxutmWXrqRjR+bH*0WXR5oL9ZkCsmoL",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/689cf7d8296830b19ed3dae2/424e1852-9938-11f0-8448-06a893d71dfe_5cdc0d2a2b84073f47416be9555a8170.jpeg"
+        },
+        "name": "Куриный стейк-бургер",
+        "price": 169000
+      },
+      {
+        "currency": "KZT",
+        "id": "68d3d44cd7cf0b36854f2d92",
+        "image": {
+          "blurhash": "UJN,uV-p.TNG-VM{D%of*0R+Mcs.Dhxu-=R*",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/689cf7d8296830b19ed3dae2/4256e81a-9938-11f0-8448-06a893d71dfe_9f2481298dffbb6510564ae995be4591.jpeg"
+        },
+        "name": "Бургер Чикен стрип",
+        "price": 179000
+      },
+      {
+        "currency": "KZT",
+        "id": "68d3d44cd7cf0b36854f2d8a",
+        "image": {
+          "blurhash": "UNNAYTxu%hM|R5M{IUoe.TRkR4s.D$t7%MR*",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/689cf7d8296830b19ed3dae2/424f488a-9938-11f0-8448-06a893d71dfe_a4d53faa875f27c49c3dff5068e3405e.jpeg"
+        },
+        "name": "Чизбургер говяжий",
+        "price": 179000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "Желтоксан 15/2",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 35,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "30-40"
+    },
+    "estimate_range": "30-40",
+    "franchise": "",
+    "id": "6895d63ec9505f430d88060b",
+    "location": [
+      69.59460203,
+      42.32574159
+    ],
+    "name": "Doner na Argynbekova Желтоксан",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 7.6,
+      "volume": 30
+    },
+    "short_description": "Самые вкусные и сочные донеры, Настоящий «Шымкентский вкус»",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Самые вкусные и сочные донеры, Настоящий «Шымкентский вкус»"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "doner-na-argynbekova-zheltoksan",
+    "tags": [
+      "донер"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "31fa1ba5e16487d846bb938b",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/675357f6466c2308cf87eaab"
+        },
+        "name": "Донер стандарт",
+        "price": 170000
+      },
+      {
+        "currency": "KZT",
+        "id": "a5e497e7736ee47b3e21abee",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/675357f4466c2308cf87eaaa"
+        },
+        "name": "Донер 1.5",
+        "price": 220000
+      },
+      {
+        "currency": "KZT",
+        "id": "2c413af0a615df96ad9f9cbc",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/675357f3466c2308cf87eaa9"
+        },
+        "name": "Багет",
+        "price": 180000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "ул. Аскарова 24",
+    "badges": [],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "jhZcu0KFT;qGlFCoGFCoX;lFjfJV",
+      "url": "https://imageproxy.wolt.com/assets/680f745934cdec8ecdbe04a8"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 50,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "45-55"
+    },
+    "estimate_range": "45-55",
+    "franchise": "",
+    "id": "680a3594d61cf39e1d54a15d",
+    "location": [
+      69.57811208,
+      42.31878459
+    ],
+    "name": "Kebab House",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.0,
+      "volume": 98
+    },
+    "short_description": "Kebab House",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Kebab House"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "kebab-house2221",
+    "tags": [
+      "кебаб"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "8e01b2a22dd9174dd64ea34e",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6856fa3cfde5cbbcef5378af"
+        },
+        "name": "Хруштящие крылышки острые 8шт",
+        "price": 209000
+      },
+      {
+        "currency": "KZT",
+        "id": "4e5a972741fe88ef5df579e1",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6846d5736c58cd4ebb6994f5"
+        },
+        "name": "Пицца Пепперони",
+        "price": 239000
+      },
+      {
+        "currency": "KZT",
+        "id": "5eb3d34771f9bbdc40754a87",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68468b0e8efc87ff5e6c2840"
+        },
+        "name": "Хрустящие ножки 4 шт",
+        "price": 219000
+      },
+      {
+        "currency": "KZT",
+        "id": "5563398894009d03ddb5ed75",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6846d0ab8efc87ff5e6c377c"
+        },
+        "name": "Пицца Маргарита",
+        "price": 189000
+      },
+      {
+        "currency": "KZT",
+        "id": "ecbd11b091a7601fc5469395",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6846d5403be82e0c2b69a9e0"
+        },
+        "name": "Пицца Kebab House куриный",
+        "price": 279000
+      },
+      {
+        "currency": "KZT",
+        "id": "64ab141413fc4a287c7ad7ce",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6846cd228efc87ff5e6c36b8"
+        },
+        "name": "Люля кебаб",
+        "price": 269000
+      },
+      {
+        "currency": "KZT",
+        "id": "653c41346210edb5f485016a",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6856fa470eaf2b3c054f0fbf"
+        },
+        "name": "Турецкие котлеты",
+        "price": 289000
+      },
+      {
+        "currency": "KZT",
+        "id": "aff038be2631a923d4c67a5f",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6856fa7c0eaf2b3c054f0fc1"
+        },
+        "name": "Люля кебаб острый",
+        "price": 269000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "Шымкент, ул. Байтурсынова 81",
+    "badges": [
+      {
+        "text": "Новый",
+        "variant": "primary"
+      }
+    ],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "j2mStlcg8hLuKXpCGFBT00T;XLkO",
+      "url": "https://imageproxy.wolt.com/assets/69368a9637f78895f880ea49"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 25,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "20-30"
+    },
+    "estimate_range": "20-30",
+    "franchise": "",
+    "id": "693182d99289d30ff4005029",
+    "location": [
+      69.60111566,
+      42.33931447
+    ],
+    "name": "Durum Baitursynova",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "short_description": "Сочные Дурум от шеф-повара!",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Сочные Дурум от шеф-повара!"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "durumbaitursynova",
+    "tags": [
+      "донер",
+      "кебаб"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "08f347e374feab7d7b99ac7c",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/692c3ec21f847ea89874fe4a"
+        },
+        "name": "Дурум с курицей",
+        "original_price": 219000,
+        "price": 189000
+      },
+      {
+        "currency": "KZT",
+        "id": "071cc592cfb922d58febf385",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/692f069c6e79965597dddf66"
+        },
+        "name": "Дурум с курицей",
+        "original_price": 379000,
+        "price": 299000
+      },
+      {
+        "currency": "KZT",
+        "id": "6c7b3265487bdd4a2e047e90",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/692c3eff4be0f0d2140feb12"
+        },
+        "name": "Дурум с говядиной",
+        "original_price": 299000,
+        "price": 249000
+      },
+      {
+        "currency": "KZT",
+        "id": "cdf470945d5a1c8869dbe1d0",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/692f064f1f847ea89875cf76"
+        },
+        "name": "Дурум с курицей 2х",
+        "original_price": 409000,
+        "price": 359000
+      },
+      {
+        "currency": "KZT",
+        "id": "ebef138fdc930d53c754cae2",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/692c3eeb4be0f0d2140feb10"
+        },
+        "name": "Дурум с курицей 2х",
+        "original_price": 299000,
+        "price": 229000
+      },
+      {
+        "currency": "KZT",
+        "id": "6827414a373d873ec6e3997d",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/692f057a7e111a7234868b78"
+        },
+        "name": "Дурум с говядиной",
+        "original_price": 409000,
+        "price": 369000
+      },
+      {
+        "currency": "KZT",
+        "id": "995f079adbb8e3cf221c4ff2",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/692f067e6e79965597dddef3"
+        },
+        "name": "Дурум с говядиной 2х",
+        "price": 439000
+      },
+      {
+        "currency": "KZT",
+        "id": "e7f85590714a36ee05422226",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/692c3f104be0f0d2140feb14"
+        },
+        "name": "Дурум с говядиной 2х",
+        "original_price": 399000,
+        "price": 329000
+      },
+      {
+        "currency": "KZT",
+        "id": "a626a0a8cf9de10a26919f6f",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/692f05877e111a7234868b9f"
+        },
+        "name": "Бургер с курицей",
+        "original_price": 219000,
+        "price": 189000
+      },
+      {
+        "currency": "KZT",
+        "id": "e066cf13f39df9b3945711c4",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/692c3f1e4be0f0d2140feb16"
+        },
+        "name": "Дурум ассорти 2x",
+        "original_price": 399000,
+        "price": 319000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "Republic ave, 14/1",
+    "badges": [],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "U0JS.6o@9W-:x@WUaxj[00s;?KNEXKs;ogay",
+      "url": "https://imageproxy.wolt.com/mes-image/da6ac1bf-6a94-4145-ab3d-0bb9c126d180/1ad6ba95-97e4-46aa-bf08-fc850f5c1d85"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 40,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "35-45"
+    },
+    "estimate_range": "35-45",
+    "franchise": "",
+    "id": "5f7ffa49dc13ec01db31c740",
+    "location": [
+      69.5796938,
+      42.3153331
+    ],
+    "name": "Плов в Коробочке на Республике",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.0,
+      "volume": 182
+    },
+    "short_description": "Просто! Быстро! Вкусно! 🍟",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Просто! Быстро! Вкусно! 🍟"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "plov-v-korobochke-garazh",
+    "tags": [
+      "Центральноазиатская"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "692ed22edcb5556092d81db5",
+        "image": {
+          "blurhash": "UGH2D+tw02HatW-XV:KG0fRQwMo##~J5tT$m",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f800603df9c91e905480686/e36cfeca-cf74-11f0-8adb-16192a16a102_79c9092e_d762_4447_b305_51d1d7fc2c8d"
+        },
+        "name": "Wolt Комбо Плов L -20% ",
+        "price": 290000
+      },
+      {
+        "currency": "KZT",
+        "id": "692ed22edcb5556092d81daf",
+        "image": {
+          "blurhash": "UCDu@~oa00fBKSR-r.xo0Lt6~AM|Mut3xxIt",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f800603df9c91e905480686/e368d3a4-cf74-11f0-8adb-16192a16a102_af7fcd5b_c07f_4276_8429_65fb7250924d"
+        },
+        "name": "Wolt Комбо Цомян с говядиной -20% ",
+        "price": 300000
+      },
+      {
+        "currency": "KZT",
+        "id": "692ed22edcb5556092d81db3",
+        "image": {
+          "blurhash": "UCDu@~oa00fBKSR-r.xo0Lt6~AM|Mut3xxIt",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f800603df9c91e905480686/e36bb52e-cf74-11f0-8adb-16192a16a102_7225b2f9_af45_4f01_b5f2_2dc8a850c80c"
+        },
+        "name": "Wolt Комбо Цомян с курицей -20% ",
+        "price": 280000
+      },
+      {
+        "currency": "KZT",
+        "id": "682725cba8075bfc6b39eae3",
+        "image": {
+          "blurhash": "UDExYDXS01rD%~WBiIW;0fV?}ro}DPoftlae",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f80013883705c8659edd43b/37ae3872-324b-11f0-bd79-da093b5ad88f_c2ead668_8e73_4668_ae52_fc2b24caf77c"
+        },
+        "name": "Лагман Цомян",
+        "price": 199000
+      },
+      {
+        "currency": "KZT",
+        "id": "682725cba8075bfc6b39eadc",
+        "image": {
+          "blurhash": "UEFX;maJ00tmtnogrpn#01tR}@ITM^Rij_tR",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f80013883705c8659edd43b/2030025c-324b-11f0-bbff-be2b1642be32_1eb7de42_b331_432c_bd98_c9a7f06450cf"
+        },
+        "name": "Удон",
+        "price": 219000
+      },
+      {
+        "currency": "KZT",
+        "id": "682725cba8075bfc6b39eaca",
+        "image": {
+          "blurhash": "UGH2D+tw02HatW-XV:KG0fRQwMo##~J5tT$m",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f80013883705c8659edd43b/202dc578-324b-11f0-bbff-be2b1642be32_eb104994_6435_4670_813a_cc7ee05c6b19"
+        },
+        "name": "Комбо Плов L",
+        "price": 289000
+      },
+      {
+        "currency": "KZT",
+        "id": "692ed22edcb5556092d81db1",
+        "image": {
+          "blurhash": "UGH-Mw-.04VY%%s.sktP1OJ7RNR:=ZNfELaw",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f800603df9c91e905480686/e36a6a84-cf74-11f0-8adb-16192a16a102_8fa59354_f15c_47fa_a643_719ec6205c25"
+        },
+        "name": "Wolt Комбо Плов Семейный 1 кг -30%",
+        "price": 900000
+      },
+      {
+        "currency": "KZT",
+        "id": "682725cba8075bfc6b39ead9",
+        "image": {
+          "blurhash": "UADJ05WF00k6~ER%9rsq02Rj}=xv54s;=#Ns",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f80013883705c8659edd43b/2012b846-324b-11f0-bbff-be2b1642be32_24b1ff26_7643_4a1d_bc77_5af1f80f3e34"
+        },
+        "name": "Плов XL",
+        "price": 219000
+      },
+      {
+        "currency": "KZT",
+        "id": "682725cba8075bfc6b39eade",
+        "image": {
+          "blurhash": "URH.WfWB05M{^-tRNXRj0NRjxmoN9qoLVgkC",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f80013883705c8659edd43b/20356bde-324b-11f0-bbff-be2b1642be32_2b1bd675_98b5_4d1f_b281_3d06416dd7b5"
+        },
+        "name": "Лапша в сливочном соусе",
+        "price": 219000
+      },
+      {
+        "currency": "KZT",
+        "id": "682725cba8075bfc6b39eac9",
+        "image": {
+          "blurhash": "UCC?Agr;00T1b_R+n4xZ02SP~9$dm+xYXnIq",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f80013883705c8659edd43b/202508b6-324b-11f0-bbff-be2b1642be32_b35b11e9_7fd5_4f97_8a62_0be051334f3d"
+        },
+        "name": "Комбо Лапша в сливочном соусе",
+        "price": 299000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "ул. Туркестанская 2/4а",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 50,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "45-55"
+    },
+    "estimate_range": "45-55",
+    "franchise": "",
+    "id": "6506e28db9527a5ceb4877f7",
+    "location": [
+      69.59225293,
+      42.3163367
+    ],
+    "name": "Dora Pizza",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 7.4,
+      "volume": 143
+    },
+    "short_description": "Аппетитнее вместе 🍔",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Аппетитнее вместе 🍔"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "dora-pizza",
+    "tags": [
+      "пицца",
+      "суши",
+      "курица"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "6509b7cb09c7df890dafbc26",
+        "image": {
+          "blurhash": "j6rlh69b01;kNkd5GXXb0zBk;snd",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6507fd42a1bf0b235fa0fba1/a7238814-06e2-11ef-b084-aadd544d3c20______________________75_.png"
+        },
+        "name": "ЗАПЕЧЕННЫЙ C ЛОСОСЬЕМ (10шт)",
+        "price": 288000
+      },
+      {
+        "currency": "KZT",
+        "id": "6509b9884d9d26e4bc3e65a5",
+        "image": {
+          "blurhash": "j4rSlu4z00;:UxdqfuWR01dl;:Xt",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6507fd42a1bf0b235fa0fba1/64523290-06e4-11ef-87e3-c24ae1239368______________________86_.png"
+        },
+        "name": "ФИЛАДЕЛЬФИЯ (10шт)",
+        "price": 324000
+      },
+      {
+        "currency": "KZT",
+        "id": "6509b6e103efdd7058a230df",
+        "image": {
+          "blurhash": "j2A6FrSW00d8RlGWiWl502hl:ROX",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6507fd42a1bf0b235fa0fba1/e686f4f2-06e0-11ef-a815-828d6b1cfa69______________________70_.png"
+        },
+        "name": "САЛЯМИ (30см)",
+        "price": 324000
+      },
+      {
+        "currency": "KZT",
+        "id": "6509bac62046c70d6aceb471",
+        "image": {
+          "blurhash": "j3tChcgQ00XJTKd4kPTt03cQ;YXJ",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6507fd42a1bf0b235fa0fba1/0e34e184-06e7-11ef-bea1-626fedc84519______________________96_.png"
+        },
+        "name": "Куриные крылышки 25 шт",
+        "price": 504000
+      },
+      {
+        "currency": "KZT",
+        "id": "6509b56a2b466d219b8ce6ea",
+        "image": {
+          "blurhash": "j1ySRqIA00v:aXhlRlSY01jsZ5Qj",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6507fd42a1bf0b235fa0fba1/15be8ba6-06df-11ef-b791-eef5277e3040______________________61_.png"
+        },
+        "name": "ЧЕТЫРЕ СЕЗОНА (30см)",
+        "price": 324000
+      },
+      {
+        "currency": "KZT",
+        "id": "6509b51b8b89b4f1760f3af2",
+        "image": {
+          "blurhash": "j2A75dPb00cQSHxSiCFX01l5;ZPs",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6507fd42a1bf0b235fa0fba1/3d02c85e-06de-11ef-bd12-ca96c50a8b15______________________59_.png"
+        },
+        "name": "ВЕГЕТАРИАНА (30см)",
+        "price": 432000
+      },
+      {
+        "currency": "KZT",
+        "id": "6509b63f5baa9026ff9b4870",
+        "image": {
+          "blurhash": "j0ySZlR300bu;;SBcx9I00dqYzT9",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6507fd42a1bf0b235fa0fba1/1d4619d8-06e0-11ef-a211-92b8c8402be7______________________66_.png"
+        },
+        "name": "ДОРА ПИЦЦА ФИРМЕННЫЙ (30см)",
+        "price": 324000
+      },
+      {
+        "currency": "KZT",
+        "id": "6509b939789f384aebab886a",
+        "image": {
+          "blurhash": "j2olNi8z00;:;38zaZ;Z008Q;;;J",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6507fd42a1bf0b235fa0fba1/1229214a-06e4-11ef-b582-722d29074a45______________________84_.png"
+        },
+        "name": "АМЕРИКА ЖАРЕНЫЙ (10шт)",
+        "price": 288000
+      },
+      {
+        "currency": "KZT",
+        "id": "6509b4962a13af36b9c4ef50",
+        "image": {
+          "blurhash": "j2zD5iOG00eWNGqHiBJl02mG;lF5",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6507fd42a1bf0b235fa0fba1/80acd5b0-06dc-11ef-94b3-d6dd5a5494f9______________________56_.png"
+        },
+        "name": "ПЕППЕРОНИ ОСТРАЯ (30см)",
+        "price": 324000
+      },
+      {
+        "currency": "KZT",
+        "id": "6509bafc3910873717486ed0",
+        "image": {
+          "blurhash": "j4umdccz00;:rth4NlLd04d4;XTt",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6507fd42a1bf0b235fa0fba1/c3d2ff7c-06e6-11ef-96c9-0a6aee2f53e0______________________95_.png"
+        },
+        "name": "Куриные крылышки 16 шт",
+        "price": 372000
+      },
+      {
+        "currency": "KZT",
+        "id": "6509cd27c8cff11beab98711",
+        "image": {
+          "blurhash": "j1slJd;K000h0X54:k;saA9nNb;b",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6507fd42a1bf0b235fa0fba1/84c5795e-06d7-11ef-af69-c673554e32c1______________________45_.png"
+        },
+        "name": "СЕТ \"ЛАЙК\"",
+        "price": 948000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "Tynybayev 33",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 55,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "50-60"
+    },
+    "estimate_range": "50-60",
+    "franchise": "",
+    "id": "5f8056f89fce2769936a0969",
+    "location": [
+      69.60061005,
+      42.32016688
+    ],
+    "name": "Wok Wok",
+    "online": true,
+    "price_range": 3,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.8,
+      "volume": 175
+    },
+    "short_description": "Первое кафе паназиатской кухни в Шымкенте 🍥🥢🍜",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Первое кафе паназиатской кухни в Шымкенте 🍥🥢🍜"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "wok-wok",
+    "tags": [
+      "вок",
+      "китайский",
+      "тайский"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "5f83f92ccd369f2d1ac619ef",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f805e20162de7f89e97168c/1e5e6a1a-0c79-11eb-9d83-ae84e6608f80_____________1990__1_.jpeg"
+        },
+        "name": "Вулкан",
+        "price": 362900
+      },
+      {
+        "currency": "KZT",
+        "id": "5f83f88a6880e477c081e09f",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f805e20162de7f89e97168c/9f7c2dd4-0c7a-11eb-9bae-46c728af0fb4__________________2190___3_.jpeg"
+        },
+        "name": "Филадельфия",
+        "price": 450900
+      },
+      {
+        "currency": "KZT",
+        "id": "5f819c0507bfc1e7fd092d42",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f805e20162de7f89e97168c/5067c4c6-0c78-11eb-8ba8-52fb2f4fb784_____________________________.jpeg"
+        },
+        "name": "Асжапырақ пен сиыр етінен жасалған кеспе/Лапша из шпината с говядиной",
+        "price": 296900
+      },
+      {
+        "currency": "KZT",
+        "id": "5f819afda730335a51e4b08a",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f805e20162de7f89e97168c/8e2741d2-fe07-11ed-9491-f6f8dbbee425_______.jpg"
+        },
+        "name": "Асшаяндары қосылған том ям/Том ям с креветками",
+        "price": 517900
+      },
+      {
+        "currency": "KZT",
+        "id": "5f819aa5e77f93246dc7b181",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f805e20162de7f89e97168c/a330a2d6-fe06-11ed-bd9e-168c3e1b1cca_________.jpg"
+        },
+        "name": "Қытайша әзірленген сиыр еті қосылған тоқаштар/Пампушки с говядиной по-Китайски",
+        "price": 572900
+      },
+      {
+        "currency": "KZT",
+        "id": "5f83f8c03a445f4992362714",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f805e20162de7f89e97168c/c36f6dc0-0c78-11eb-984c-06e96de89498_____________________1990__2_.jpeg"
+        },
+        "name": "Асшаян қосылған пеппер роллы/Пеппер с креветкой",
+        "price": 450900
+      },
+      {
+        "currency": "KZT",
+        "id": "5f819beb16e2dd241305eefc",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f805e20162de7f89e97168c/2696251c-0c7c-11eb-a20a-feb70b2a30cb__________________.jpeg"
+        },
+        "name": "Сиыр еті қосылған удон кеспесі/Лапша удон с говядиной",
+        "price": 296900
+      },
+      {
+        "currency": "KZT",
+        "id": "5f83f8fb6f59378ba8548b8e",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f805e20162de7f89e97168c/716026ae-0c79-11eb-8c85-1635b457e0c5_______________________2390___4_.jpeg"
+        },
+        "name": "Албырт қосылған Канада роллы/Канада  с лососем",
+        "price": 439900
+      },
+      {
+        "currency": "KZT",
+        "id": "5fbb4ccc76c34036d5b1b133",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f805e20162de7f89e97168c/15867054-6556-11ec-abb2-06134617ce9b_dscf7689.jpeg"
+        },
+        "name": "Эби темпура спайси",
+        "price": 318900
+      },
+      {
+        "currency": "KZT",
+        "id": "6617c4f26f497308661be542",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f805e20162de7f89e97168c/50f5d37a-f8a0-11ee-8b62-62fed6dc735b_img_2879.jpeg"
+        },
+        "name": "Ролл жиынтығы/Ролл ассорти",
+        "price": 450900
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "Аль-Фараби 3/1",
+    "badges": [],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "U5T2pnkCujr@ofayf6fk*KniQ7X8nOjZf+ae",
+      "url": "https://imageproxy.wolt.com/mes-image/0ed2fdfc-6e42-41c3-aadb-1eb60c24c6fb/7550ddab-449e-4f09-9586-ea08f28fe977"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 55,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "50-60"
+    },
+    "estimate_range": "50-60",
+    "franchise": "",
+    "id": "5f8014bd45d170a17a283aff",
+    "location": [
+      69.58782556,
+      42.31496048
+    ],
+    "name": "Lanzhou Shymkent Plaza",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 7.0,
+      "volume": 94
+    },
+    "short_description": "Это заведение наполнено ароматами китайской кухни 🥡🥢",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Это заведение наполнено ароматами китайской кухни 🥡🥢"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "lanzhou-republic-shymkent",
+    "tags": [
+      "нудлс",
+      "китайский"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "673b1e0d19b4ad25e25a28f5",
+        "image": {
+          "blurhash": "UpJ*bcS2?wxGkCa{WVf7_4f6%Lf*s:a#axoe",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/645bc79f0a41931fa8a900bd/cf4a489c-7823-11f0-89c0-a2896a925c37_cea1ac27ddbf439c901f9fd418671859.png"
+        },
+        "name": "Лапша Фирменная ",
+        "price": 215000
+      },
+      {
+        "currency": "KZT",
+        "id": "673b1e0d19b4ad25e25a28cb",
+        "image": {
+          "blurhash": "U4Du}L0L00t+?asp0eEK00^+~ADi#:tQ=|N1",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/64a41afa7989cb3bf948fa8d/19688f56-6c7b-11f0-8b25-4ae666411ac3_92ed15aa236009311aba3f9c39416974.png"
+        },
+        "name": "Комбо 1 ",
+        "price": 323000
+      },
+      {
+        "currency": "KZT",
+        "id": "673b1e0d19b4ad25e25a28e9",
+        "image": {
+          "blurhash": "UBFr0APB2w],.Tt7IURi1jv}8w9uR*Rj#Roz",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/5f8016df6e824fb33318cfcd/ada413b6-6c7b-11f0-bec0-fa33d1836981_1174e73880a89a84bd408f4df2bd8409.png"
+        },
+        "name": "Цомян ",
+        "price": 311000
+      },
+      {
+        "currency": "KZT",
+        "id": "673b1e0d19b4ad25e25a28c9",
+        "image": {
+          "blurhash": "U6C~n_~p010LAC%2MxEL00IV^j={vi9a%f=Z",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/63524a6870657a969f344ed7/9abbfa5c-880f-11f0-9ab3-fe836e78b7d9_a75df94c61542db791518af7d576f85b.png"
+        },
+        "name": "Комбо 2 ",
+        "price": 359000
+      },
+      {
+        "currency": "KZT",
+        "id": "673b1e0d19b4ad25e25a28db",
+        "image": {
+          "blurhash": "UHFh*Ug41js;*0ozMdae5XxZHqIoM{WBslWB",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6799cc53b5adecb35ef96881/3b16d194-880f-11f0-8e87-fe836e78b7d9_ced8628ae390454802753b81c7222ada.png"
+        },
+        "name": "Цомян с джусаем ",
+        "price": 311000
+      },
+      {
+        "currency": "KZT",
+        "id": "673b1e0d19b4ad25e25a28d1",
+        "image": {
+          "blurhash": "U7C$fk4p00=_EgIoIVt800~V~BIp}r%M%2Vs",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/65b2526886c3a7f851f7ee15/1cf30084-d9a4-11f0-ad07-926f765002c6_e0d8bab2f59ec30d08bf9d50f5bcff78.png"
+        },
+        "name": "Комбо 4 ",
+        "price": 407000
+      },
+      {
+        "currency": "KZT",
+        "id": "673b1e0d19b4ad25e25a28ef",
+        "image": {
+          "blurhash": "UoJkQ1X8?ws:xaR*R+o2_Naf-paxWWsoayW;",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/66f2b935a3a4c3055b52be7b/142e8afa-bfcc-11f0-9e18-565e82ca791a_a759a53f98ab0928ae0696c6ccd5a3b2.png"
+        },
+        "name": "Лапша Тушеная говядина ",
+        "price": 227000
+      },
+      {
+        "currency": "KZT",
+        "id": "673b1e0d19b4ad25e25a28ff",
+        "image": {
+          "blurhash": "UGG[K0M|0joe0ft6Mdj[01jr~UWXH?j[%MWB",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/65b2526886c3a7f851f7ee15/0915fec2-6e01-11f0-8df0-ea8c4c6f9172_1a67c7763cd22341b3f4ac574f125614.jpeg"
+        },
+        "name": "Манты джусай/мясо 5шт (Агрегаторы)",
+        "price": 270000
+      },
+      {
+        "currency": "KZT",
+        "id": "68cbd1275c64071f26056951",
+        "image": {
+          "blurhash": "UrJkJ.t6_4bIj]WWfioJ_4WC%LWBj[oLafWW",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/6564969d2c8e45df909d0950/e21a960e-9eaf-11f0-b899-76ae0c20ae1b_a069ac7354c6b11f7e3aed312d09ec1a.png"
+        },
+        "name": "Лапша Овощная",
+        "price": 191000
+      },
+      {
+        "currency": "KZT",
+        "id": "673b1e0d19b4ad25e25a28d9",
+        "image": {
+          "blurhash": "U7Bypy={1OEL;0%3KQNc8JNxQRnO1%E2=ewI",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/63524a6870657a969f344ed7/9ac2b54a-880f-11f0-9ab3-fe836e78b7d9_3ec5731856d5e2196c8c82956d12aa65.png"
+        },
+        "name": "Гуйру лагман ",
+        "price": 287000
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "ул. Иляева, 45а/1",
+    "badges": [],
+    "badges_v2": [],
+    "brand_image": {
+      "blurhash": "U6BConxG00R*?^oL4TWV3;ODq]jZL#Nu?^oL",
+      "url": "https://imageproxy.wolt.com/mes-image/2f1aa0a3-fa42-49b6-a092-7b8a9571cf7d/6cb8be07-72d6-4be9-ae22-e3e2f3d0d6bd"
+    },
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 40,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "35-45"
+    },
+    "estimate_range": "35-45",
+    "franchise": "",
+    "id": "64df210472b6726715e51717",
+    "location": [
+      69.59932072,
+      42.32098678
+    ],
+    "name": "Barkhan Burger Shop Иляев",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.6,
+      "volume": 169
+    },
+    "short_description": "Вкусные, сочные, сытные бургеры на любой вкус 🍔",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "Вкусные, сочные, сытные бургеры на любой вкус 🍔"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "barkhan-burger-shop-ilyayev",
+    "tags": [
+      "бургер",
+      "закуски"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "6506dc7a137541cc9f632ede",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/687a21704db39cfa4806a528"
+        },
+        "name": "Нью-Йорк",
+        "price": 309500
+      },
+      {
+        "currency": "KZT",
+        "id": "6506dc7a137541cc9f632f02",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/687a20125d4b8ae8518617cd"
+        },
+        "name": "Бархан",
+        "price": 441500
+      },
+      {
+        "currency": "KZT",
+        "id": "6506dc7a137541cc9f632ee7",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/687a1a254db39cfa4806a4ed"
+        },
+        "name": "Джуси Люси",
+        "price": 375500
+      },
+      {
+        "currency": "KZT",
+        "id": "87ec828d90d4044a3a01b1b9",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/67aeeef12c28ca1ef7f4a3f2"
+        },
+        "name": "Бегемоти",
+        "price": 397500
+      },
+      {
+        "currency": "KZT",
+        "id": "6506dc7a137541cc9f632ee9",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/687a1ae10b12d9b0debe5f97"
+        },
+        "name": "Дядя Сэм",
+        "price": 331500
+      },
+      {
+        "currency": "KZT",
+        "id": "6506dc7a137541cc9f632ee5",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/68fb7292e7591afc6a70a681"
+        },
+        "name": "Ролл Американо",
+        "price": 315000
+      },
+      {
+        "currency": "KZT",
+        "id": "1a6c5d6976b263daa7c25850",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/67dd40d9149a6079e5ce9970"
+        },
+        "name": "Smash Бургер",
+        "price": 397500
+      }
+    ],
+    "menu_items": []
+  },
+  {
+    "address": "ул. Аймаутова 80",
+    "badges": [],
+    "badges_v2": [],
+    "categories": [],
+    "city": "",
+    "country": "KAZ",
+    "currency": "KZT",
+    "delivers": true,
+    "delivery_highlight": false,
+    "delivery_price_highlight": false,
+    "estimate": 50,
+    "estimate_box": {
+      "subtitle": "мин",
+      "template": "estimate",
+      "title": "45-55"
+    },
+    "estimate_range": "45-55",
+    "franchise": "",
+    "id": "65e714277a188d628317553b",
+    "location": [
+      69.62588872,
+      42.31388616
+    ],
+    "name": "Meat Ciabatta",
+    "online": true,
+    "price_range": 2,
+    "product_line": "restaurant",
+    "promotions": [],
+    "promotions_for_telemetry": [],
+    "rating": {
+      "rating": 3,
+      "score": 8.6,
+      "volume": 132
+    },
+    "short_description": "БУРГЕРЫ | ЧИАБАТТА | МЯСО | ШЫМКЕНТ",
+    "short_description_v2": {
+      "lang": "ru",
+      "value": "БУРГЕРЫ | ЧИАБАТТА | МЯСО | ШЫМКЕНТ"
+    },
+    "show_wolt_plus": false,
+    "show_zero_markup": false,
+    "slug": "meat-ciabatta",
+    "tags": [
+      "бургер"
+    ],
+    "venue_preview_items": [
+      {
+        "currency": "KZT",
+        "id": "65e86e20bd4ba00fe8899e85",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/shared/d13e3a96-d7e8-11ee-8292-e28bdf8607a9_________________.jpg"
+        },
+        "name": "Чиабатта от Шефа (на 1 персону)",
+        "price": 299000
+      },
+      {
+        "currency": "KZT",
+        "id": "65e86e20bd4ba00fe8899e83",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/shared/daec8dcc-d7e8-11ee-a917-f6352215b229___________________.jpg"
+        },
+        "name": "Чиабатта с говядиной и овощами (на 1 персону)",
+        "price": 299000
+      },
+      {
+        "currency": "KZT",
+        "id": "65e86e20bd4ba00fe8899e89",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/shared/d4608cb0-d7e8-11ee-8598-0e2decd93a16____________________500_.jpg"
+        },
+        "name": "Чиабатта с куриным филе (на 1 персону)",
+        "price": 219000
+      },
+      {
+        "currency": "KZT",
+        "id": "05199b73629b34472068f533",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/67169ced46befb2826f78a0f"
+        },
+        "name": "Чиабатта от Шефа (на 2 персоны)",
+        "price": 599000
+      },
+      {
+        "currency": "KZT",
+        "id": "65e86e20bd4ba00fe8899ea2",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6716ac94bca4011c2b2e4769"
+        },
+        "name": "Пицца Пеперони",
+        "price": 269000
+      },
+      {
+        "currency": "KZT",
+        "id": "0b748d3f1023953b5082ca89",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/67169bfebca4011c2b2e46fa"
+        },
+        "name": "Чиабатта с говядиной и овощами (на 2 персоны)",
+        "price": 599000
+      },
+      {
+        "currency": "KZT",
+        "id": "c2726c3bdcc7c4d1ae2046d3",
+        "image": {
+          "blurhash": "",
+          "url": "https://wolt-menu-images-cdn.wolt.com/menu-images/shared/d13e3a96-d7e8-11ee-8292-e28bdf8607a9_________________.jpg"
+        },
+        "name": "Чиабатта Ханская с кониной (на 1 персону)",
+        "price": 299000
+      },
+      {
+        "currency": "KZT",
+        "id": "911d33d3eedd13d07bb733bb",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/67169eb3183111168683017f"
+        },
+        "name": "Чиабатта с куриным филе (на 2 персоны)",
+        "price": 439000
+      },
+      {
+        "currency": "KZT",
+        "id": "65e86e20bd4ba00fe8899e96",
+        "image": {
+          "blurhash": "",
+          "url": "https://imageproxy.wolt.com/assets/6716b1c1bca4011c2b2e477e"
+        },
+        "name": "Стрипсы",
+        "price": 249000
+      }
+    ],
+    "menu_items": []
+  }
+]

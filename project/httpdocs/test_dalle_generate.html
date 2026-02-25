@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎨 Тест генерации изображений блюд (FREE)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 2rem;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            padding: 2.5rem;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 1rem;
+            text-align: center;
+            font-size: 2rem;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+        
+        .info {
+            background: #e0e7ff;
+            padding: 1.25rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            color: #3730a3;
+            line-height: 1.6;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #333;
+            font-size: 0.95rem;
+        }
+        
+        input[type="text"] {
+            width: 100%;
+            padding: 0.875rem;
+            border: 2px solid #e5e7eb;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        
+        input[type="text"]:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        button {
+            width: 100%;
+            padding: 1.125rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        button:hover {
+            transform: translateY(-2px);
+        }
+        
+        button:active {
+            transform: translateY(0);
+        }
+        
+        button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        #result {
+            margin-top: 2rem;
+        }
+        
+        .success {
+            background: #d1fae5;
+            padding: 1.5rem;
+            border-radius: 12px;
+            color: #065f46;
+        }
+        
+        .success h3 {
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+        }
+        
+        .success p {
+            margin-bottom: 0.5rem;
+        }
+        
+        .error {
+            background: #fee2e2;
+            padding: 1.5rem;
+            border-radius: 12px;
+            color: #991b1b;
+        }
+        
+        .error h3 {
+            margin-bottom: 1rem;
+        }
+        
+        .generated-image {
+            margin-top: 1.5rem;
+            text-align: center;
+        }
+        
+        .generated-image img {
+            max-width: 100%;
+            border-radius: 16px;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 3rem;
+        }
+        
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .cost-info {
+            background: #fef3c7;
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            color: #92400e;
+            font-size: 0.875rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Генерация изображений блюд</h1>
+        <p class="subtitle">Бесплатная генерация через публичный API (без ключа)</p>
+        
+        <div class="info">
+            <strong>✨ Как это работает:</strong><br>
+            • Берём описание блюда (prompt)<br>
+            • Отправляем в публичный сервис Pollinations<br>
+            • Он по URL генерирует изображение<br>
+            • Никаких ключей, балансов и 402
+        </div>
+        
+        <div class="cost-info">
+            💰 Бесплатно. Ограничения зависят только от сервиса Pollinations (но для тестов и 10+ картинок в день обычно хватает).
+        </div>
+        
+        <div class="form-group">
+            <label for="dishName">Название блюда:</label>
+            <input type="text" 
+                   id="dishName" 
+                   placeholder="Например: Plov, Borsh, Sushi..." 
+                   value="Морс клубника-клюква">
+        </div>
+        
+        <button onclick="generateImage()" id="generateBtn">
+            🎨 Сгенерировать изображение
+        </button>
+        
+        <div id="result"></div>
+    </div>
+    
+    <script>
+        function generateImage() {
+            const dishName = document.getElementById('dishName').value.trim();
+            const resultDiv = document.getElementById('result');
+            const btn = document.getElementById('generateBtn');
+            
+            if (!dishName) {
+                resultDiv.innerHTML = `
+                    <div class="error">
+                        <h3>❌ Ошибка</h3>
+                        <p>Введите название блюда</p>
+                    </div>`;
+                return;
+            }
+            
+            btn.disabled = true;
+            resultDiv.innerHTML = `
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p style="margin-top: 1.5rem; color: #666; font-size: 1.05rem;">
+                        Загружаем изображение...<br>
+                        <span style="font-size: 0.9rem; color: #999;">Это может занять 5–15 секунд</span>
+                    </p>
+                </div>
+            `;
+            
+            // Формируем промпт под еду (английский — модели так проще)
+            const prompt = `Realistic professional food photography of ${dishName}, restaurant plating, top view, natural light, appetizing, delicious, clean background`;
+            
+            // Публичный "API" Pollinations: картинка по URL
+            const imageUrl = 'https://image.pollinations.ai/prompt/' + encodeURIComponent(prompt);
+            
+            // Просто показываем результат, без fetch — браузер сам загрузит картинку
+            resultDiv.innerHTML = `
+                <div class="success">
+                    <h3>✅ Изображение сгенерировано (публичный сервис)</h3>
+                    <p><strong>Блюдо:</strong> ${dishName}</p>
+                    <p><strong>Промпт:</strong><br>
+                        <span style="font-size: 0.9rem; color: #047857;">${prompt}</span>
+                    </p>
+                    <p><strong>URL изображения:</strong><br>
+                       <a href="${imageUrl}" target="_blank" style="color: #047857; word-break: break-all; font-size: 0.85rem;">
+                           ${imageUrl}
+                       </a>
+                    </p>
+                    <div class="generated-image">
+                        <img src="${imageUrl}" alt="${dishName}">
+                    </div>
+                    <p style="margin-top: 1rem; text-align: center; color: #047857;">
+                        💡 Можно правой кнопкой сохранить картинку или записать URL в базу
+                    </p>
+                </div>
+            `;
+            
+            btn.disabled = false;
+        }
+        
+        // Генерация по Enter
+        document.getElementById('dishName').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                generateImage();
+            }
+        });
+    </script>
+</body>
+</html>

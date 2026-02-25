@@ -1,0 +1,199 @@
+[
+  {
+    "id": "670514f499d712d56ebda431",
+    "name": "POPEYES Rozybakieva",
+    "slug": "popeyes-rozybakieva",
+    "address": "Розыбакиева дом 162, корпус 3, нп 120",
+    "city": "Almaty",
+    "latitude": 43.23338168,
+    "longitude": 76.89070238,
+    "rating": 8.4,
+    "delivery_price": "",
+    "estimate_range": "25-35",
+    "image_url": null,
+    "cuisines": [
+      "chicken",
+      "burger",
+      "halal"
+    ],
+    "is_open": true,
+    "wolt_url": "https://wolt.com/ru/kaz/almaty/restaurant/popeyes-rozybakieva",
+    "menu": []
+  },
+  {
+    "id": "667bbca6aac807bb76c0692d",
+    "name": "I'M ADK",
+    "slug": "im-adk",
+    "address": " ул. Маршака\t151 ",
+    "city": "Almaty",
+    "latitude": 43.23394242,
+    "longitude": 76.87988545,
+    "rating": 7.8,
+    "delivery_price": "",
+    "estimate_range": "25-35",
+    "image_url": null,
+    "cuisines": [
+      "burger",
+      "drinks"
+    ],
+    "is_open": true,
+    "wolt_url": "https://wolt.com/ru/kaz/almaty/restaurant/im-adk",
+    "menu": []
+  },
+  {
+    "id": "687ded6c60ed0c4f8f12a102",
+    "name": "Burger na Satpayeva Turkebayev",
+    "slug": "burger-na-satpayeva-turkebayeva1",
+    "address": "Улица Туркебаева, 86",
+    "city": "Almaty",
+    "latitude": 43.25042238,
+    "longitude": 76.87875591,
+    "rating": 8.4,
+    "delivery_price": "",
+    "estimate_range": "35-45",
+    "image_url": null,
+    "cuisines": [
+      "burger"
+    ],
+    "is_open": true,
+    "wolt_url": "https://wolt.com/ru/kaz/almaty/restaurant/burger-na-satpayeva-turkebayeva1",
+    "menu": []
+  },
+  {
+    "id": "66ea99340a8d1b696d755740",
+    "name": "Doner na Satpayeva Tastak",
+    "slug": "doner-na-satpayeva-tastak",
+    "address": "Туркебаева 88",
+    "city": "Almaty",
+    "latitude": 43.25054788,
+    "longitude": 76.87890457,
+    "rating": 8.2,
+    "delivery_price": "",
+    "estimate_range": "35-45",
+    "image_url": null,
+    "cuisines": [
+      "doner",
+      "drinks"
+    ],
+    "is_open": true,
+    "wolt_url": "https://wolt.com/ru/kaz/almaty/restaurant/doner-na-satpayeva-tastak",
+    "menu": []
+  },
+  {
+    "id": "6781658f57e13dbbfad96672",
+    "name": "Mangal Doner Mynbayev",
+    "slug": "mangal-doner-mynbayev",
+    "address": "ул. Розыбакиева 75/2",
+    "city": "Almaty",
+    "latitude": 43.23629327,
+    "longitude": 76.88984946,
+    "rating": 7.6,
+    "delivery_price": "",
+    "estimate_range": "25-35",
+    "image_url": null,
+    "cuisines": [
+      "doner"
+    ],
+    "is_open": true,
+    "wolt_url": "https://wolt.com/ru/kaz/almaty/restaurant/mangal-doner-mynbayev",
+    "menu": []
+  },
+  {
+    "id": "5fffd9a06ff9c49d8eb3d7d0",
+    "name": "Basilic Shevchenko",
+    "slug": "basilic-shevchenko",
+    "address": "​Шевченко, 127",
+    "city": "Almaty",
+    "latitude": 43.24438066,
+    "longitude": 76.917443817,
+    "rating": 8.6,
+    "delivery_price": "",
+    "estimate_range": "55-65",
+    "image_url": null,
+    "cuisines": [
+      "european",
+      "soup"
+    ],
+    "is_open": true,
+    "wolt_url": "https://wolt.com/ru/kaz/almaty/restaurant/basilic-shevchenko",
+    "menu": []
+  },
+  {
+    "id": "68bfbbd143f4788b58d9d22a",
+    "name": "Rommi Doner",
+    "slug": "11d",
+    "address": "ул. Розыбакиева 156 блок 5",
+    "city": "Almaty",
+    "latitude": 43.23441795,
+    "longitude": 76.89097583,
+    "rating": 8.6,
+    "delivery_price": "",
+    "estimate_range": "25-35",
+    "image_url": null,
+    "cuisines": [
+      "doner",
+      "shawarma"
+    ],
+    "is_open": true,
+    "wolt_url": "https://wolt.com/ru/kaz/almaty/restaurant/11d",
+    "menu": []
+  },
+  {
+    "id": "5e943a622939fd4f9788120e",
+    "name": "KFC ADK",
+    "slug": "kfc-adk",
+    "address": "Satpaev Street 90",
+    "city": "Almaty",
+    "latitude": 43.23337647,
+    "longitude": 76.87987475,
+    "rating": 7.6,
+    "delivery_price": "",
+    "estimate_range": "40-50",
+    "image_url": null,
+    "cuisines": [
+      "chicken",
+      "wings"
+    ],
+    "is_open": true,
+    "wolt_url": "https://wolt.com/ru/kaz/almaty/restaurant/kfc-adk",
+    "menu": []
+  },
+  {
+    "id": "609e0e630516303096f70038",
+    "name": "Plov v Korobochke Globus",
+    "slug": "plov-v-korobochke-globus",
+    "address": "Абая, 109в",
+    "city": "Almaty",
+    "latitude": 43.24032013,
+    "longitude": 76.90486983,
+    "rating": 8.0,
+    "delivery_price": "",
+    "estimate_range": "30-40",
+    "image_url": null,
+    "cuisines": [
+      "Central Asian"
+    ],
+    "is_open": true,
+    "wolt_url": "https://wolt.com/ru/kaz/almaty/restaurant/plov-v-korobochke-globus",
+    "menu": []
+  },
+  {
+    "id": "655b5d719a941ac7dff696b0",
+    "name": "Wendy’s Atakent Mall",
+    "slug": "wendys-atakent-mall",
+    "address": "​Улица Тимирязева, 42 к3",
+    "city": "Almaty",
+    "latitude": 43.22579409,
+    "longitude": 76.90975506,
+    "rating": 7.4,
+    "delivery_price": "",
+    "estimate_range": "40-50",
+    "image_url": null,
+    "cuisines": [
+      "burger"
+    ],
+    "is_open": true,
+    "wolt_url": "https://wolt.com/ru/kaz/almaty/restaurant/wendys-atakent-mall",
+    "menu": []
+  }
+]

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Детали блюда - Единый Реестр Блюд</title>
+    <link rel="stylesheet" href="erb_styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="erb_main.html" class="logo">Restor-1</a>
+            
+            <nav class="nav-links">
+                <a href="erb_cuisines.html" class="nav-link">Единый Реестр Блюд</a>
+                <a href="index.php" class="nav-link">Заведения</a>
+            </nav>
+
+            <div class="header-actions">
+                <select class="language-selector" onchange="changeLanguage(this.value)">
+                    <option value="ru">Русский</option>
+                    <option value="kz">Қазақша</option>
+                    <option value="en">English</option>
+                </select>
+                <a href="registr_login/Registr_login_profile_mainPage.html" class="btn-login">Войти</a>
+                <a href="registr_login/Registr_login_profile_mainPage.html" class="btn-register">Регистрация</a>
+                <a href="registr_login/user_profile.html" class="btn-profile">Личный кабинет</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="page-header">
+            <a href="javascript:history.back()" class="back-button">
+                ← Назад к блюдам
+            </a>
+        </div>
+
+        <!-- Loading State -->
+        <div id="loadingState" style="text-align: center; padding: 40px;">
+            <p style="font-size: 18px; color: var(--text-medium);">Загрузка информации о блюде...</p>
+        </div>
+
+        <!-- Dish Detail -->
+        <div id="dishDetailContainer" style="display: none;">
+            <div class="dish-detail">
+                <div class="dish-detail-header">
+                    <img id="dishImage" src="" alt="" class="dish-detail-image">
+                    <div class="dish-detail-info">
+                        <h1 class="dish-detail-name" id="dishName">Плов</h1>
+                        <p class="dish-detail-category" id="dishCategory">Основное блюдо</p>
+                        <span class="dish-badge" id="dishBadge">Узбекская</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Prices Section -->
+            <div class="prices-section">
+                <h2 class="prices-title">Цены в заведениях:</h2>
+                
+                <!-- Loading Prices -->
+                <div id="loadingPrices" style="text-align: center; padding: 20px;">
+                    <p style="color: var(--text-medium);">Загрузка цен...</p>
+                </div>
+
+                <!-- No Prices -->
+                <div id="noPrices" style="text-align: center; padding: 20px; display: none;">
+                    <p style="color: var(--text-medium);">Цены не найдены для этого блюда.</p>
+                </div>
+
+                <!-- Restaurant Price List -->
+                <div class="restaurant-price-list" id="priceList">
+                    <!-- Prices will be loaded here dynamically -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const dishId = urlParams.get('id');
+        const dishName = urlParams.get('name');
+
+        function changeLanguage(lang) {
+            console.log('Language changed to:', lang);
+        }
+
+        // Загрузка информации о блюде
+        async function loadDishDetail() {
+            if (!dishId) {
+                alert('Не указан ID блюда');
+                window.location.href = 'erb_cuisines.html';
+                return;
+            }
+
+            try {
+                const response = await fetch(`api/erb_dish_detail.php?id=${dishId}`);
+                const data = await response.json();
+
+                document.getElementById('loadingState').style.display = 'none';
+
+                if (data.success && data.dish) {
+                    displayDishDetail(data.dish);
+                    loadRestaurantPrices(data.dish.name);
+                } else {
+                    alert('Блюдо не найдено');
+                    window.location.href = 'erb_cuisines.html';
+                }
+            } catch (error) {
+                console.error('Error loading dish detail:', error);
+                document.getElementById('loadingState').style.display = 'none';
+                alert('Ошибка загрузки информации о блюде');
+            }
+        }
+
+        function displayDishDetail(dish) {
+            document.getElementById('dishDetailContainer').style.display = 'block';
+            document.getElementById('dishName').textContent = dish.name;
+            document.getElementById('dishCategory').textContent = dish.description || 'Основное блюдо';
+            document.getElementById('dishBadge').textContent = dish.category;
+            document.title = `${dish.name} - Единый Реестр Блюд`;
+
+            // Изображение
+            let imageUrl = dish.image_url || '';
+            if (!imageUrl || imageUrl === 'NULL' || imageUrl === '') {
+                imageUrl = 'https://via.placeholder.com/280x280/e5e7eb/6b7280?text=' + encodeURIComponent(dish.name);
+            }
+            document.getElementById('dishImage').src = imageUrl;
+            document.getElementById('dishImage').alt = dish.name;
+        }
+
+        // Загрузка цен в ресторанах
+        async function loadRestaurantPrices(dishName) {
+            const loadingPrices = document.getElementById('loadingPrices');
+            const noPrices = document.getElementById('noPrices');
+            const priceList = document.getElementById('priceList');
+
+            try {
+                const response = await fetch(`api/erb_restaurant_prices.php?dish=${encodeURIComponent(dishName)}`);
+                const data = await response.json();
+
+                loadingPrices.style.display = 'none';
+
+                if (data.success && data.prices && data.prices.length > 0) {
+                    data.prices.forEach(priceInfo => {
+                        const priceCard = createPriceCard(priceInfo);
+                        priceList.appendChild(priceCard);
+                    });
+                } else {
+                    noPrices.style.display = 'block';
+                }
+            } catch (error) {
+                console.error('Error loading prices:', error);
+                loadingPrices.style.display = 'none';
+                noPrices.style.display = 'block';
+            }
+        }
+
+        function createPriceCard(priceInfo) {
+            const card = document.createElement('div');
+            card.className = 'restaurant-price-card';
+            card.onclick = () => goToRestaurant(priceInfo.restaurant_id);
+
+            card.innerHTML = `
+                <div class="restaurant-info">
+                    <h3>${priceInfo.restaurant_name}</h3>
+                    <p class="restaurant-address">${priceInfo.address || 'Адрес не указан'}</p>
+                </div>
+                <div class="price-tag">${formatPrice(priceInfo.price)} ₸</div>
+            `;
+
+            return card;
+        }
+
+        function formatPrice(price) {
+            return new Intl.NumberFormat('ru-RU').format(price);
+        }
+
+        function goToRestaurant(restaurantId) {
+            window.location.href = `index.php?restaurant=${restaurantId}`;
+        }
+
+        // Загружаем информацию при загрузке страницы
+        loadDishDetail();
+    </script>
+</body>
+</html>

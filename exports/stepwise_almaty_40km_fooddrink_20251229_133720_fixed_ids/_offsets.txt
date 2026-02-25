@@ -1,0 +1,4 @@
+restaurants_offset=36
+dishes_offset=2084
+restaurant_dishes_offset=4046
+restaurant_menu_images_offset=0

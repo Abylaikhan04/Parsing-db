@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Исправление координат ресторанов - RESTOR-ONE</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            padding: 40px;
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: none;
+            color: white;
+        }
+
+        .btn-check {
+            background: #4CAF50;
+        }
+
+        .btn-list {
+            background: #2196F3;
+        }
+
+        .btn-fix {
+            background: #f5576c;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .results {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+            display: none;
+        }
+
+        .results.show {
+            display: block;
+        }
+
+        .results-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .restaurant-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .restaurant-item.success {
+            border-left-color: #4CAF50;
+        }
+
+        .restaurant-item.failed {
+            border-left-color: #f44336;
+        }
+
+        .restaurant-name {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .restaurant-address {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .restaurant-coords {
+            font-size: 12px;
+            color: #4CAF50;
+            font-family: monospace;
+        }
+
+        .restaurant-error {
+            font-size: 12px;
+            color: #f44336;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            display: none;
+        }
+
+        .loading.show {
+            display: block;
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 5px solid #f3f3f3;
+            border-top: 5px solid #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 20px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .alert {
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            display: none;
+        }
+
+        .alert.show {
+            display: block;
+        }
+
+        .alert-success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .alert-error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        .alert-info {
+            background: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+
+        .limit-control {
+            margin-bottom: 20px;
+        }
+
+        .limit-control label {
+            font-weight: 500;
+            margin-right: 10px;
+            color: #333;
+        }
+
+        .limit-control input {
+            padding: 8px 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 6px;
+            font-size: 14px;
+            width: 100px;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 30px;
+            background: #e0e0e0;
+            border-radius: 15px;
+            overflow: hidden;
+            margin: 20px 0;
+            display: none;
+        }
+
+        .progress-bar.show {
+            display: block;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            transition: width 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 12px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛠️ Исправление координат ресторанов</h1>
+        <p class="subtitle">Автоматическое геокодирование адресов для ресторанов без координат</p>
+
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-value" id="totalRestaurants">—</div>
+                <div class="stat-label">Ресторанов без координат</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="processedCount">0</div>
+                <div class="stat-label">Обработано</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="successCount">0</div>
+                <div class="stat-label">Успешно</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="failCount">0</div>
+                <div class="stat-label">Ошибок</div>
+            </div>
+        </div>
+
+        <div class="alert" id="alert"></div>
+
+        <div class="limit-control">
+            <label for="limitInput">Обработать максимум:</label>
+            <input type="number" id="limitInput" value="10" min="1" max="100">
+            <span style="color: #666; font-size: 13px; margin-left: 10px;">
+                (рекомендуется: 10-20 за раз)
+            </span>
+        </div>
+
+        <div class="btn-group">
+            <button class="btn btn-check" onclick="checkRestaurants()">
+                🔍 Проверить
+            </button>
+            <button class="btn btn-list" onclick="listRestaurants()">
+                📋 Показать список
+            </button>
+            <button class="btn btn-fix" onclick="fixCoordinates()" id="fixBtn">
+                🛠️ Исправить координаты
+            </button>
+        </div>
+
+        <div class="progress-bar" id="progressBar">
+            <div class="progress-fill" id="progressFill">0%</div>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <div>Обработка...</div>
+        </div>
+
+        <div class="results" id="results"></div>
+    </div>
+
+    <script>
+        let currentData = null;
+
+        async function checkRestaurants() {
+            showLoading(true);
+            hideAlert();
+            hideResults();
+
+            try {
+                const response = await fetch('/api/fix_missing_coordinates.php?action=check');
+                const data = await response.json();
+
+                showLoading(false);
+
+                if (data.success) {
+                    document.getElementById('totalRestaurants').textContent = data.restaurants_without_coordinates;
+                    showAlert('info', data.message);
+                } else {
+                    showAlert('error', data.error || 'Ошибка проверки');
+                }
+            } catch (error) {
+                showLoading(false);
+                showAlert('error', 'Ошибка: ' + error.message);
+            }
+        }
+
+        async function listRestaurants() {
+            showLoading(true);
+            hideAlert();
+            hideResults();
+
+            const limit = parseInt(document.getElementById('limitInput').value) || 10;
+
+            try {
+                const response = await fetch(`/api/fix_missing_coordinates.php?action=list&limit=${limit}`);
+                const data = await response.json();
+
+                showLoading(false);
+
+                if (data.success) {
+                    currentData = data;
+                    displayList(data.restaurants);
+                    showAlert('info', `Найдено ${data.count} ресторанов для обработки`);
+                } else {
+                    showAlert('error', data.error || 'Ошибка получения списка');
+                }
+            } catch (error) {
+                showLoading(false);
+                showAlert('error', 'Ошибка: ' + error.message);
+            }
+        }
+
+        async function fixCoordinates() {
+            if (!confirm('Начать геокодирование адресов? Это может занять некоторое время.')) {
+                return;
+            }
+
+            showLoading(true);
+            hideAlert();
+            hideResults();
+            showProgress(true);
+
+            const limit = parseInt(document.getElementById('limitInput').value) || 10;
+            document.getElementById('fixBtn').disabled = true;
+
+            try {
+                const response = await fetch(`/api/fix_missing_coordinates.php?action=fix&limit=${limit}`);
+                
+                // Проверяем статус ответа
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                }
+                
+                const responseText = await response.text();
+                console.log('API Response:', responseText);
+                
+                let data;
+                try {
+                    data = JSON.parse(responseText);
+                } catch (parseError) {
+                    throw new Error('Некорректный JSON ответ: ' + responseText.substring(0, 100));
+                }
+
+                showLoading(false);
+                showProgress(false);
+                document.getElementById('fixBtn').disabled = false;
+
+                console.log('Parsed data:', data);
+
+                if (data.success) {
+                    document.getElementById('processedCount').textContent = data.total || 0;
+                    document.getElementById('successCount').textContent = data.success_count || 0;
+                    document.getElementById('failCount').textContent = data.fail_count || 0;
+
+                    if (data.details && data.details.length > 0) {
+                        displayResults(data.details);
+                    }
+                    
+                    if (data.success_count > 0) {
+                        showAlert('success', `Успешно обработано: ${data.success_count} из ${data.total}`);
+                    } else {
+                        showAlert('error', 'Не удалось получить координаты ни для одного ресторана');
+                    }
+
+                    // Обновляем статистику
+                    await checkRestaurants();
+                } else {
+                    showAlert('error', data.error || 'Ошибка исправления координат');
+                }
+            } catch (error) {
+                showLoading(false);
+                showProgress(false);
+                document.getElementById('fixBtn').disabled = false;
+                console.error('Fix coordinates error:', error);
+                showAlert('error', 'Ошибка: ' + error.message);
+            }
+        }
+
+        function displayList(restaurants) {
+            const resultsDiv = document.getElementById('results');
+            let html = '<div class="results-title">📋 Рестораны без координат:</div>';
+
+            restaurants.forEach(restaurant => {
+                html += `
+                    <div class="restaurant-item">
+                        <div class="restaurant-name">ID ${restaurant.id}: ${restaurant.name}</div>
+                        <div class="restaurant-address">📍 ${restaurant.address}</div>
+                    </div>
+                `;
+            });
+
+            resultsDiv.innerHTML = html;
+            resultsDiv.classList.add('show');
+        }
+
+        function displayResults(results) {
+            const resultsDiv = document.getElementById('results');
+            let html = '<div class="results-title">🛠️ Результаты обработки:</div>';
+
+            results.forEach(result => {
+                const statusClass = result.status === 'success' ? 'success' : 'failed';
+                const statusIcon = result.status === 'success' ? '✅' : '❌';
+
+                html += `
+                    <div class="restaurant-item ${statusClass}">
+                        <div class="restaurant-name">${statusIcon} ID ${result.id}: ${result.name}</div>
+                        <div class="restaurant-address">📍 ${result.address}</div>
+                        ${result.status === 'success' ? 
+                            `<div class="restaurant-coords">🗺️ Координаты: ${result.latitude}, ${result.longitude}</div>` :
+                            `<div class="restaurant-error">⚠️ ${result.error}</div>`
+                        }
+                    </div>
+                `;
+            });
+
+            resultsDiv.innerHTML = html;
+            resultsDiv.classList.add('show');
+        }
+
+        function showLoading(show) {
+            document.getElementById('loading').classList.toggle('show', show);
+        }
+
+        function showProgress(show) {
+            document.getElementById('progressBar').classList.toggle('show', show);
+        }
+
+        function showAlert(type, message) {
+            const alert = document.getElementById('alert');
+            alert.className = `alert alert-${type} show`;
+            alert.textContent = message;
+        }
+
+        function hideAlert() {
+            document.getElementById('alert').classList.remove('show');
+        }
+
+        function hideResults() {
+            document.getElementById('results').classList.remove('show');
+        }
+
+        // Автоматическая проверка при загрузке
+        window.addEventListener('load', () => {
+            checkRestaurants();
+        });
+    </script>
+</body>
+</html>

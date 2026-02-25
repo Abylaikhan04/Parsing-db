@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restor-1 Admin — Модерация бизнес-заявок</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 24px;
+            color: #1e232e;
+            margin-bottom: 10px;
+        }
+
+        .stats {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .stat-card {
+            flex: 1;
+            padding: 15px;
+            border-radius: 10px;
+            background: #f8f9fa;
+        }
+
+        .stat-card h3 {
+            font-size: 12px;
+            color: #666;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .stat-card .number {
+            font-size: 28px;
+            font-weight: bold;
+            color: #1e232e;
+        }
+
+        .stat-card.pending { border-left: 4px solid #ffc107; }
+        .stat-card.active { border-left: 4px solid #28a745; }
+        .stat-card.rejected { border-left: 4px solid #dc3545; }
+
+        .filters {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .filters button {
+            padding: 8px 16px;
+            border: none;
+            background: #e9ecef;
+            border-radius: 8px;
+            margin-right: 10px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.2s;
+        }
+
+        .filters button:hover {
+            background: #dee2e6;
+        }
+
+        .filters button.active {
+            background: #d94a3a;
+            color: white;
+        }
+
+        .business-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .business-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 15px;
+        }
+
+        .business-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #1e232e;
+            margin-bottom: 5px;
+        }
+
+        .business-owner {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .status-badge {
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .status-badge.pending {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .status-badge.active {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .status-badge.rejected {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .business-details {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .detail-item {
+            font-size: 14px;
+        }
+
+        .detail-label {
+            color: #666;
+            margin-right: 5px;
+        }
+
+        .detail-value {
+            color: #1e232e;
+            font-weight: 500;
+        }
+
+        .business-actions {
+            display: flex;
+            gap: 10px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-activate {
+            background: #28a745;
+            color: white;
+        }
+
+        .btn-activate:hover {
+            background: #218838;
+        }
+
+        .btn-reject {
+            background: #dc3545;
+            color: white;
+        }
+
+        .btn-reject:hover {
+            background: #c82333;
+        }
+
+        .btn-view {
+            background: #007bff;
+            color: white;
+        }
+
+        .btn-view:hover {
+            background: #0056b3;
+        }
+
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: #666;
+        }
+
+        .empty-state-icon {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .loader {
+            text-align: center;
+            padding: 40px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔐 Модерация бизнес-заявок</h1>
+            <p style="color: #666; margin-top: 5px;">Restor-1 Admin Panel</p>
+
+            <div class="stats">
+                <div class="stat-card pending">
+                    <h3>На проверке</h3>
+                    <div class="number" id="stat-pending">0</div>
+                </div>
+                <div class="stat-card active">
+                    <h3>Активных</h3>
+                    <div class="number" id="stat-active">0</div>
+                </div>
+                <div class="stat-card rejected">
+                    <h3>Отклонено</h3>
+                    <div class="number" id="stat-rejected">0</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Всего</h3>
+                    <div class="number" id="stat-total">0</div>
+                </div>
+            </div>
+        </header>
+
+        <div class="filters">
+            <button class="active" data-status="pending">На проверке</button>
+            <button data-status="active">Активные</button>
+            <button data-status="rejected">Отклонённые</button>
+            <button data-status="all">Все</button>
+        </div>
+
+        <div id="businesses"></div>
+    </div>
+
+    <script>
+        const API_BASE = 'https://www.restor-one.com/api/admin';
+        let currentStatus = 'pending';
+
+        async function loadBusinesses(status = 'pending') {
+            currentStatus = status;
+            document.getElementById('businesses').innerHTML = '<div class="loader">⏳ Загрузка...</div>';
+
+            try {
+                const res = await fetch(`${API_BASE}/business_list.php?status=${status}`);
+                const data = await res.json();
+
+                if (!data.success) {
+                    throw new Error(data.error);
+                }
+
+                // Обновляем статистику
+                document.getElementById('stat-pending').textContent = data.stats.pending;
+                document.getElementById('stat-active').textContent = data.stats.active;
+                document.getElementById('stat-rejected').textContent = data.stats.rejected;
+                document.getElementById('stat-total').textContent = data.stats.total;
+
+                // Рендерим список
+                renderBusinesses(data.businesses);
+
+            } catch (error) {
+                document.getElementById('businesses').innerHTML =
+                    `<div class="empty-state">
+                        <div class="empty-state-icon">⚠️</div>
+                        <p>Ошибка загрузки: ${error.message}</p>
+                    </div>`;
+            }
+        }
+
+        function renderBusinesses(businesses) {
+            const container = document.getElementById('businesses');
+
+            if (businesses.length === 0) {
+                container.innerHTML = `
+                    <div class="empty-state">
+                        <div class="empty-state-icon">📭</div>
+                        <p>Нет заявок</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = businesses.map(b => `
+                <div class="business-card">
+                    <div class="business-header">
+                        <div>
+                            <div class="business-title">${b.restaurant_name}</div>
+                            <div class="business-owner">👤 ${b.owner_name}</div>
+                        </div>
+                        <span class="status-badge ${b.business_status}">${getStatusText(b.business_status)}</span>
+                    </div>
+
+                    <div class="business-details">
+                        <div class="detail-item">
+                            <span class="detail-label">📧 Email:</span>
+                            <span class="detail-value">${b.email}</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">📞 Телефон:</span>
+                            <span class="detail-value">${b.restaurant_phone || '—'}</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">🏢 Тип:</span>
+                            <span class="detail-value">${b.type || '—'}</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">🍽️ Кухни:</span>
+                            <span class="detail-value">${b.cuisines || '—'}</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">📍 Адрес:</span>
+                            <span class="detail-value">${b.address || '—'}</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">📅 Дата подачи:</span>
+                            <span class="detail-value">${formatDate(b.created_at)}</span>
+                        </div>
+                    </div>
+
+                    ${b.document_path ? `
+                        <div style="margin-bottom: 15px;">
+                            <a href="https://www.restor-one.com/api/${b.document_path}" target="_blank" style="color: #007bff;">
+                                📄 Учредительный документ
+                            </a>
+                        </div>
+                    ` : ''}
+
+                    ${b.rejection_reason ? `
+                        <div style="background: #f8d7da; padding: 10px; border-radius: 8px; margin-bottom: 15px; color: #721c24;">
+                            <strong>Причина отказа:</strong> ${b.rejection_reason}
+                        </div>
+                    ` : ''}
+
+                    <div class="business-actions">
+                        ${b.business_status === 'pending' ? `
+                            <button class="btn btn-activate" onclick="verify(${b.restaurant_id}, 'activate')">
+                                ✅ Активировать
+                            </button>
+                            <button class="btn btn-reject" onclick="verify(${b.restaurant_id}, 'reject')">
+                                ❌ Отклонить
+                            </button>
+                        ` : ''}
+                        ${b.business_status === 'rejected' ? `
+                            <button class="btn btn-activate" onclick="verify(${b.restaurant_id}, 'activate')">
+                                ✅ Активировать всё равно
+                            </button>
+                        ` : ''}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        async function verify(restaurantId, action) {
+            let reason = null;
+
+            if (action === 'reject') {
+                reason = prompt('Причина отказа:');
+                if (!reason) return;
+            }
+
+            if (!confirm(`Вы уверены, что хотите ${action === 'activate' ? 'активировать' : 'отклонить'} эту заявку?`)) {
+                return;
+            }
+
+            try {
+                const res = await fetch(`${API_BASE}/business_verify.php`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        restaurant_id: restaurantId,
+                        action: action,
+                        reason: reason,
+                        admin_id: 1
+                    })
+                });
+
+                const data = await res.json();
+
+                if (data.success) {
+                    alert('✅ ' + data.message);
+                    loadBusinesses(currentStatus);
+                } else {
+                    alert('❌ Ошибка: ' + data.error);
+                }
+
+            } catch (error) {
+                alert('❌ Ошибка: ' + error.message);
+            }
+        }
+
+        function getStatusText(status) {
+            const map = {
+                'pending': 'На проверке',
+                'active': 'Активен',
+                'rejected': 'Отклонён'
+            };
+            return map[status] || status;
+        }
+
+        function formatDate(dateStr) {
+            const date = new Date(dateStr);
+            return date.toLocaleString('ru-RU', {
+                day: '2-digit',
+                month: '2-digit',
+                year: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+        }
+
+        // Фильтры
+        document.querySelectorAll('.filters button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                loadBusinesses(btn.dataset.status);
+            });
+        });
+
+        // Загружаем при старте
+        loadBusinesses('pending');
+    </script>
+</body>
+</html>
+

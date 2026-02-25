@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restor-1 - Единая платформа для ресторанов</title>
+    <link rel="icon" href="../assets/images/Logo.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        // API Configuration
+        window.API_CONFIG = {
+            baseURL: '/api',
+            placeholders: {
+                dish: 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjRjNGNEY2Ii8+CjxwYXRoIGQ9Ik0xMDAgMTAwSDE2MEwxNjAgMTYwSDEwMFYxMDAiIGZpbGw9IiM5Q0E0QUYiLz4KPHBhdGggZD0iTTEwMCAxMDBIMTQwVjE0MEgxMDBWMTAwWiIgZmlsbD0iI0Q0RDVERCIvPgo8Y2lyY2xlIGN4PSIxMjAiIGN5PSIxMjAiIHI9IjEwIiBmaWxsPSIjOUNBNEFBIi8+Cjwvc3ZnPgo=',
+                restaurant: 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDIwMCAyMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjRjNGNEY2Ii8+CjxwYXRoIGQ9Ik0xMDAgMTAwSDE2MEwxNjAgMTYwSDEwMFYxMDAiIGZpbGw9IiM5Q0E0QUYiLz4KPHBhdGggZD0iTTEwMCAxMDBIMTQwVjE0MEgxMDBWMTAwWiIgZmlsbD0iI0Q0RDVERCIvPgo8Y2lyY2xlIGN4PSIxMjAiIGN5PSIxMjAiIHI9IjEwIiBmaWxsPSIjOUNBNEFBIi8+Cjx0ZXh0IHg9IjEwMCIgeT0iMTgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjNkI3MjgwIiBmb250LXNpemU9IjE0IiBmb250LWZhbWlseT0iQXJpYWwiPk5ldCBmb3VuZDwvdGV4dD4KPC9zdmc+Cg=='
+            }
+        };
+
+        // Ensure localDebounce exists globally before any inline scripts use it
+        (function(){
+            if (typeof window.localDebounce === 'undefined') {
+                window.localDebounce = function(fn, delay) {
+                    var timeoutId;
+                    return function() {
+                        var args = arguments;
+                        var ctx = this;
+                        if (timeoutId) clearTimeout(timeoutId);
+                        timeoutId = setTimeout(function(){ fn.apply(ctx, args); }, delay);
+                    };
+                };
+            }
+        })();
+    </script>
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-left">
+			<div class="logo" data-action="show-section" data-target="home" data-lang="logo">
+                <img src="../assets/images/Logo.png" alt="Logo" class="logo-icon" onerror="this.style.display='none'; this.nextElementSibling.style.marginLeft='0'">
+				<span>Restor-1</span>
+			</div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Меню">
+                ☰
+            </button>
+            
+            <!-- Public Navigation -->
+            <nav class="nav-menu" id="publicNav">
+                <a class="nav-item" data-action="show-section" data-target="erb" data-lang="nav_erb">Единый Реестр Блюд</a>
+                <a class="nav-item" data-action="show-section" data-target="restaurants" data-lang="nav_restaurants">Заведения</a>
+            </nav>
+
+            <!-- Business Cabinet Navigation -->
+            <nav class="nav-menu hidden" id="cabinetNav">
+                <a class="nav-item" data-action="show-section" data-target="erb" data-lang="nav_erb">Единый Реестр Блюд</a>
+                <a class="nav-item" data-action="show-section" data-target="restaurants" data-lang="nav_restaurants">Заведения</a>
+                <a class="nav-item" data-action="show-section" data-target="dashboard" data-lang="nav_dashboard">Панель управления</a>
+            </nav>
+
+            <!-- User Navigation -->
+            <nav class="nav-menu hidden" id="userNav">
+                <a class="nav-item" data-action="show-section" data-target="erb" data-lang="nav_erb">Единый Реестр Блюд</a>
+                <a class="nav-item" data-action="show-section" data-target="restaurants" data-lang="nav_restaurants">Заведения</a>
+            </nav>
+        </div>
+
+        <div class="header-right">
+            <select class="language-selector" id="languageSelector">
+                <option value="kz">🇰🇿 Қазақша</option>
+                <option value="ru">🇷🇺 Русский</option>
+                <option value="en">🇬🇧 English</option>
+            </select>
+
+            <!-- Auth Buttons (not logged in) -->
+            <div id="authButtons">
+                <button class="btn btn-secondary" data-action="show-section" data-target="register" data-lang="btn_register">Регистрация</button>
+                <button class="btn btn-primary" data-action="show-section" data-target="login" data-lang="btn_login">Вход</button>
+            </div>
+
+            <!-- Profile Icon (logged in, visible on all pages) -->
+            <button class="profile-icon-btn hidden" id="profileIconBtn" data-action="navigate" data-url="user_profile.html" title="Профиль">
+                <span id="profileIconLetter">У</span>
+            </button>
+
+            <!-- Logged In Buttons (Business) -->
+            <div id="businessButtons" class="hidden">
+                <button class="btn btn-danger" data-action="logout" data-lang="btn_logout">Выйти</button>
+            </div>
+
+            <!-- Logged In Buttons (User) -->
+            <div id="userButtons" class="hidden">
+                <button class="btn btn-danger" data-action="logout" data-lang="btn_logout">Выйти</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <!-- HOME SECTION -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <h1 data-lang="hero_title">Добро пожаловать в Restor-1!</h1>
+                <p data-lang="hero_subtitle">Единая платформа для поиска блюд и управления меню ресторанов. Найдите любимые блюда по лучшим ценам или зарегистрируйте свое заведение!</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary hero-btn-large" data-action="show-section" data-target="erb">
+                        🍽️ <span data-lang="hero_view_dishes">Посмотреть блюда</span>
+                    </button>
+					<button class="btn btn-secondary hero-btn-large" data-action="navigate" data-url="../index.php">
+                		🗺️ <span data-lang="btn_map">На Карту</span>
+            		</button>
+                </div>
+            </div>
+
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">🍽️</div>
+                    <h3 data-lang="feature1_title">Единый Реестр Блюд</h3>
+                    <p data-lang="feature1_desc">Более 30 блюд из разных кухонь мира. Сравнивайте цены в разных заведениях и выбирайте лучшее предложение!</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏪</div>
+                    <h3 data-lang="feature2_title">Заведения города</h3>
+                    <p data-lang="feature2_desc">Рестораны, кафе, кофейни и другие места. Узнайте меню и цены перед визитом!</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💼</div>
+                    <h3 data-lang="feature3_title">Для бизнеса</h3>
+                    <p data-lang="feature3_desc">Зарегистрируйте свое заведение, управляйте меню и привлекайте клиентов!</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <h3 data-lang="feature4_title">Отзывы</h3>
+                    <p data-lang="feature4_desc">Читайте отзывы других пользователей и делитесь своим опытом!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ERB SECTION - CUISINES SELECTION -->
+        <section id="erb" class="section">
+            <h1 class="section-title">🍽️ <span data-lang="erb_title">Единый Реестр Блюд</span></h1>
+            <p class="section-subtitle" data-lang="erb_subtitle">Выберите кухню, чтобы увидеть все блюда с ценами по заведениям</p>
+                        
+			<!-- Filters Container -->
+            <div class="filters-container">
+                <div class="filter-group">
+                    <label for="searchName">Поиск по названию:</label>
+                    <input type="text" id="searchName" placeholder="Например, Суп, Стейк, Пицца">
+                </div>
+
+                <div class="filter-group">
+                    <label for="filterCuisine">Кухня:</label>
+                    <select id="filterCuisine">
+                        <option value="">Все кухни</option>
+                        <!-- Options will be loaded dynamically from database -->
+                    </select>
+                </div>
+
+                <button class="btn btn-primary" id="applyFiltersBtn" style="align-self: flex-end; padding: 0.75rem 2rem;">
+                    🔍 Применить фильтры
+                </button>
+            </div>
+
+            <!-- Cuisines Grid -->
+            <div class="cuisines-grid-erb" id="cuisinesGridMain">
+                <!-- Cuisines will be loaded here -->
+            </div>
+            
+            <div id="erbCuisinesLoading" style="display: none; text-align: center; padding: 2rem;">
+                <p>Загрузка кухонь...</p>
+            </div>
+        </section>
+
+        <!-- ERB DISHES SECTION: Dishes by Cuisine -->
+        <section id="erb-dishes" class="section">
+            <button class="btn btn-secondary mb-2" data-action="show-section" data-target="erb">← <span data-lang="back">Назад</span></button>
+            <h1 class="section-title" id="erbDishesTitle">Блюда</h1>
+            <div class="dishes-grid" id="erb-dishes-grid">
+                <!-- Dishes will be loaded here -->
+            </div>
+        </section>
+
+        <!-- ERB PRICE COMPARISON: Restaurants and Prices -->
+        <section id="erb-prices" class="section">
+            <button class="btn btn-secondary mb-2" data-action="show-section" data-target="erb">← <span data-lang="back">Назад</span></button>
+            <div class="price-comparison" id="erb-prices-grid"><!-- Price comparison will be loaded here --></div>
+        </section>
+
+        <!-- ERB CUISINES VIEW (added alongside existing ERB cards) -->
+        <section id="erb-cuisines" class="section">
+            <h1 class="section-title">🍽️ Единый Реестр Блюд - Выберите кухню</h1>
+            <div class="cuisines-grid" id="cuisinesGrid"><!-- Cuisines will be loaded here --></div>
+        </section>
+
+        <!-- ERB DISHES BY CUISINE VIEW -->
+        <section id="erb-cuisine-dishes" class="section">
+            <button class="btn btn-secondary mb-2" data-action="show-section" data-target="erb">← <span data-lang="back">Назад к кухням</span></button>
+            <h1 class="section-title" id="cuisineTitle">Блюда</h1>
+            <div class="dishes-grid" id="dishesGrid"><!-- Dishes by cuisine will be loaded here --></div>
+        </section>
+
+        <!-- ERB PRICE COMPARISON FOR SELECTED DISH VIEW -->
+        <section id="erb-cuisine-prices" class="section">
+            <button class="btn btn-secondary mb-2" data-action="show-section" data-target="erb-cuisine-dishes">← <span data-lang="back">Назад к блюдам</span></button>
+            <div class="price-comparison" id="priceComparison"><!-- Prices for selected dish will be loaded here --></div>
+        </section>
+
+        <!-- RESTAURANTS SECTION -->
+        <section id="restaurants" class="section">
+            <h1 class="section-title">🏪 <span data-lang="restaurants_title">Заведения</span></h1>
+            <p class="section-subtitle" data-lang="restaurants_subtitle">Все заведения на нашей платформе</p>
+            <div class="search-container-local">
+                <input type="search" id="search-input" class="search-input" placeholder="Поиск по названию, кухне или адресу...">
+                <button id="search-button" class="search-button">Поиск</button>
+            </div>
+            <div class="restaurants-grid" id="restaurants-grid">
+                <!-- Restaurant cards will be loaded here by script -->
+            </div>
+            <div id="loadingIndicator" style="display: none; text-align: center; padding: 2rem;">
+                <p>Загрузка...</p>
+            </div>
+        </section>
+
+        <!-- RESTAURANT DETAIL -->
+        <section id="restaurant-detail" class="section">
+            <button class="btn btn-secondary mb-2" data-action="show-section" data-target="restaurants">← <span data-lang="back">Назад</span></button>
+            <div id="restaurantDetailContent"></div>
+        </section>
+
+        <!-- REGISTER SECTION -->
+        <section id="register" class="section">
+            <div class="auth-container">
+                <div class="auth-header">
+                    <h1>Restor-1</h1>
+                    <p data-lang="register_title">Регистрация</p>
+                </div>
+                <div class="auth-tabs">
+                    <div class="auth-tab active" onclick="switchTab('business')" data-lang="tab_business">Для бизнеса</div>
+                    <div class="auth-tab" onclick="switchTab('user')" data-lang="tab_user">Для пользователей</div>
+                </div>
+                
+                <!-- Business Registration -->
+                <form class="auth-form" id="businessRegisterForm" onsubmit="handleBusinessRegister(event)">
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_owner_name">ФИО владельца/доверенного лица <span class="required">*</span></label>
+                        <input type="text" class="form-input" id="regOwnerName" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email <span class="required">*</span></label>
+                        <input type="email" class="form-input" id="regEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_restaurant_name">Название заведения <span class="required">*</span></label>
+                        <input type="text" class="form-input" id="regRestaurantName" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_restaurant_type">Тип заведения <span class="required">*</span></label>
+                        <select class="form-select" id="regRestaurantType" required>
+                            <option value="" data-lang="option_select_type">Выберите тип</option>
+                            <option value="restaurant" data-lang="type_restaurant">Ресторан</option>
+                            <option value="cafe" data-lang="type_cafe">Кафе</option>
+                            <option value="coffee" data-lang="type_coffee">Кофейня</option>
+                            <option value="bar" data-lang="type_bar">Бар</option>
+                            <option value="fastfood" data-lang="type_fastfood">Фастфуд</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_cuisines">Кухни (выберите все, что готовите)<span class="required">*</span></label>
+                        <div class="checkbox-group" id="cuisinesCheckboxes"></div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_address">Адрес <span class="required">*</span></label>
+                        <input type="text" class="form-input" id="regAddress" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_phone">Телефон <span class="required">*</span></label>
+                        <input type="tel" class="form-input" id="regPhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_password">Пароль <span class="required">*</span></label>
+                        <input type="password" class="form-input" id="regPassword" required minlength="6">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_confirm_password">Подтверждение пароля <span class="required">*</span></label>
+                        <input type="password" class="form-input" id="regConfirmPassword" required minlength="6">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_founding_doc">Учредительный документ <span class="required">*</span></label>
+                        <div class="file-upload" onclick="document.getElementById('regFoundingDoc').click()">
+                            <div style="font-size: 3rem; margin-bottom: 0.5rem;">📄</div>
+                            <div data-lang="upload_click">Нажмите для загрузки файла</div>
+                            <small style="color: var(--text-gray);">PDF, JPG, PNG</small>
+                            <div class="file-name" id="foundingDocName"></div>
+                        </div>
+                        <input type="file" id="regFoundingDoc" accept=".pdf,.jpg,.jpeg,.png" style="display: none;" onchange="handleFileSelect(this, 'foundingDocName')" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem;" data-lang="btn_register_submit">Зарегистрироваться</button>
+                    <div class="form-footer">
+                        <span data-lang="already_have_account">Уже есть аккаунт?</span> <a href="#" onclick="showSection('login'); return false;" data-lang="login">Войти</a>
+                    </div>
+                </form>
+
+                <!-- User Registration -->
+                <form class="auth-form hidden" id="userRegisterForm" onsubmit="handleUserRegister(event)">
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_full_name">ФИО <span class="required">*</span></label>
+                        <input type="text" class="form-input" id="userRegName" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email <span class="required">*</span></label>
+                        <input type="email" class="form-input" id="userRegEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_password">Пароль <span class="required">*</span></label>
+                        <input type="password" class="form-input" id="userRegPassword" required minlength="6">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_confirm_password">Подтверждение пароля <span class="required">*</span></label>
+                        <input type="password" class="form-input" id="userRegConfirmPassword" required minlength="6">
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem;" data-lang="btn_register_submit">Зарегистрироваться</button>
+                    <div class="form-footer">
+                        <span data-lang="already_have_account">Уже есть аккаунт?</span> <a href="#" onclick="showSection('login'); return false;" data-lang="login">Войти</a>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- LOGIN SECTION -->
+        <section id="login" class="section">
+            <div class="auth-container">
+                <div class="auth-header">
+                    <h1>Restor-1</h1>
+                    <p data-lang="login_title">Войдите в систему</p>
+                </div>
+                <form class="auth-form" id="loginForm" onsubmit="handleLogin(event)">
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-input" id="loginEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_password">Пароль</label>
+                        <input type="password" class="form-input" id="loginPassword" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem;" data-lang="btn_login_submit">Войти</button>
+                    <div class="form-footer">
+                        <span data-lang="no_account">Нет аккаунта?</span> <a href="#" onclick="showSection('register'); return false;" data-lang="register">Зарегистрироваться</a>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- DASHBOARD SECTION -->
+        <section id="dashboard" class="section">
+            <h1 style="font-size: 2.5rem; margin-bottom: 2rem; color: var(--text-dark);">💼 <span data-lang="dashboard_title">Бизнес-кабинет</span></h1>
+            
+            <div class="cabinet-nav">
+                <div class="cabinet-nav-item active" onclick="showCabinetSection('overview')" data-lang="cabinet_overview">Обзор</div>
+                <div class="cabinet-nav-item" onclick="showCabinetSection('restaurant-info')" data-lang="cabinet_my_restaurant">Моё заведение</div>
+                <div class="cabinet-nav-item" onclick="showCabinetSection('my-menu')" data-lang="cabinet_my_menu">Моё меню</div>
+                <div class="cabinet-nav-item" onclick="showCabinetSection('reviews')" data-lang="cabinet_reviews">Отзывы</div>
+                <div class="cabinet-nav-item" onclick="showCabinetSection('edit-info')" data-lang="cabinet_edit">Редактировать</div>
+            </div>
+
+            <!-- Overview -->
+            <div id="overview" class="cabinet-section active">
+                <div class="info-card">
+                    <h2 data-lang="welcome">Добро пожаловать!</h2>
+                    <p style="font-size: 1.1rem; color: var(--text-gray); line-height: 1.8;" data-lang="dashboard_description">
+                        Управляйте своим заведением в одном месте. Добавляйте блюда из Единого Реестра Блюд, 
+                        устанавливайте свои цены и привлекайте новых клиентов!
+                    </p>
+                </div>
+                <div class="features">
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3 data-lang="stats">Статистика</h3>
+                        <p id="statsInfo" data-lang="dishes_in_menu">Блюд в меню: 0</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🍽️</div>
+                        <h3 data-lang="menu_management">Управление меню</h3>
+                        <p data-lang="add_dishes_description">Добавляйте блюда из ЕРБ и устанавливайте цены</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⭐</div>
+                        <h3 data-lang="reviews">Отзывы</h3>
+                        <p id="reviewsInfo" data-lang="total_reviews">Всего отзывов: 0</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Restaurant Info -->
+            <div id="restaurant-info" class="cabinet-section">
+                <div class="info-card" id="restaurantInfoCard"></div>
+            </div>
+
+            <!-- My Menu -->
+            <div id="my-menu" class="cabinet-section">
+                <h2 style="font-size: 2rem; margin-bottom: 1.5rem;" data-lang="my_menu_title">Моё меню</h2>
+                
+                <!-- Кнопки переключения режимов -->
+                <div class="menu-mode-tabs" style="margin-bottom: 1.5rem;">
+                    <button class="menu-tab-btn active" onclick="switchMenuMode('view')" id="viewMenuBtn">
+                        👁️ <span data-lang="view_my_menu">Просмотр меню</span>
+                    </button>
+                    <button class="menu-tab-btn" onclick="switchMenuMode('import')" id="importMenuBtn">
+                        📥 <span data-lang="import_menu">Импорт меню</span>
+                    </button>
+                </div>
+
+                <!-- Режим просмотра меню -->
+                <div id="menuViewMode">
+                    <div id="myMenuList"></div>
+                </div>
+
+                <!-- Режим импорта меню -->
+                <div id="menuImportMode" style="display: none;">
+                    <div class="menu-actions" style="margin-bottom: 1rem;">
+                        <button class="btn btn-primary" onclick="showErbModal()" style="padding: 1rem 2rem; font-size: 1.1rem;">
+                            ➕ <span data-lang="add_dishes_from_erb">Добавить блюда из ЕРБ</span>
+                        </button>
+                    </div>
+                    
+                    <div id="gptImportCard" class="menu-import-card">
+                        <div class="menu-import-card__header">
+                            <div>
+                                <h3 data-lang="import_menu_title">Импорт меню через GPT</h3>
+                                <p data-lang="import_menu_desc">Загрузите Word/PDF меню прямо здесь. Форма отправит файл в GPT и покажет предпросмотр блюд перед записью.</p>
+                            </div>
+                            <a id="gptImportFullLink" class="btn btn-tertiary"
+                               href="#"
+                               target="_blank"
+                               rel="noopener">
+                               🔗 <span data-lang="open_full_import_page">Открыть полноэкранно</span>
+                            </a>
+                        </div>
+                        <div class="menu-import-card__body">
+                            <iframe id="gptImportFrame"
+                                src=""
+                                title="Импорт меню"
+                                frameborder="0"
+                                loading="lazy"
+                                style="width: 100%; height: 600px; border: none;">
+                            </iframe>
+                        </div>
+                        <p class="menu-import-card__hint" data-lang="import_menu_hint">После отправки формы откроется страница предпросмотра и подтверждения.</p>
+                        <p class="menu-import-card__hint" data-lang="import_menu_launch">Откройте https://<ваш_домен>/registr_login/Registr_login_profile_mainPage.html#dashboard на хостинге, перейдите в «Моё меню» и загрузите файл.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reviews -->
+            <div id="reviews" class="cabinet-section">
+                <h2 style="font-size: 2rem; margin-bottom: 1.5rem;" data-lang="restaurant_reviews">Отзывы о заведении</h2>
+                <div id="restaurantReviews"></div>
+            </div>
+
+            <!-- Edit Info -->
+            <div id="edit-info" class="cabinet-section">
+                <h2 style="font-size: 2rem; margin-bottom: 1.5rem;" data-lang="edit_restaurant_info">Редактировать информацию о заведении</h2>
+                <form id="editRestaurantForm" onsubmit="handleEditRestaurant(event)">
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_restaurant_name">Название заведения</label>
+                        <input type="text" class="form-input" id="editRestaurantName" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_restaurant_type">Тип заведения</label>
+                        <select class="form-select" id="editRestaurantType" required>
+                            <option value="restaurant" data-lang="type_restaurant">Ресторан</option>
+                            <option value="cafe" data-lang="type_cafe">Кафе</option>
+                            <option value="coffee" data-lang="type_coffee">Кофейня</option>
+                            <option value="bar" data-lang="type_bar">Бар</option>
+                            <option value="fastfood" data-lang="type_fastfood">Фастфуд</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_cuisines">Кухни (выберите все, что готовите)</label>
+                        <div class="checkbox-group" id="editCuisinesCheckboxes"></div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_address">Адрес</label>
+                        <input type="text" class="form-input" id="editAddress" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" data-lang="label_phone">Телефон</label>
+                        <input type="tel" class="form-input" id="editPhone" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="padding: 1rem 2rem; font-size: 1.1rem;">
+                        💾 <span data-lang="save_changes">Сохранить изменения</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ERB MODAL -->
+    <div id="erbModal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 data-lang="select_dishes_from_erb">Выберите блюда из Единого Реестра Блюд</h2>
+                <span class="close-modal" onclick="hideErbModal()">×</span>
+            </div>
+            <p style="color: var(--text-gray); margin-bottom: 2rem; font-size: 1.1rem;" data-lang="select_dishes_instruction">
+                Отметьте нужные блюда галочками и укажите цены для вашего заведения
+            </p>
+            <div id="erbDishesForSelection"></div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" onclick="addSelectedDishes()" style="padding: 1rem 2rem; font-size: 1.1rem;">
+                    ✅ <span data-lang="add_selected_dishes">Добавить выбранные блюда</span>
+                </button>
+                <button class="btn btn-danger" onclick="hideErbModal()" style="padding: 1rem 2rem; font-size: 1.1rem;" data-lang="cancel">
+                    Отмена
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- REVIEW MODAL -->
+    <div id="reviewModal" class="modal hidden">
+        <div class="modal-content" style="max-width: 600px;">
+            <div class="modal-header">
+                <h2 data-lang="write_review">Написать отзыв</h2>
+                <span class="close-modal" onclick="hideReviewModal()">×</span>
+            </div>
+            <form id="reviewForm" onsubmit="handleReview(event)">
+                <div class="form-group">
+                    <label class="form-label" data-lang="label_rating">Оценка <span class="required">*</span></label>
+                    <div class="star-rating" id="starRating">
+                        <span class="star" data-rating="1">★</span>
+                        <span class="star" data-rating="2">★</span>
+                        <span class="star" data-rating="3">★</span>
+                        <span class="star" data-rating="4">★</span>
+                        <span class="star" data-rating="5">★</span>
+                    </div>
+                    <input type="hidden" id="reviewRating" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" data-lang="label_review_text">Отзыв <span class="required">*</span></label>
+                    <textarea class="form-input" id="reviewText" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;" data-lang="btn_submit_review">Отправить отзыв</button>
+            </form>
+        </div>
+    </div>
+
+
+<footer class="restor-footer">
+  <div class="footer-container">
+
+    <div class="footer-col">
+      <h3>Restor-1</h3>
+      <p>
+        Единая платформа для поиска блюд и заведений в Казахстане.
+        Сравнивайте цены, находите лучшие предложения и любимые вкусы.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Навигация</h4>
+      <ul>
+        <li><a href="https://www.tiktok.com/@restorone1" target="_blank">TikTok</a></li>
+        <li><a href="https://www.instagram.com/restor_one" target="_blank">Instagram</a></li>
+        <li><a href="https://www.facebook.com/share/1HSigf48Ly/" target="_blank">Facebook</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Контакты</h4>
+            <p class="footer-contacts">
+                <span class="footer-contact-label">📞 Контакты:</span>
+                <br>
+                <span class="footer-contact-row">
+                    Ermek —
+                    <a class="footer-phone" href="tel:+77478053236">+7 747 805 32 36</a>
+                </span>
+                <br>
+                <span class="footer-messengers" aria-label="Мессенджеры">
+                    <a class="footer-icon-link" href="https://wa.me/77478053236" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
+                        <svg class="footer-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+                            <path fill="currentColor" transform="translate(-0.5 0.2)" d="M19.11 17.64c-.28-.14-1.64-.81-1.89-.9-.25-.09-.43-.14-.61.14-.18.28-.7.9-.86 1.08-.16.18-.32.21-.6.07-.28-.14-1.17-.43-2.23-1.38-.82-.73-1.38-1.64-1.54-1.92-.16-.28-.02-.43.12-.57.13-.13.28-.32.42-.48.14-.16.18-.28.28-.46.09-.18.05-.35-.02-.49-.07-.14-.61-1.47-.84-2.01-.22-.53-.45-.46-.61-.47h-.52c-.18 0-.46.07-.7.35-.25.28-.95.93-.95 2.27 0 1.34.98 2.64 1.11 2.82.14.18 1.93 2.95 4.68 4.13.65.28 1.16.45 1.56.58.66.21 1.26.18 1.73.11.53-.08 1.64-.67 1.87-1.32.23-.65.23-1.21.16-1.32-.07-.11-.25-.18-.53-.32z"/>
+                            <path fill="currentColor" d="M26.67 5.33A14.6 14.6 0 0 0 16.02.99C8.03.99 1.53 7.49 1.53 15.48c0 2.56.67 5.06 1.95 7.26L1.4 31.01l8.46-2.06a14.44 14.44 0 0 0 6.16 1.39h.01c7.99 0 14.49-6.5 14.49-14.49 0-3.87-1.51-7.52-4.25-10.52zM16.02 27.94h-.01c-2.08 0-4.12-.56-5.91-1.62l-.42-.25-5.02 1.22 1.34-4.89-.27-.5a11.97 11.97 0 0 1-1.65-6.1c0-6.63 5.39-12.02 12.02-12.02 3.21 0 6.22 1.25 8.49 3.52a11.91 11.91 0 0 1 3.51 8.49c0 6.63-5.39 12.02-12.08 12.15z"/>
+                        </svg>
+                    </a>
+                    <a class="footer-icon-link" href="tg://resolve?phone=77478053236" aria-label="Написать в Telegram">
+                        <svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                            <path fill="currentColor" d="M9.78 15.62 9.6 19.6c.48 0 .69-.2.94-.44l2.26-2.16 4.68 3.43c.86.48 1.47.23 1.7-.8l3.08-14.48h0c.3-1.39-.5-1.93-1.34-1.62L2.86 8.87c-1.31.51-1.29 1.25-.22 1.58l4.62 1.44L18.05 5.2c.5-.33.96-.15.58.18L9.78 15.62z"/>
+                        </svg>
+                    </a>
+                </span>
+            </p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 Restor-1. Все права защищены.
+  </div>
+</footer>
+
+	
+    <script>
+        // ERB Dishes Loading with Pagination
+        document.addEventListener('DOMContentLoaded', () => {
+                        const erbDishesGrid = document.getElementById('erb-dishes-cards-grid');
+                        const erbSearchInput = document.getElementById('erb-search-input');
+                        const erbLoadingIndicator = document.getElementById('erbLoadingIndicator');
+                        const erbPagination = document.getElementById('erb-pagination');
+                        const erbPageNumbers = document.getElementById('erb-page-numbers');
+                        const erbPageInfo = document.getElementById('erb-page-info');
+
+                        let currentErbPage = 1;
+                        let perErbPage = 24;
+                        let currentErbSearch = '';
+                        let isErbLoading = false;
+                        let totalErbPages = 0;
+                        let totalErbItems = 0;
+
+                        const renderDishCard = (dish) => {
+                            const imageUrl = dish.image_url || API_CONFIG.placeholders.dish;
+                            const price = dish.price ? `${dish.price} ₸` : 'Цена не указана';
+                            const description = dish.description || dish.ingredients ? 
+                                (dish.description || JSON.parse(dish.ingredients || '["""]')[0] || 'Описание отсутствует') : 
+                                'Описание отсутствует';
+                            const cuisine = dish.category || dish.cuisine || 'Кухня не указана';
+                            const dishName = dish.name ? dish.name.trim() : 'Название не указано';
+
+                            return `
+                                <div class="restaurant-card">
+                                    <div class="restaurant-image">
+                                        <img src="${imageUrl}" alt="${dishName}" loading="lazy" onerror="this.onerror=null;this.src='${API_CONFIG.placeholders.dish}';">
+                                    </div>
+                                    <div class="restaurant-info">
+                                        <h3 class="restaurant-title">${dishName}</h3>
+                                        <span class="restaurant-type">${cuisine}</span>
+                                        <p class="restaurant-description">${description}</p>
+                                        <div class="restaurant-meta">
+                                            <span>💰 ${price}</span>
+                                            <span>🍽️ ${cuisine}</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            `;
+                        };
+
+                        const renderPagination = () => {
+                            if (totalErbPages <= 1) {
+                                erbPagination.style.display = 'none';
+                                return;
+                            }
+
+                            erbPagination.style.display = 'flex';
+                            erbPageNumbers.innerHTML = '';
+
+                            const maxPagesToShow = 7;
+                            let startPage = Math.max(1, currentErbPage - Math.floor(maxPagesToShow / 2));
+                            let endPage = Math.min(totalErbPages, startPage + maxPagesToShow - 1);
+
+                            if (endPage - startPage < maxPagesToShow - 1) {
+                                startPage = Math.max(1, endPage - maxPagesToShow + 1);
+                            }
+
+                            if (startPage > 1) {
+                                const btn = document.createElement('button');
+                                btn.className = 'pagination-number';
+                                btn.textContent = '1';
+                                btn.onclick = () => goToPage(1);
+                                erbPageNumbers.appendChild(btn);
+
+                                if (startPage > 2) {
+                                    const dots = document.createElement('span');
+                                    dots.className = 'pagination-dots';
+                                    dots.textContent = '...';
+                                    erbPageNumbers.appendChild(dots);
+                                }
+                            }
+
+                            for (let i = startPage; i <= endPage; i++) {
+                                const btn = document.createElement('button');
+                                btn.className = 'pagination-number' + (i === currentErbPage ? ' active' : '');
+                                btn.textContent = i;
+                                btn.onclick = () => goToPage(i);
+                                erbPageNumbers.appendChild(btn);
+                            }
+
+                            if (endPage < totalErbPages) {
+                                if (endPage < totalErbPages - 1) {
+                                    const dots = document.createElement('span');
+                                    dots.className = 'pagination-dots';
+                                    dots.textContent = '...';
+                                    erbPageNumbers.appendChild(dots);
+                                }
+
+                                const btn = document.createElement('button');
+                                btn.className = 'pagination-number';
+                                btn.textContent = totalErbPages;
+                                btn.onclick = () => goToPage(totalErbPages);
+                                erbPageNumbers.appendChild(btn);
+                            }
+
+                            const startItem = (currentErbPage - 1) * perErbPage + 1;
+                            const endItem = Math.min(currentErbPage * perErbPage, totalErbItems);
+                            erbPageInfo.textContent = `Показано ${startItem}-${endItem} из ${totalErbItems}`;
+
+                            document.getElementById('erb-first-page').disabled = currentErbPage === 1;
+                            document.getElementById('erb-prev-page').disabled = currentErbPage === 1;
+                            document.getElementById('erb-next-page').disabled = currentErbPage === totalErbPages;
+                            document.getElementById('erb-last-page').disabled = currentErbPage === totalErbPages;
+                        };
+
+                        const goToPage = (page) => {
+                            if (page < 1 || page > totalErbPages || page === currentErbPage) return;
+                            currentErbPage = page;
+                            fetchDishes(currentErbPage, currentErbSearch);
+                            window.scrollTo({ top: 0, behavior: 'smooth' });
+                        };
+
+                        const fetchDishes = async (page = 1, search = '') => {
+                            if (isErbLoading) return;
+                            isErbLoading = true;
+                            if(erbLoadingIndicator) erbLoadingIndicator.style.display = 'block';
+
+                            try {
+                                const url = `/api/dishes.php?page=${page}&per_page=${perErbPage}&search=${encodeURIComponent(search)}`;
+                                const response = await fetch(url);
+                                if (!response.ok) {
+                                    throw new Error(`HTTP error! status: ${response.status}`);
+                                }
+                                const data = await response.json();
+                                erbDishesGrid.innerHTML = '';
+
+                                if (data && data.data && data.data.length > 0) {
+                                    data.data.forEach(dish => {
+                                        erbDishesGrid.insertAdjacentHTML('beforeend', renderDishCard(dish));
+                                    });
+                        
+                                    totalErbPages = data.pagination.total_pages;
+                                    totalErbItems = data.pagination.total;
+                                    currentErbPage = page;
+                        
+                                    renderPagination();
+                                } else {
+                                    erbDishesGrid.innerHTML = '<p style="text-align: center; padding: 3rem; color: var(--text-gray);">Блюда не найдены.</p>';
+                                    erbPagination.style.display = 'none';
+                                }
+                            } catch (error) {
+                                console.error('Error fetching dishes:', error);
+                                erbDishesGrid.innerHTML = `<p style=\"color: red; text-align: center; padding: 3rem;\">Ошибка загрузки: ${error.message}</p>`;
+                                erbPagination.style.display = 'none';
+                            } finally {
+                                isErbLoading = false;
+                                if(erbLoadingIndicator) erbLoadingIndicator.style.display = 'none';
+                            }
+                        };
+
+                        const handleErbSearch = localDebounce((event) => {
+                            currentErbSearch = event.target.value;
+                            currentErbPage = 1;
+                            fetchDishes(currentErbPage, currentErbSearch);
+                        }, 500);
+
+                        const erbFirstBtn = document.getElementById('erb-first-page');
+                        const erbPrevBtn = document.getElementById('erb-prev-page');
+                        const erbNextBtn = document.getElementById('erb-next-page');
+                        const erbLastBtn = document.getElementById('erb-last-page');
+
+                        if (erbFirstBtn) erbFirstBtn.addEventListener('click', () => goToPage(1));
+                        if (erbPrevBtn) erbPrevBtn.addEventListener('click', () => goToPage(currentErbPage - 1));
+                        if (erbNextBtn) erbNextBtn.addEventListener('click', () => goToPage(currentErbPage + 1));
+                        if (erbLastBtn) erbLastBtn.addEventListener('click', () => goToPage(totalErbPages));
+            
+                        const erbObserver = new MutationObserver((mutations) => {
+                            mutations.forEach((mutation) => {
+                                if (mutation.type === 'attributes' && mutation.attributeName === 'class') {
+                                    const targetElement = mutation.target;
+                                    if (targetElement.id === 'erb' && targetElement.classList.contains('active')) {
+                                        currentErbPage = 1;
+                                        currentErbSearch = erbSearchInput.value;
+                                        fetchDishes(currentErbPage, currentErbSearch);
+                                    }
+                                }
+                            });
+                        });
+
+                        const erbSection = document.getElementById('erb');
+                        if (erbSection) {
+                            erbObserver.observe(erbSection, { attributes: true });
+                        }
+
+                        if (erbSearchInput) {
+                            erbSearchInput.addEventListener('input', handleErbSearch);
+                        }
+
+                        if (window.location.hash === '#erb') {
+                            fetchDishes(1, '');
+                        }
+                    });
+                </script>
+
+    <!-- Non-invasive ERB Cuisines->Dishes->Prices flow (separate views) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cuisinesGrid = document.getElementById('cuisinesGrid');
+            const dishesGrid = document.getElementById('dishesGrid');
+            const cuisineTitle = document.getElementById('cuisineTitle');
+            const priceComparison = document.getElementById('priceComparison');
+
+            let currentCuisine = '';
+
+            async function loadCuisines() {
+                if (!cuisinesGrid) return;
+                cuisinesGrid.innerHTML = '<p style="text-align:center; padding: 2rem; color: var(--text-gray);">Загрузка кухонь...</p>';
+                try {
+                    const res = await fetch('/api/erb_load_cuisines.php');
+                    const data = await res.json();
+                    const list = Array.isArray(data.cuisines) ? data.cuisines : [];
+                    cuisinesGrid.innerHTML = list.length ? list.map(name => `
+                        <div class="cuisine-card" onclick="showDishes('${name.replace(/'/g, "&#39;")}')">
+                            <div class="cuisine-icon">🍽️</div>
+                            <div class="cuisine-name">${name} кухня</div>
+                        </div>
+                    `).join('') : '<p style="text-align:center; padding: 2rem; color: var(--text-gray);">Кухни не найдены.</p>';
+                } catch (e) {
+                    cuisinesGrid.innerHTML = `<p style=\"text-align:center; padding: 2rem; color: red;\">Ошибка загрузки кухонь</p>`;
+                }
+            }
+
+            window.showDishes = async function(cuisine) {
+                currentCuisine = cuisine;
+                if (typeof showSection === 'function') showSection('erb-cuisine-dishes');
+                if (cuisineTitle) cuisineTitle.textContent = `${cuisine} кухня`;
+                if (!dishesGrid) return;
+                dishesGrid.innerHTML = '<p style="text-align:center; padding: 2rem; color: var(--text-gray);">Загрузка блюд...</p>';
+                try {
+                    const res = await fetch(`/api/erb_load_dishes.php?cuisine=${encodeURIComponent(cuisine)}`);
+                    const data = await res.json();
+                    const list = Array.isArray(data.dishes) ? data.dishes : [];
+                    dishesGrid.innerHTML = list.map(dish => {
+                        const img = dish.image_url || 'https://via.placeholder.com/400x300?text=Dish';
+                        const safeDish = JSON.stringify(dish).replace(/</g,'&lt;');
+                        return `
+                            <div class="dish-card" onclick='showPrices(${safeDish})'>
+                                <div class="dish-photo">
+                                    <img src="${img}" alt="${dish.name || ''}" loading="lazy">
+                                </div>
+                                <div class="dish-details">
+                                    <div class="dish-name">${dish.name || '—'}</div>
+                                    <div class="dish-category">${dish.category || ''}</div>
+                                    <div class="dish-cuisine">${cuisine}</div>
+                                </div>
+                            </div>
+                        `;
+                    }).join('');
+                    if (list.length === 0) {
+                        dishesGrid.innerHTML = '<p style="text-align:center; padding: 2rem; color: var(--text-gray);">Блюда не найдены.</p>';
+                    }
+                } catch (e) {
+                    dishesGrid.innerHTML = `<p style=\"text-align:center; padding: 2rem; color: red;\">Ошибка загрузки блюд</p>`;
+                }
+            };
+
+            window.showPrices = async function(dish) {
+                if (typeof showSection === 'function') showSection('erb-cuisine-prices');
+                if (!priceComparison) return;
+                priceComparison.innerHTML = '<p style="text-align:center; padding: 2rem; color: var(--text-gray);">Загрузка цен...</p>';
+                try {
+                    const res = await fetch(`/api/erb_load_restaurants.php?dish_id=${encodeURIComponent(dish.id)}`);
+                    const data = await res.json();
+                    const list = Array.isArray(data.restaurants) ? data.restaurants : [];
+                    const headerHtml = `
+                        <div class="dish-header">
+                            <div class="dish-header-image">
+                                <img src="${dish.image_url || 'https://via.placeholder.com/400x300?text=Dish'}" alt="${dish.name || ''}">
+                            </div>
+                            <div class="dish-header-info">
+                                <h2>${dish.name || '—'}</h2>
+                                <div class="dish-category">${dish.category || ''}</div>
+                                <div class="dish-cuisine">${dish.cuisine || currentCuisine || ''}</div>
+                            </div>
+                        </div>
+                        <h3 style="margin-bottom: 1.5rem; font-size: 1.5rem;">Цены в заведениях:</h3>
+                    `;
+                    const items = list.length ? list.map(p => {
+                        const lat = p.latitude || p.lat || '';
+                        const lng = p.longitude || p.lng || '';
+                        const hasCoords = lat && lng;
+                        const mapLink = hasCoords ? `../index.php?lat=${lat}&lng=${lng}&zoom=16&restaurant_id=${p.id || ''}` : '#';
+                        const clickAction = hasCoords ? `onclick="window.location.href='${mapLink}'"` : '';
+                        const cursorStyle = hasCoords ? 'cursor: pointer;' : '';
+                        
+                        return `
+                        <div class="restaurant-item" ${clickAction} style="${cursorStyle}" title="${hasCoords ? 'Показать на карте' : 'Координаты не указаны'}">
+                            <div>
+                                <div class="restaurant-name">${p.name || '—'} ${hasCoords ? '📍' : ''}</div>
+                                <div class="restaurant-address">${p.address || ''}</div>
+                            </div>
+                            <div class="restaurant-price">${(p.price ? Number(p.price).toLocaleString('ru-RU') + ' ₸' : '—')}</div>
+                        </div>
+                        `;
+                    }).join('') : '<p style=\"color: var(--text-gray); font-size: 1.1rem;\">Цены пока не добавлены ни в одном ресторане</p>';
+                    priceComparison.innerHTML = headerHtml + `<div class=\"restaurant-prices\">${items}</div>`;
+                } catch (e) {
+                    priceComparison.innerHTML = `<p style=\"text-align:center; padding: 2rem; color: red;\">Ошибка загрузки цен</p>`;
+                }
+            };
+
+            // Auto-load cuisines if user navigates to this view
+            const cuisinesSection = document.getElementById('erb-cuisines');
+            if (cuisinesSection) {
+                const observer = new MutationObserver((mutations) => {
+                    mutations.forEach(m => {
+                        if (m.type === 'attributes' && m.attributeName === 'class' && cuisinesSection.classList.contains('active')) {
+                            loadCuisines();
+                        }
+                    });
+                });
+                observer.observe(cuisinesSection, { attributes: true });
+            }
+        });
+    </script>
+
+    <!-- Main Application Script -->
+    <script src="script.js"></script>
+    <script src="/assets/js/cuisines.js"></script>
+</body>
+</html>

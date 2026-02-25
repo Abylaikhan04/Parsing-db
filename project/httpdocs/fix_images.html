@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корректировка изображений блюд</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #f5f5f5;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        
+        .dish-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            display: grid;
+            grid-template-columns: 300px 1fr 200px;
+            gap: 1.5rem;
+            align-items: center;
+        }
+        
+        .dish-image img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        
+        .dish-info h3 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+        
+        .dish-info .id {
+            color: #999;
+            font-size: 0.875rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .dish-info .category {
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+        
+        .search-box {
+            display: flex;
+            gap: 0.5rem;
+        }
+        
+        .search-box input {
+            flex: 1;
+            padding: 0.75rem;
+            border: 2px solid #ddd;
+            border-radius: 6px;
+            font-size: 0.875rem;
+        }
+        
+        .search-box button {
+            padding: 0.75rem 1.5rem;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        
+        .search-box button:hover {
+            background: #5568d3;
+        }
+        
+        .dish-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        
+        .btn {
+            padding: 0.75rem 1rem;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            text-align: center;
+        }
+        
+        .btn-success {
+            background: #10b981;
+            color: white;
+        }
+        
+        .btn-danger {
+            background: #ef4444;
+            color: white;
+        }
+        
+        .btn-info {
+            background: #3b82f6;
+            color: white;
+        }
+        
+        .btn:hover {
+            opacity: 0.9;
+        }
+        
+        .status {
+            padding: 0.5rem;
+            border-radius: 4px;
+            text-align: center;
+            font-size: 0.875rem;
+            margin-top: 0.5rem;
+        }
+        
+        .status.success {
+            background: #d1fae5;
+            color: #065f46;
+        }
+        
+        .status.error {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+        
+        .preview-images {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        
+        .preview-images img {
+            width: 100%;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 4px;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+        
+        .preview-images img:hover {
+            border-color: #667eea;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔧 Корректировка изображений блюд</h1>
+        
+        <div id="dishesContainer"></div>
+    </div>
+    
+    <script>
+        const PIXABAY_KEY = '53578570-4983501182d7a459a67c1aa5f';
+        
+        // Загрузка блюд
+        async function loadDishes() {
+            try {
+                const response = await fetch('api/dishes.php?limit=50');
+                const dishes = await response.json();
+                
+                const container = document.getElementById('dishesContainer');
+                container.innerHTML = '';
+                
+                dishes.forEach(dish => {
+                    if (dish.image_url) {
+                        container.appendChild(createDishCard(dish));
+                    }
+                });
+            } catch (error) {
+                console.error('Ошибка загрузки:', error);
+            }
+        }
+        
+        // Создание карточки блюда
+        function createDishCard(dish) {
+            const card = document.createElement('div');
+            card.className = 'dish-card';
+            card.id = `dish-${dish.id}`;
+            
+            card.innerHTML = `
+                <div class="dish-image">
+                    <img src="${dish.image_url}" alt="${dish.name}" id="img-${dish.id}">
+                </div>
+                
+                <div class="dish-info">
+                    <div class="id">ID: ${dish.id}</div>
+                    <h3>${dish.name}</h3>
+                    <div class="category">${dish.category || 'Не указана'}</div>
+                    
+                    <div class="search-box">
+                        <input type="text" 
+                               id="search-${dish.id}" 
+                               placeholder="Введите поисковый запрос..." 
+                               value="${dish.name}">
+                        <button onclick="searchImages(${dish.id})">🔍 Найти</button>
+                    </div>
+                    
+                    <div id="preview-${dish.id}" class="preview-images"></div>
+                    <div id="status-${dish.id}"></div>
+                </div>
+                
+                <div class="dish-actions">
+                    <button class="btn btn-info" onclick="searchImages(${dish.id})">
+                        🔄 Искать другое
+                    </button>
+                    <button class="btn btn-danger" onclick="deleteImage(${dish.id})">
+                        🗑️ Удалить
+                    </button>
+                </div>
+            `;
+            
+            return card;
+        }
+        
+        // Поиск изображений
+        async function searchImages(dishId) {
+            const searchInput = document.getElementById(`search-${dishId}`);
+            const query = searchInput.value;
+            const previewContainer = document.getElementById(`preview-${dishId}`);
+            const statusDiv = document.getElementById(`status-${dishId}`);
+            
+            statusDiv.innerHTML = '<div class="status">🔍 Ищу изображения...</div>';
+            previewContainer.innerHTML = '';
+            
+            try {
+                const searchQuery = encodeURIComponent(query + ' food');
+                const url = `https://pixabay.com/api/?key=${PIXABAY_KEY}&q=${searchQuery}&image_type=photo&per_page=6&orientation=horizontal`;
+                
+                const response = await fetch(url);
+                const data = await response.json();
+                
+                if (data.hits && data.hits.length > 0) {
+                    data.hits.forEach(hit => {
+                        const img = document.createElement('img');
+                        img.src = hit.webformatURL;
+                        img.onclick = () => selectImage(dishId, hit.largeImageURL);
+                        previewContainer.appendChild(img);
+                    });
+                    statusDiv.innerHTML = `<div class="status success">✅ Найдено ${data.hits.length} изображений. Кликните для выбора.</div>`;
+                } else {
+                    statusDiv.innerHTML = '<div class="status error">❌ Изображения не найдены</div>';
+                }
+            } catch (error) {
+                statusDiv.innerHTML = '<div class="status error">❌ Ошибка поиска</div>';
+                console.error(error);
+            }
+        }
+        
+        // Выбор изображения
+        async function selectImage(dishId, imageUrl) {
+            const statusDiv = document.getElementById(`status-${dishId}`);
+            statusDiv.innerHTML = '<div class="status">💾 Сохраняю...</div>';
+            
+            try {
+                const response = await fetch('api/update_dish_image.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        dish_id: dishId,
+                        image_url: imageUrl
+                    })
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    document.getElementById(`img-${dishId}`).src = imageUrl;
+                    document.getElementById(`preview-${dishId}`).innerHTML = '';
+                    statusDiv.innerHTML = '<div class="status success">✅ Изображение обновлено!</div>';
+                } else {
+                    statusDiv.innerHTML = '<div class="status error">❌ Ошибка сохранения</div>';
+                }
+            } catch (error) {
+                statusDiv.innerHTML = '<div class="status error">❌ Ошибка</div>';
+                console.error(error);
+            }
+        }
+        
+        // Удаление изображения
+        async function deleteImage(dishId) {
+            if (!confirm('Удалить изображение?')) return;
+            
+            await selectImage(dishId, null);
+            location.reload();
+        }
+        
+        // Загрузка при старте
+        loadDishes();
+    </script>
+</body>
+</html>

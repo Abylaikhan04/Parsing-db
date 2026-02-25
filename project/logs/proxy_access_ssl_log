@@ -1,0 +1,6 @@
+46.242.70.91 - - [27/Nov/2025:13:16:51 +0500] "GET /styles.css HTTP/1.1" 200 4416 "https://restor-one.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0"
+46.242.70.91 - - [27/Nov/2025:13:16:51 +0500] "GET /restaurant-panel.js HTTP/1.1" 200 3818 "https://restor-one.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0"
+46.242.70.91 - - [27/Nov/2025:13:16:51 +0500] "GET /script.js HTTP/1.1" 200 11412 "https://restor-one.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0"
+54.74.254.187 - - [27/Nov/2025:14:01:25 +0500] "GET /restaurant-panel.js HTTP/1.1" 200 3818 "https://restor-one.com/" "Plesk screenshot bot https://support.plesk.com/hc/en-us/articles/10301006946066"
+54.74.254.187 - - [27/Nov/2025:14:01:25 +0500] "GET /styles.css HTTP/1.1" 200 4416 "https://restor-one.com/" "Plesk screenshot bot https://support.plesk.com/hc/en-us/articles/10301006946066"
+54.74.254.187 - - [27/Nov/2025:14:01:25 +0500] "GET /script.js HTTP/1.1" 200 11412 "https://restor-one.com/" "Plesk screenshot bot https://support.plesk.com/hc/en-us/articles/10301006946066"

@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест геокодирования - RESTOR-ONE</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 8px;
+            color: #333;
+            font-size: 14px;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+
+        input[type="text"]:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        input[type="text"]:disabled {
+            background: #f5f5f5;
+            cursor: not-allowed;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .result {
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 20px;
+            display: none;
+        }
+
+        .result.success {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+            display: block;
+        }
+
+        .result.error {
+            background: #f8d7da;
+            border: 1px solid #f5c6cb;
+            color: #721c24;
+            display: block;
+        }
+
+        .result.info {
+            background: #d1ecf1;
+            border: 1px solid #bee5eb;
+            color: #0c5460;
+            display: block;
+        }
+
+        .result-title {
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .result-content {
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .coordinates {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+            color: #667eea;
+        }
+
+        .loading.active {
+            display: block;
+        }
+
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .examples {
+            margin-top: 15px;
+            padding: 12px;
+            background: white;
+            border-radius: 6px;
+            font-size: 13px;
+        }
+
+        .examples strong {
+            display: block;
+            margin-bottom: 8px;
+            color: #667eea;
+        }
+
+        .example-link {
+            display: inline-block;
+            margin: 4px 8px 4px 0;
+            color: #667eea;
+            text-decoration: none;
+            padding: 4px 8px;
+            background: #f8f9fa;
+            border-radius: 4px;
+            transition: all 0.2s;
+        }
+
+        .example-link:hover {
+            background: #667eea;
+            color: white;
+        }
+
+        .info-badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .coordinates {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🗺️ Тест геокодирования</h1>
+        <p class="subtitle">Модуль получения координат по адресу для RESTOR-ONE</p>
+
+        <!-- Тест 1: Простой API запрос -->
+        <div class="section">
+            <div class="section-title">
+                <span>🔍</span>
+                <span>Тест 1: Прямой API запрос</span>
+            </div>
+
+            <div class="form-group">
+                <label for="simpleAddress">Введите адрес:</label>
+                <input type="text" id="simpleAddress" placeholder="Например: проспект Абая, 143">
+            </div>
+
+            <button class="btn" onclick="testSimpleGeocode()">
+                Получить координаты
+            </button>
+
+            <div class="examples">
+                <strong>Примеры адресов:</strong>
+                <a href="#" class="example-link" onclick="fillAddress('simpleAddress', 'проспект Абая, 143'); return false;">проспект Абая, 143</a>
+                <a href="#" class="example-link" onclick="fillAddress('simpleAddress', 'улица Фурманова, 100'); return false;">улица Фурманова, 100</a>
+                <a href="#" class="example-link" onclick="fillAddress('simpleAddress', 'микрорайон Самал-2, 111'); return false;">микрорайон Самал-2, 111</a>
+            </div>
+
+            <div id="simpleResult" class="result"></div>
+        </div>
+
+        <!-- Тест 2: Автозаполнение формы -->
+        <div class="section">
+            <div class="section-title">
+                <span>✨</span>
+                <span>Тест 2: Автозаполнение координат</span>
+                <span class="info-badge">AUTO</span>
+            </div>
+
+            <p style="color: #666; font-size: 13px; margin-bottom: 15px;">
+                После потери фокуса (blur) поля адреса координаты заполнятся автоматически
+            </p>
+
+            <div class="form-group">
+                <label for="addressInput">Адрес ресторана:</label>
+                <input type="text" id="addressInput" placeholder="Введите адрес и нажмите Tab">
+            </div>
+
+            <div class="coordinates">
+                <div class="form-group">
+                    <label for="latInput">Широта (Latitude):</label>
+                    <input type="text" id="latInput" placeholder="Заполнится автоматически" disabled>
+                </div>
+
+                <div class="form-group">
+                    <label for="lngInput">Долгота (Longitude):</label>
+                    <input type="text" id="lngInput" placeholder="Заполнится автоматически" disabled>
+                </div>
+            </div>
+
+            <div id="autoResult" class="result"></div>
+        </div>
+
+        <!-- Информация -->
+        <div class="section">
+            <div class="section-title">
+                <span>ℹ️</span>
+                <span>Информация о модуле</span>
+            </div>
+
+            <div style="font-size: 13px; line-height: 1.8; color: #555;">
+                <p><strong>API Endpoint:</strong> <code>/api/geocode.php</code></p>
+                <p><strong>Метод:</strong> GET или POST</p>
+                <p><strong>Параметр:</strong> address</p>
+                <p><strong>Провайдер:</strong> Google Geocoding API</p>
+                <p><strong>Формат ответа:</strong> JSON</p>
+                <p><strong>JS модуль:</strong> <code>/js/geocode.js</code></p>
+            </div>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <div>Геокодирование...</div>
+        </div>
+    </div>
+
+    <!-- Подключаем модуль геокодирования -->
+    <script src="/js/geocode.js"></script>
+
+    <script>
+        // Функция заполнения адреса (для примеров)
+        function fillAddress(inputId, address) {
+            document.getElementById(inputId).value = address;
+        }
+
+        // Тест 1: Простой API запрос
+        async function testSimpleGeocode() {
+            const address = document.getElementById('simpleAddress').value.trim();
+            const resultDiv = document.getElementById('simpleResult');
+            const loading = document.getElementById('loading');
+
+            if (!address) {
+                showResult(resultDiv, 'error', 'Ошибка', 'Введите адрес');
+                return;
+            }
+
+            loading.classList.add('active');
+            resultDiv.style.display = 'none';
+
+            try {
+                const result = await GeocodeModule.geocodeAddress(address);
+                
+                loading.classList.remove('active');
+                
+                const content = `
+                    <strong>Координаты найдены!</strong><br>
+                    <strong>Широта:</strong> ${result.lat}<br>
+                    <strong>Долгота:</strong> ${result.lng}<br>
+                    <strong>Форматированный адрес:</strong> ${result.formatted_address}<br>
+                    ${result.place_id ? `<strong>Place ID:</strong> ${result.place_id}` : ''}
+                `;
+                
+                showResult(resultDiv, 'success', 'Успех!', content);
+
+            } catch (error) {
+                loading.classList.remove('active');
+                showResult(resultDiv, 'error', 'Ошибка', error.message);
+            }
+        }
+
+        // Настройка автозаполнения для Теста 2
+        GeocodeModule.setupAutofill({
+            addressInputId: 'addressInput',
+            latInputId: 'latInput',
+            lngInputId: 'lngInput',
+            onSuccess: (result) => {
+                const resultDiv = document.getElementById('autoResult');
+                const content = `
+                    <strong>✅ Координаты автоматически заполнены</strong><br>
+                    Форматированный адрес: ${result.formatted_address}
+                `;
+                showResult(resultDiv, 'success', 'Автозаполнение выполнено', content);
+            },
+            onError: (error) => {
+                const resultDiv = document.getElementById('autoResult');
+                showResult(resultDiv, 'error', 'Ошибка автозаполнения', error.message);
+            }
+        });
+
+        // Функция отображения результата
+        function showResult(element, type, title, content) {
+            element.className = `result ${type}`;
+            element.innerHTML = `
+                <div class="result-title">${title}</div>
+                <div class="result-content">${content}</div>
+            `;
+        }
+
+        // Проверка доступности API при загрузке
+        window.addEventListener('load', async () => {
+            const available = await GeocodeModule.checkApiAvailability();
+            
+            if (!available) {
+                alert('⚠️ API геокодирования недоступен. Проверьте настройки сервера.');
+            } else {
+                console.log('✅ Geocode API доступен');
+            }
+        });
+
+        // Enter для отправки
+        document.getElementById('simpleAddress').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                testSimpleGeocode();
+            }
+        });
+    </script>
+</body>
+</html>

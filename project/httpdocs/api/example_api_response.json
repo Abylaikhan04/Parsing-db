@@ -1,0 +1,118 @@
+{
+  "direct_routes": [
+    {
+      "route_id": "5A",
+      "direction_index": 0,
+      "walk_to_start": 0.35,
+      "walk_from_end": 0.2,
+      "distance_km": 5.8,
+      "stops_count": 12,
+      "start_stop": {
+        "lat": 43.2385,
+        "lng": 76.8905,
+        "stop_name": "Остановка 1",
+        "point_order": 5
+      },
+      "end_stop": {
+        "lat": 43.2468,
+        "lng": 76.9295,
+        "stop_name": "Остановка 17",
+        "point_order": 17
+      },
+      "route_points": [
+        { "lat": 43.2385, "lng": 76.8905 },
+        { "lat": 43.2390, "lng": 76.8915 },
+        "... 12 точек ..."
+      ]
+    },
+    {
+      "route_id": "29",
+      "direction_index": 1,
+      "walk_to_start": 0.45,
+      "walk_from_end": 0.15,
+      "distance_km": 6.2,
+      "stops_count": 15,
+      "start_stop": {
+        "lat": 43.2380,
+        "lng": 76.8900,
+        "stop_name": "Остановка 2",
+        "point_order": 3
+      },
+      "end_stop": {
+        "lat": 43.2470,
+        "lng": 76.9300,
+        "stop_name": "Остановка 18",
+        "point_order": 18
+      },
+      "route_points": [
+        "... точки маршрута ..."
+      ]
+    }
+  ],
+  "routes_with_transfers": [
+    {
+      "total_distance": 7.5,
+      "total_stops": 18,
+      "transfers": 1,
+      "segments": [
+        {
+          "route_id": "5A",
+          "direction_index": 0,
+          "start_index": 5,
+          "end_index": 12,
+          "walk_to_start": 0.35,
+          "start_stop": {
+            "lat": 43.2385,
+            "lng": 76.8905,
+            "stop_name": "Остановка 1",
+            "point_order": 5
+          },
+          "end_stop": {
+            "lat": 43.2420,
+            "lng": 76.9100,
+            "stop_name": "Остановка 8",
+            "point_order": 12
+          },
+          "route_points": [
+            { "lat": 43.2385, "lng": 76.8905 },
+            { "lat": 43.2390, "lng": 76.8920 },
+            "... точки первого автобуса ..."
+          ]
+        },
+        {
+          "route_id": "12",
+          "direction_index": 1,
+          "start_index": 3,
+          "end_index": 13,
+          "walk_from_end": 0.2,
+          "start_stop": {
+            "lat": 43.2422,
+            "lng": 76.9105,
+            "stop_name": "Остановка 9",
+            "point_order": 3
+          },
+          "end_stop": {
+            "lat": 43.2468,
+            "lng": 76.9295,
+            "stop_name": "Остановка 19",
+            "point_order": 13
+          },
+          "route_points": [
+            { "lat": 43.2422, "lng": 76.9105 },
+            { "lat": 43.2430, "lng": 76.9150 },
+            "... точки второго автобуса ..."
+          ]
+        }
+      ]
+    }
+  ],
+  "user_location": {
+    "lat": 43.238,
+    "lng": 76.89
+  },
+  "destination": {
+    "lat": 43.247,
+    "lng": 76.931
+  },
+  "max_walk_distance": 0.75
+}

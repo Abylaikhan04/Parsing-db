@@ -1,0 +1,1307 @@
+# Restor-1 — план правок (дизайн + фронт + бэкенд)
+
+Ниже список задач и готовые куски CSS/HTML-структуры.  
+Цель: сделать сайт **светлым, минималистичным**, привести всё к одной дизайн-системе и закрыть основные дыры по бэкенду.
+
+---
+
+## 1. Общие задачи для проекта
+
+Сделать по всему проекту:
+
+1. **Единая палитра (светлая):**
+   - фон страницы: `#f5f7fb` / `#f7fafc`;
+   - фон карточек: `#ffffff`;
+   - основной цвет (primary): `#3865f7` или `#2563eb`;
+   - текст основной: `#111827`;
+   - текст второстепенный: `#6b7280`;
+   - зелёный (`success`) использовать только как статус/значок, а не основной бренд;
+   - красный — только для ошибок, удаления.
+
+2. **Единые компоненты:**
+   - кнопки: border-radius 8–12px, лёгкая тень, одинаковые отступы;
+   - карточки: border-radius 12px, тонкая серая граница, мягкая тень при hover;
+   - инпуты: светлый фон, синяя подсветка при focus.
+
+3. **Убрать тёмную тему на страницах с картой:**
+   - шапка (`header`) и левая панель (`sidebar`) — белые или очень светлые;
+   - никаких тёмно-серых огромных блоков.
+
+4. **Свести все зелёные “ядрёные” кнопки к одному стилю:**
+   - primary = СИНЯЯ кнопка,
+   - зелёный — только как статус успеха, бейдж, галочка.
+
+5. **Убрать визуальный дубль ресторанной карточки:**
+   - оставить либо:
+     - боковую панель с подробной информацией,
+     - либо компактный поп-ап на карте и кнопку “Подробнее”, которая открывает боковую панель;
+   - но не два одинаковых блока одновременно.
+
+6. **Сделать адаптив:**
+   - на мобиле фильтры прятать в выезжающую панель (sidebar поверх карты),
+   - карта и список переключать табами или кнопками “Карта / Список”.
+
+---
+
+## 2. Новый светлый стиль для страницы с картой (CSS)
+
+### 2.1. Действия
+
+1. В файле `styles.css` (или отдельном `map-layout.css`) **удалить/закомментировать** старые стили для:
+   - `.header`, `.logo`, `.header-stats`, `.language-switcher`, `.lang-btn`,
+   - `.main-container`, `.sidebar`, `.sidebar-inner`, `.sidebar-header`, `.sidebar-title`,
+   - `.search-*`, `.filter-*`, `.results-section`, `.result-card`, `.card-*`, `.action-btn`,
+   - `.map-container`, `.map-controls`, `.control-btn`, `.toggle-sidebar-btn`,
+   - `.price-marker*`, `.restaurant-details-*`, `.routing-container`, `.loading-*`, `.notification`.
+
+2. Вставить следующий CSS (можно внизу файла или в новый файл и подключить вместо старого):
+
+```css
+/* ===== БАЗА И ТОКЕНЫ ЦВЕТА ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* фоны */
+    --bg-page: #f5f7fb;
+    --bg-surface: #ffffff;
+    --bg-surface-soft: #eef2ff;
+
+    /* текст */
+    --text-main: #111827;
+    --text-muted: #6b7280;
+    --text-invert: #ffffff;
+
+    /* акценты */
+    --primary: #3865f7;
+    --primary-soft: #e0ebff;
+    --success: #16a34a;
+    --danger: #e53e3e;
+    --warning: #ed8936;
+
+    /* границы и тени */
+    --border-subtle: #e2e8f0;
+    --shadow-soft: 0 4px 16px rgba(15,23,42,0.08);
+    --radius-lg: 12px;
+    --radius-md: 8px;
+    --radius-pill: 999px;
+}
+
+.visually-hidden {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: var(--bg-page);
+    color: var(--text-main);
+    overflow-x: hidden;
+}
+
+/* ===== HEADER ===== */
+
+.header {
+    background: var(--bg-surface);
+    color: var(--text-main);
+    padding: 0.75rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 1px 8px rgba(15,23,42,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 2000;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: var(--primary);
+    cursor: pointer;
+}
+
+.header-stats {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.stat-value {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* ===== LANGUAGE SWITCHER ===== */
+
+.language-switcher {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.lang-btn {
+    padding: 0.4rem 0.9rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+    color: var(--text-main);
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: all 0.2s;
+}
+
+.lang-btn:hover {
+    border-color: var(--primary);
+    background: var(--primary-soft);
+    color: var(--primary);
+}
+
+.lang-btn.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--text-invert);
+}
+
+/* ===== ЛЕЙАУТ ===== */
+
+.main-container {
+    display: flex;
+    height: calc(100vh - 60px);
+    position: relative;
+}
+
+/* ===== SIDEBAR ===== */
+
+.sidebar {
+    width: 380px;
+    min-width: 320px;
+    max-width: 420px;
+    background: var(--bg-surface);
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+    transition: margin-left 0.3s ease, min-width 0.3s ease, max-width 0.3s ease;
+    z-index: 1000;
+    border-right: 1px solid var(--border-subtle);
+}
+
+.sidebar-inner {
+    height: 100%;
+    overflow-y: auto;
+}
+
+.sidebar.collapsed {
+    margin-left: -420px;
+    min-width: 0;
+    max-width: 0;
+}
+
+.sidebar-header {
+    padding: 1.1rem 1.25rem;
+    background: var(--bg-surface);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.sidebar-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 0.75rem;
+}
+
+/* ===== ПОИСК ===== */
+
+.search-container {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.search-input {
+    flex: 1;
+    padding: 0.65rem 0.8rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    background: #f9fafb;
+    font-size: 0.95rem;
+    color: var(--text-main);
+}
+
+.search-input::placeholder {
+    color: rgba(148,163,184,0.9);
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(56,101,247,0.15);
+    background: #ffffff;
+}
+
+.search-btn {
+    padding: 0.65rem 0.9rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    background: var(--primary);
+    color: var(--text-invert);
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.search-btn:hover {
+    background: #264dd0;
+}
+
+.clear-btn {
+    position: absolute;
+    right: 3.3rem;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border-subtle);
+    background: #ffffff;
+    width: 1.6rem;
+    height: 1.6rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    transition: all 0.2s;
+}
+
+.clear-btn:hover {
+    background: #fee2e2;
+    border-color: #fecaca;
+    color: var(--danger);
+}
+
+.clear-btn.hidden {
+    display: none;
+}
+
+.search-type-container {
+    margin-top: 0.75rem;
+}
+
+.search-type-buttons {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.search-type-btn {
+    padding: 0.4rem 0.9rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border-subtle);
+    background: #f9fafb;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    transition: all 0.2s;
+}
+
+.search-type-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.search-type-btn.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--text-invert);
+}
+
+/* ===== ФИЛЬТРЫ ===== */
+
+.filters-section {
+    padding: 1.25rem 1.25rem 0.75rem;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.filter-group {
+    margin-bottom: 1rem;
+}
+
+.filter-label {
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    display: block;
+    color: var(--text-main);
+    font-size: 0.9rem;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.filter-btn {
+    padding: 0.4rem 0.8rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    transition: all 0.2s;
+}
+
+.filter-btn:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.filter-btn.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--text-invert);
+}
+
+.slider-container {
+    padding: 0.3rem 0;
+}
+
+.slider {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 6px;
+    border-radius: 3px;
+    background: #e5e7eb;
+    outline: none;
+}
+
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--primary);
+    cursor: pointer;
+    border: 2px solid #ffffff;
+    box-shadow: 0 1px 2px rgba(15,23,42,0.2);
+    margin-top: -6px;
+}
+
+.slider::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--primary);
+    cursor: pointer;
+    border: 2px solid #ffffff;
+    box-shadow: 0 1px 2px rgba(15,23,42,0.2);
+}
+
+.slider-value {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.4rem;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* ===== РЕЗУЛЬТАТЫ ===== */
+
+.results-section {
+    padding: 1.1rem 1.25rem 1.5rem;
+}
+
+.result-card {
+    background: var(--bg-surface);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-subtle);
+    padding: 0.9rem 0.95rem;
+    margin-bottom: 0.75rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.result-card:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow-soft);
+    transform: translateX(3px);
+}
+
+.result-card.active {
+    border-color: var(--primary);
+    background: var(--primary-soft);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.4rem;
+}
+
+.card-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.card-rating {
+    background: var(--warning);
+    color: var(--text-invert);
+    padding: 0.15rem 0.45rem;
+    border-radius: var(--radius-pill);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.card-type,
+.card-distance,
+.card-category {
+    font-size: 0.82rem;
+    margin-bottom: 0.25rem;
+}
+
+.card-type {
+    color: var(--text-muted);
+}
+
+.card-distance {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.card-category {
+    color: var(--warning);
+}
+
+.card-ingredients {
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    line-height: 1.4;
+    margin-bottom: 0.4rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.card-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.6rem;
+}
+
+.action-btn {
+    flex: 1;
+    padding: 0.45rem 0.5rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.action-btn.primary {
+    background: var(--primary);
+    color: var(--text-invert);
+}
+
+.action-btn.secondary {
+    background: #f9fafb;
+    color: var(--primary);
+}
+
+.action-btn:hover {
+    box-shadow: var(--shadow-soft);
+    transform: translateY(-1px);
+}
+
+/* ===== MAP ===== */
+
+.map-container {
+    position: fixed;
+    top: 60px;
+    left: 380px;
+    right: 0;
+    bottom: 0;
+    transition: left 0.3s ease;
+    z-index: 1;
+}
+
+.sidebar.collapsed ~ .toggle-sidebar-btn ~ .map-container {
+    left: 0;
+}
+
+#map {
+    width: 100%;
+    height: 100%;
+}
+
+.map-controls {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.control-btn {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    padding: 0.7rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-soft);
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.2s;
+    color: var(--text-main);
+}
+
+.control-btn:hover {
+    background: var(--primary-soft);
+    color: var(--primary);
+}
+
+.control-btn.active {
+    background: var(--primary);
+    color: var(--text-invert);
+}
+
+/* кнопка сворачивания сайдбара */
+
+.toggle-sidebar-btn {
+    position: absolute;
+    left: 380px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1001;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    padding: 0.6rem 0.4rem;
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    box-shadow: var(--shadow-soft);
+    cursor: pointer;
+    transition: all 0.2s;
+    color: var(--text-main);
+}
+
+.toggle-sidebar-btn:hover {
+    background: var(--primary-soft);
+    color: var(--primary);
+}
+
+.sidebar.collapsed + .toggle-sidebar-btn {
+    left: 0;
+}
+
+/* ===== ЦЕНОВЫЕ МАРКЕРЫ ===== */
+
+.price-marker {
+    position: absolute;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    border-radius: var(--radius-pill);
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.20);
+    font-size: 11px;
+    font-weight: 600;
+    color: #111827;
+    border: 1px solid rgba(148,163,184,0.5);
+    white-space: nowrap;
+    transform: translate(-50%, -100%);
+    cursor: pointer;
+}
+
+.price-marker__icon {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    color: #ffffff;
+}
+
+.price-marker--green  .price-marker__icon { background: #16a34a; }
+.price-marker--blue   .price-marker__icon { background: #2563eb; }
+.price-marker--orange .price-marker__icon { background: #ea580c; }
+.price-marker--red    .price-marker__icon { background: #b91c1c; }
+
+.price-marker--active {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgba(56,101,247,0.35), 0 2px 6px rgba(0,0,0,0.25);
+}
+
+/* ===== МОДАЛКА ДЕТАЛЕЙ РЕСТОРАНА ===== */
+
+.restaurant-details-modal {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    max-width: 340px;
+    max-height: 70vh;
+    overflow-y: auto;
+    background: var(--bg-surface);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 10px 30px rgba(15,23,42,0.35);
+    z-index: 1001;
+    padding: 1rem 1.1rem;
+    font-size: 0.9rem;
+}
+
+.restaurant-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.4rem;
+}
+
+.restaurant-details-title {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text-main);
+}
+
+.restaurant-details-close {
+    background: transparent;
+    border: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+    color: var(--text-muted);
+}
+
+.restaurant-details-meta {
+    margin-bottom: 0.6rem;
+    color: var(--text-muted);
+}
+
+.restaurant-details-meta span {
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.restaurant-dishes-list {
+    border-top: 1px solid var(--border-subtle);
+    padding-top: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.restaurant-dish-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.25rem 0;
+    border-bottom: 1px dashed #edf2f7;
+    font-size: 0.85rem;
+}
+
+.restaurant-dish-name {
+    font-weight: 500;
+}
+
+.restaurant-dish-price {
+    white-space: nowrap;
+    font-weight: 600;
+}
+
+/* ===== АДАПТИВ ===== */
+
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        max-width: 100%;
+        position: absolute;
+        height: 100%;
+    }
+
+    .map-container {
+        position: relative;
+        top: 0;
+        left: 0;
+        height: 50vh;
+    }
+
+    .header-stats {
+        display: none;
+    }
+
+    .toggle-sidebar-btn {
+        left: auto;
+        right: 1rem;
+        top: 1rem;
+        transform: none;
+        border-radius: var(--radius-md);
+    }
+}
+
+3. Страница логина / регистрации
+Задачи
+
+Использовать ту же палитру и типографику, что и выше.
+
+Центрировать карточку логина, убрать лишнюю пустоту.
+
+Кнопку “Войти” сделать синей (--primary), “Регистрация” — вторичной (белая с синей рамкой).
+
+В блоке ошибок сделать красный --danger текст и фон rgba(229,62,62,0.08).
+
+CSS-сниппет для логина
+
+Добавить в styles.css:
+
+.auth-page {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #eef2ff 0, #f5f7fb 45%, #f5f7fb 100%);
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+}
+
+.auth-card {
+    max-width: 420px;
+    width: 100%;
+    background: var(--bg-surface);
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(15,23,42,0.18);
+    padding: 1.8rem 2rem 2rem;
+}
+
+.auth-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 0.25rem;
+}
+
+.auth-subtitle {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 1.25rem;
+}
+
+.auth-field {
+    margin-bottom: 1rem;
+}
+
+.auth-label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-main);
+    margin-bottom: 0.25rem;
+}
+
+.auth-input {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    background: #f9fafb;
+    font-size: 0.95rem;
+    color: var(--text-main);
+}
+
+.auth-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(56,101,247,0.15);
+    background: #ffffff;
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 0.7rem 0.9rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--primary);
+    background: var(--primary);
+    color: var(--text-invert);
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    margin-top: 0.25rem;
+    transition: all 0.2s;
+}
+
+.auth-btn:hover {
+    background: #264dd0;
+}
+
+.auth-secondary-link {
+    text-align: center;
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.auth-secondary-link a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-secondary-link a:hover {
+    text-decoration: underline;
+}
+
+.auth-error {
+    margin-bottom: 0.75rem;
+    padding: 0.5rem 0.7rem;
+    border-radius: var(--radius-md);
+    background: rgba(229,62,62,0.08);
+    color: var(--danger);
+    font-size: 0.82rem;
+}
+
+HTML-структура (упрощённая идея)
+<body class="auth-page">
+    <header class="header">
+        <!-- logo + навигация, как на других страницах -->
+    </header>
+
+    <main class="auth-main">
+        <form class="auth-card" method="post" action="auth.php">
+            <h1 class="auth-title">Restor-1</h1>
+            <p class="auth-subtitle">Войдите в систему, чтобы управлять заведением.</p>
+
+            <!-- если есть ошибка -->
+            <!-- <div class="auth-error">Неверный email или пароль</div> -->
+
+            <div class="auth-field">
+                <label class="auth-label" for="email">Email</label>
+                <input class="auth-input" type="email" id="email" name="email" required>
+            </div>
+
+            <div class="auth-field">
+                <label class="auth-label" for="password">Пароль</label>
+                <input class="auth-input" type="password" id="password" name="password" required>
+            </div>
+
+            <button class="auth-btn" type="submit">Войти</button>
+
+            <div class="auth-secondary-link">
+                Нет аккаунта? <a href="register.php">Зарегистрироваться</a>
+            </div>
+        </form>
+    </main>
+</body>
+
+4. Дашборд / Бизнес-кабинет / Единый реестр блюд
+Задачи
+
+Использовать те же переменные :root.
+
+Убрать фиолетовые градиенты, сделать карточки и вкладки в одном стиле.
+
+Кнопка “Бизнес-кабинет” в шапке — синяя, кнопка “Выйти” — красная, но маленькая.
+
+CSS-сниппет
+.dashboard-hero {
+    max-width: 960px;
+    margin: 1.5rem auto 1rem;
+    padding: 1.6rem 2rem;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #eef2ff, #e0ebff);
+    box-shadow: var(--shadow-soft);
+}
+
+.dashboard-hero-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #1f2933;
+    margin-bottom: 0.4rem;
+}
+
+.dashboard-hero-text {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    max-width: 560px;
+}
+
+.dashboard-hero-actions {
+    margin-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.btn-primary {
+    padding: 0.6rem 1.2rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--primary);
+    background: var(--primary);
+    color: var(--text-invert);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-primary:hover {
+    background: #264dd0;
+}
+
+.btn-outline {
+    padding: 0.6rem 1.2rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    background: #ffffff;
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-outline:hover {
+    border-color: var(--primary);
+    background: var(--primary-soft);
+}
+
+/* плитки: ЕРБ, заведения, для бизнеса, отзывы */
+
+.dashboard-tiles {
+    max-width: 960px;
+    margin: 0 auto 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+}
+
+.dashboard-tile {
+    background: var(--bg-surface);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-soft);
+    padding: 1rem 1.2rem;
+}
+
+.dashboard-tile-title {
+    font-weight: 700;
+    margin-bottom: 0.3rem;
+}
+
+.dashboard-tile-text {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* табы бизнес-кабинета */
+
+.tabs {
+    max-width: 960px;
+    margin: 1.5rem auto 1rem;
+    border-bottom: 1px solid var(--border-subtle);
+    display: flex;
+    gap: 0.5rem;
+}
+
+.tab-btn {
+    padding: 0.55rem 1.1rem;
+    border-radius: var(--radius-pill) var(--radius-pill) 0 0;
+    border: 1px solid transparent;
+    background: transparent;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    transition: all 0.2s;
+}
+
+.tab-btn.active {
+    border-color: var(--border-subtle);
+    border-bottom-color: var(--bg-surface);
+    background: var(--bg-surface);
+    color: var(--primary);
+}
+
+/* список блюд в Моём меню */
+
+.menu-list {
+    max-width: 960px;
+    margin: 0 auto 2rem;
+}
+
+.menu-item-card {
+    background: var(--bg-surface);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-subtle);
+    padding: 0.9rem 1rem;
+    margin-bottom: 0.8rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.menu-item-main {
+    flex: 1;
+}
+
+.menu-item-title {
+    font-weight: 600;
+    margin-bottom: 0.15rem;
+}
+
+.menu-item-category {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 0.25rem;
+}
+
+.menu-item-desc {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.menu-item-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.3rem;
+}
+
+.menu-item-price {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.menu-item-actions {
+    display: flex;
+    gap: 0.4rem;
+}
+
+.btn-small {
+    padding: 0.35rem 0.7rem;
+    font-size: 0.8rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    cursor: pointer;
+}
+
+.btn-small.edit {
+    background: var(--primary-soft);
+    color: var(--primary);
+    border-color: transparent;
+}
+
+.btn-small.delete {
+    background: #fee2e2;
+    color: var(--danger);
+    border-color: #fecaca;
+}
+
+5. Страница “Импорт меню через GPT”
+Задачи
+
+Привести к тем же токенам :root.
+
+Сделать одну аккуратную карточку по центру, не “голый Bootstrap”.
+
+Чётко разделить этапы: выбор файла → подсказки → кнопка “Отправить и показать предпросмотр”.
+
+CSS
+.menu-import-page {
+    min-height: 100vh;
+    background: var(--bg-page);
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-import-main {
+    flex: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 2.5rem 1rem;
+}
+
+.menu-import-card {
+    max-width: 720px;
+    width: 100%;
+    background: var(--bg-surface);
+    border-radius: 16px;
+    box-shadow: var(--shadow-soft);
+    padding: 1.8rem 2rem 2rem;
+}
+
+.menu-import-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.menu-import-subtitle {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+}
+
+.menu-import-hint {
+    border-radius: var(--radius-md);
+    border: 1px solid #c6f6d5;
+    background: #f0fff4;
+    padding: 0.9rem 1rem;
+    font-size: 0.85rem;
+    margin-bottom: 1.25rem;
+}
+
+.menu-import-field {
+    margin-bottom: 1rem;
+}
+
+.menu-import-label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.menu-import-input,
+.menu-import-textarea {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    background: #f9fafb;
+    font-size: 0.9rem;
+}
+
+.menu-import-textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.menu-import-input:focus,
+.menu-import-textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(56,101,247,0.12);
+    background: #ffffff;
+}
+
+.menu-import-footer {
+    margin-top: 1.25rem;
+    display: flex;
+    gap: 0.75rem;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.menu-import-btn {
+    padding: 0.6rem 1.4rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--primary);
+    background: var(--primary);
+    color: var(--text-invert);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.menu-import-note {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+6. Бэкенд: безопасность и структура
+Задачи по PHP (описать Copilot’у прямо в файлах)
+
+config.php
+
+Убрать “жёстко” прописанные логин/пароль БД.
+
+Читать их из getenv('DB_HOST'), getenv('DB_USER'), getenv('DB_PASS'), getenv('DB_NAME').
+
+В .env (не коммитить в git) положить реальные значения.
+
+openai_client.php
+
+Убрать API-ключ OpenRouter/OpenAI из кода.
+
+Читать OPENROUTER_API_KEY / OPENAI_API_KEY из getenv.
+
+На стороне провайдера сменить ключ (старый считать скомпрометированным).
+
+auth.php / все защищённые эндпойнты
+
+Ввести сессии или JWT:
+
+при успешном логине сохранять user_id в сессии,
+
+во всех скриптах manage_dish.php, register_restaurant.php, restaurant_dishes.php и т.п. проверять, что юзер авторизован.
+
+Для всех операций с restaurant_id:
+
+по user_id из сессии получить список доступных ресторанов;
+
+возвращать/изменять только те записи, где restaurant.user_id = current_user_id.
+
+menu_import_process.php
+
+Ограничить размер файла (например, 5–10 МБ) и обрабатывать ошибку.
+
+Разрешить только doc, docx, pdf, txt, rtf.
+
+Папку для временных файлов делать с правами 0755, а не 0777.
+
+Добавить простую очистку старых файлов (по времени создания).
+
+geocode_ скрипты*
+
+Ограничить доступ:
+
+проверять, что запрос идёт от авторизованного пользователя;
+
+добавить простейший rate-limit (по IP/пользователю) или хотя бы логирование.
+
+Ключ Google Maps — только из getenv, не хранить в README.

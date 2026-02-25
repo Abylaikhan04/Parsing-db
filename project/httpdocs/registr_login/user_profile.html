@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль | Restor-1</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 0;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        /* Header в стиле проекта */
+        .profile-header {
+            background: var(--primary);
+            padding: 1.5rem 2rem;
+            border-radius: 20px;
+            margin-bottom: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 10px 30px rgba(56, 101, 247, 0.3);
+            border: none;
+        }
+
+        .profile-header .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: white;
+            cursor: pointer;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 0.8rem;
+        }
+
+        .btn {
+            padding: 0.7rem 1.5rem;
+            border-radius: 12px;
+            border: none;
+            background: rgba(255, 255, 255, 0.95);
+            color: var(--primary);
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+            background: white;
+        }
+
+        .btn-danger {
+            background: var(--danger);
+            color: white;
+        }
+
+        .btn-danger:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(229, 62, 62, 0.4);
+            background: #dc2626;
+        }
+
+        /* Основной контент */
+        .profile-content {
+            background: white;
+            border-radius: 20px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            border: none;
+        }
+
+        .profile-info {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--border-subtle);
+            margin-bottom: 2rem;
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: white;
+            font-weight: 700;
+            box-shadow: 0 8px 25px rgba(56, 101, 247, 0.3);
+            border: 4px solid white;
+        }
+
+        .user-details h2 {
+            font-size: 1.8rem;
+            color: #2d3748;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .user-details p {
+            color: #718096;
+            margin: 0.4rem 0;
+            font-size: 1rem;
+        }
+
+        .user-badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: var(--primary);
+            color: white;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 0.5rem;
+            box-shadow: 0 4px 15px rgba(56, 101, 247, 0.3);
+        }
+
+        /* Табы */
+        .tabs {
+            display: flex;
+            gap: 0.5rem;
+            border-bottom: 2px solid #e2e8f0;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .tab {
+            padding: 1rem 1.5rem;
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            color: #718096;
+            border-radius: 10px 10px 0 0;
+            position: relative;
+        }
+
+        .tab.active {
+            border-bottom-color: var(--primary);
+            color: var(--primary);
+            background: linear-gradient(180deg, rgba(56, 101, 247, 0.05) 0%, transparent 100%);
+        }
+
+        .tab:hover {
+            color: var(--primary);
+            background: rgba(56, 101, 247, 0.05);
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        /* Карточки */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .card {
+            border: 2px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            background: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--primary);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 10px 30px rgba(56, 101, 247, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            color: #2d3748;
+            margin-bottom: 0.8rem;
+            font-weight: 700;
+        }
+
+        .card p {
+            color: #718096;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Карточки отзывов */
+        .review-card {
+            border: 2px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 1.5rem;
+            background: white;
+            margin-bottom: 1.5rem;
+        }
+
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .review-restaurant {
+            font-weight: 700;
+            color: #2d3748;
+            font-size: 1.1rem;
+        }
+
+        .review-rating {
+            color: #fbbf24;
+            font-size: 1.2rem;
+        }
+
+        .review-text {
+            color: #4a5568;
+            line-height: 1.8;
+            margin-bottom: 0.8rem;
+        }
+
+        .review-date {
+            color: #a0aec0;
+            font-size: 0.85rem;
+        }
+
+        /* Формы */
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            font-weight: 600;
+            color: var(--text-main);
+            margin-bottom: 0.5rem;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            font-size: 1rem;
+            transition: all 0.2s;
+            background: var(--bg-surface);
+            color: var(--text-main);
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px var(--primary-soft);
+        }
+
+        .form-input:read-only {
+            background: var(--bg-main);
+            cursor: not-allowed;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 3rem;
+            color: var(--text-gray);
+        }
+
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .profile-info {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .tabs {
+                overflow-x: auto;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="profile-header">
+            <div class="logo" onclick="window.location.href='Registr_login_profile_mainPage.html'">🍽️ Restor-1</div>
+            <div class="header-actions">
+                <a href="Registr_login_profile_mainPage.html" class="btn">🏠 Главная</a>
+                <a href="/index.php" class="btn">🗺️ Карта</a>
+                <button class="btn btn-danger" onclick="logout()">Выйти</button>
+            </div>
+        </header>
+
+        <!-- Profile Content -->
+        <div class="profile-content">
+            <!-- Profile Info -->
+            <div class="profile-info">
+                <div class="avatar" id="avatar">У</div>
+                <div class="user-details">
+                    <h2 id="profileName">Загрузка...</h2>
+                    <p id="profileEmail">📧 Loading...</p>
+                    <p id="profilePhone">📱 Loading...</p>
+                    <span class="user-badge" id="userType">Пользователь</span>
+                </div>
+            </div>
+
+            <!-- Tabs -->
+            <div class="tabs">
+                <div class="tab active" onclick="switchTab('info')">ℹ️ Информация</div>
+                <div class="tab" onclick="switchTab('favorites')">⭐ Избранное</div>
+                <div class="tab" onclick="switchTab('reviews')">💬 Мои отзывы</div>
+                <div class="tab" onclick="switchTab('settings')" id="settingsTab">⚙️ Настройки</div>
+            </div>
+
+            <!-- Info Tab -->
+            <div id="info" class="tab-content active">
+                <h3 style="margin-bottom: 1.5rem; color: var(--text-main);">Основная информация</h3>
+                <div class="form-group">
+                    <label class="form-label">Имя</label>
+                    <input type="text" class="form-input" id="infoName" readonly>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-input" id="infoEmail" readonly>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Телефон</label>
+                    <input type="tel" class="form-input" id="infoPhone" readonly>
+                </div>
+                <div id="restaurantInfo" style="display: none;">
+                    <h3 style="margin: 2rem 0 1.5rem; color: var(--text-main);">Информация о ресторане</h3>
+                    <div class="form-group">
+                        <label class="form-label">Название</label>
+                        <input type="text" class="form-input" id="restaurantName" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Адрес</label>
+                        <input type="text" class="form-input" id="restaurantAddress" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Типы кухни</label>
+                        <input type="text" class="form-input" id="restaurantCuisines" readonly>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Favorites Tab -->
+            <div id="favorites" class="tab-content">
+                <h3 style="margin-bottom: 1.5rem; color: #2d3748; font-weight: 700;">Мои любимые рестораны</h3>
+                <div class="cards-grid" id="favoritesList"></div>
+            </div>
+
+            <!-- Reviews Tab -->
+            <div id="reviews" class="tab-content">
+                <h3 style="margin-bottom: 1.5rem; color: #2d3748; font-weight: 700;">Мои отзывы о ресторанах</h3>
+                <div id="reviewsList"></div>
+            </div>
+
+            <!-- Settings Tab -->
+            <div id="settings" class="tab-content">
+                <h3 style="margin-bottom: 1.5rem; color: var(--text-main);">Настройки профиля</h3>
+                <form onsubmit="updateProfile(event)">
+                    <div class="form-group">
+                        <label class="form-label">Имя</label>
+                        <input type="text" class="form-input" id="settingsName" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-input" id="settingsEmail" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Телефон</label>
+                        <input type="tel" class="form-input" id="settingsPhone">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Новый пароль (оставьте пустым, если не хотите менять)</label>
+                        <input type="password" class="form-input" id="settingsPassword" placeholder="••••••••">
+                    </div>
+                    <button type="submit" class="btn" style="background: var(--primary); color: white; font-size: 1.05rem;">💾 Сохранить изменения</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Получаем данные пользователя из localStorage
+        const currentUser = JSON.parse(localStorage.getItem('restor1_currentUser') || '{}');
+
+        // Проверяем авторизацию
+        if (!currentUser.userId && !currentUser.id) {
+            window.location.href = 'Registr_login_profile_mainPage.html';
+        }
+
+        const userId = currentUser.userId || currentUser.id;
+        const userType = currentUser.type || 'regular';
+
+        // Загружаем данные профиля
+        function loadProfile() {
+            document.getElementById('profileName').textContent = currentUser.name || 'Пользователь';
+            document.getElementById('profileEmail').textContent = `📧 ${currentUser.email || ''}`;
+            document.getElementById('profilePhone').textContent = `📱 ${currentUser.phone || 'Не указан'}`;
+            
+            // Аватар с первой буквой имени
+            const firstLetter = (currentUser.name || 'У')[0].toUpperCase();
+            document.getElementById('avatar').textContent = firstLetter;
+
+            // Бейдж типа пользователя
+            const typeText = userType === 'business' ? '🏢 Владелец ресторана' : '👤 Пользователь';
+            document.getElementById('userType').textContent = typeText;
+
+            // Загружаем в форму настроек
+            document.getElementById('settingsName').value = currentUser.name || '';
+            document.getElementById('settingsEmail').value = currentUser.email || '';
+            document.getElementById('settingsPhone').value = currentUser.phone || '';
+
+            // Для инфо-таба
+            document.getElementById('infoName').value = currentUser.name || '';
+            document.getElementById('infoEmail').value = currentUser.email || '';
+            document.getElementById('infoPhone').value = currentUser.phone || '';
+
+            // Для всех пользователей одинаковый профиль
+            if (userType === 'business') {
+                // Для бизнеса скрываем только настройки (они в панели управления)
+                document.getElementById('settingsTab').style.display = 'none';
+                // Показываем информацию о ресторане
+                loadRestaurantData();
+            } else {
+                // Для обычных пользователей скрываем блок с рестораном
+                document.getElementById('restaurantInfo').style.display = 'none';
+            }
+            
+            // Для всех загружаем избранное и отзывы
+            loadFavorites();
+            loadMyReviews();
+        }
+
+        // Загружаем данные ресторана (для бизнес-аккаунтов)
+        async function loadRestaurantData() {
+            try {
+                const response = await fetch('/api/business_profile.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ user_id: userId })
+                });
+
+                const data = await response.json();
+                
+                if (data.success && data.restaurant) {
+                    const rest = data.restaurant;
+                    document.getElementById('restaurantInfo').style.display = 'block';
+                    document.getElementById('restaurantName').value = rest.name || '';
+                    document.getElementById('restaurantAddress').value = rest.address || '';
+                    document.getElementById('restaurantCuisines').value = rest.cuisines || '';
+                    
+                    // Сохраняем данные ресторана
+                    currentUser.restaurant = rest;
+                }
+            } catch (error) {
+                console.error('Ошибка загрузки данных ресторана:', error);
+            }
+        }
+
+        // Загружаем избранное (для всех пользователей)
+        async function loadFavorites() {
+            const container = document.getElementById('favoritesList');
+            container.innerHTML = `
+                <div class="empty-state" style="grid-column: 1 / -1;">
+                    <p style="font-size: 1.1rem; color: #718096;">⏳ Загрузка избранного...</p>
+                </div>
+            `;
+            
+            try {
+                const response = await fetch('/api/user_favorites.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ user_id: userId })
+                });
+
+                const data = await response.json();
+                console.log('Избранное:', data);
+                
+                if (data.success && data.favorites) {
+                    if (data.favorites.length === 0) {
+                        container.innerHTML = `
+                            <div class="empty-state" style="grid-column: 1 / -1;">
+                                <p>У вас пока нет избранных ресторанов</p>
+                                <a href="/index.php" class="btn" style="margin-top: 1rem; background: var(--primary); color: white;">🗺️ Перейти на карту</a>
+                            </div>
+                        `;
+                    } else {
+                        container.innerHTML = data.favorites.map(rest => `
+                            <div class="card" onclick="window.location.href='/index.php?restaurant=${rest.id}'">
+                                <h3>${rest.name}</h3>
+                                <p>📍 ${rest.address || 'Адрес не указан'}</p>
+                                ${rest.rating ? `<p>⭐ ${rest.rating}</p>` : ''}
+                            </div>
+                        `).join('');
+                    }
+                } else {
+                    container.innerHTML = `
+                        <div class="empty-state" style="grid-column: 1 / -1;">
+                            <p style="color: var(--danger);">❌ Ошибка загрузки: ${data.error || 'Неизвестная ошибка'}</p>
+                        </div>
+                    `;
+                }
+            } catch (error) {
+                console.error('Ошибка загрузки избранного:', error);
+                container.innerHTML = `
+                    <div class="empty-state" style="grid-column: 1 / -1;">
+                        <p style="color: var(--danger);">❌ Ошибка сети. Проверьте подключение.</p>
+                    </div>
+                `;
+            }
+        }
+
+        // Загружаем отзывы пользователя
+        async function loadMyReviews() {
+            try {
+                // Пока нет API для отзывов, показываем заглушку
+                // TODO: Создать API endpoint для получения отзывов пользователя
+                const container = document.getElementById('reviewsList');
+                
+                // Временная заглушка с примером отзыва
+                container.innerHTML = `
+                    <div class="empty-state">
+                        <p style="font-size: 1.1rem; color: #718096;">У вас пока нет отзывов</p>
+                        <p style="margin-top: 0.5rem; color: #a0aec0;">Посетите рестораны и поделитесь своим мнением!</p>
+                        <a href="/index.php" class="btn" style="margin-top: 1.5rem; background: var(--primary); color: white;">🗺️ Найти рестораны</a>
+                    </div>
+                `;
+                
+                /* Когда будет готов API для отзывов, использовать этот код:
+                const response = await fetch('/api/user_reviews.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ user_id: userId })
+                });
+
+                const data = await response.json();
+                
+                if (data.success && data.reviews) {
+                    if (data.reviews.length === 0) {
+                        container.innerHTML = `
+                            <div class="empty-state">
+                                <p>У вас пока нет отзывов</p>
+                                <a href="/index.php" class="btn" style="margin-top: 1rem;">🗺️ Найти рестораны</a>
+                            </div>
+                        `;
+                    } else {
+                        container.innerHTML = data.reviews.map(review => `
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="review-restaurant">${review.restaurant_name}</div>
+                                    <div class="review-rating">${'⭐'.repeat(review.rating)}</div>
+                                </div>
+                                <div class="review-text">${review.text}</div>
+                                <div class="review-date">📅 ${new Date(review.created_at).toLocaleDateString('ru-RU')}</div>
+                            </div>
+                        `).join('');
+                    }
+                }
+                */
+            } catch (error) {
+                console.error('Ошибка загрузки отзывов:', error);
+            }
+        }
+
+        // Переключение вкладок
+        function switchTab(tabName) {
+            document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+
+            event.target.classList.add('active');
+            document.getElementById(tabName).classList.add('active');
+        }
+
+        // Обновление профиля
+        async function updateProfile(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('settingsName').value;
+            const phone = document.getElementById('settingsPhone').value;
+            const password = document.getElementById('settingsPassword').value;
+
+            try {
+                const response = await fetch('/api/user_profile.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        update: true,
+                        user_id: userId,
+                        name: name,
+                        phone: phone,
+                        password: password || undefined
+                    })
+                });
+
+                const data = await response.json();
+                
+                if (data.success) {
+                    alert('Профиль успешно обновлён!');
+                    
+                    // Обновляем localStorage
+                    currentUser.name = data.user.name;
+                    currentUser.phone = data.user.phone;
+                    localStorage.setItem('restor1_currentUser', JSON.stringify(currentUser));
+                    
+                    loadProfile();
+                    document.getElementById('settingsPassword').value = '';
+                } else {
+                    alert('Ошибка: ' + (data.error || 'Не удалось обновить профиль'));
+                }
+            } catch (error) {
+                console.error('Ошибка обновления профиля:', error);
+                alert('Ошибка при сохранении изменений');
+            }
+        }
+
+        // Выход из системы
+        function logout() {
+            if (confirm('Вы уверены, что хотите выйти?')) {
+                localStorage.removeItem('restor1_currentUser');
+                window.location.href = 'Registr_login_profile_mainPage.html';
+            }
+        }
+
+        // Инициализация
+        loadProfile();
+    </script>
+</body>
+</html>

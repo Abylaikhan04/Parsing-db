@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест регистрации ресторана - RESTOR-ONE</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            max-width: 600px;
+            width: 100%;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #f5576c;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 8px;
+            color: #333;
+            font-size: 14px;
+        }
+
+        label .required {
+            color: #f5576c;
+        }
+
+        input[type="text"],
+        input[type="tel"],
+        input[type="email"],
+        select {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: #f5576c;
+            box-shadow: 0 0 0 3px rgba(245, 87, 108, 0.1);
+        }
+
+        input:disabled {
+            background: #f5f5f5;
+            cursor: not-allowed;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            border: none;
+            padding: 14px 24px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(245, 87, 108, 0.4);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .result {
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 20px;
+            display: none;
+        }
+
+        .result.success {
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+            display: block;
+        }
+
+        .result.error {
+            background: #f8d7da;
+            border: 1px solid #f5c6cb;
+            color: #721c24;
+            display: block;
+        }
+
+        .result-title {
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .result-content {
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .coordinates {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .info-box {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-size: 13px;
+            color: #555;
+        }
+
+        .info-box strong {
+            color: #f5576c;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+            color: #f5576c;
+        }
+
+        .loading.active {
+            display: block;
+        }
+
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #f5576c;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .geocode-indicator {
+            font-size: 12px;
+            margin-top: 5px;
+            padding: 8px;
+            border-radius: 6px;
+            display: none;
+        }
+
+        .geocode-indicator.success {
+            background: #d4edda;
+            color: #155724;
+            display: block;
+        }
+
+        .geocode-indicator.error {
+            background: #f8d7da;
+            color: #721c24;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏢 Регистрация ресторана</h1>
+        <p class="subtitle">Тест автоматического геокодирования адреса</p>
+
+        <div class="info-box">
+            <strong>ℹ️ Как это работает:</strong><br>
+            1. Заполните форму регистрации ресторана<br>
+            2. Введите адрес (например: "проспект Абая, 143")<br>
+            3. При отправке формы адрес автоматически геокодируется<br>
+            4. Координаты сохранятся в базу данных вместе с рестораном
+        </div>
+
+        <form id="registerForm">
+            <div class="form-group">
+                <label>Название ресторана <span class="required">*</span></label>
+                <input type="text" id="restaurant_name" required placeholder="Например: Tengri">
+            </div>
+
+            <div class="form-group">
+                <label>Тип заведения</label>
+                <select id="restaurant_type">
+                    <option value="">-- Выберите тип --</option>
+                    <option value="Ресторан">Ресторан</option>
+                    <option value="Кафе">Кафе</option>
+                    <option value="Бар">Бар</option>
+                    <option value="Чайхана">Чайхана</option>
+                    <option value="Фастфуд">Фастфуд</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Адрес ресторана <span class="required">*</span></label>
+                <input type="text" id="address" required placeholder="Например: проспект Абая, 143">
+                <div id="geocodeIndicator" class="geocode-indicator"></div>
+            </div>
+
+            <div class="form-group">
+                <label>Телефон</label>
+                <input type="tel" id="phone" placeholder="+7 700 123 45 67">
+            </div>
+
+            <div class="form-group">
+                <label>ФИО владельца</label>
+                <input type="text" id="owner_name" placeholder="Иван Иванов">
+            </div>
+
+            <div class="form-group">
+                <label>БИН (12 цифр)</label>
+                <input type="text" id="bin" placeholder="123456789012" maxlength="12">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="email" placeholder="restaurant@example.com">
+            </div>
+
+            <div class="coordinates">
+                <div class="form-group">
+                    <label>Широта (Latitude)</label>
+                    <input type="text" id="latitude" placeholder="Заполнится автоматически" disabled>
+                </div>
+
+                <div class="form-group">
+                    <label>Долгота (Longitude)</label>
+                    <input type="text" id="longitude" placeholder="Заполнится автоматически" disabled>
+                </div>
+            </div>
+
+            <button type="submit" class="btn" id="submitBtn">
+                📝 Зарегистрировать ресторан
+            </button>
+        </form>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <div>Регистрация и геокодирование...</div>
+        </div>
+
+        <div id="result" class="result"></div>
+    </div>
+
+    <script>
+        const form = document.getElementById('registerForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const loading = document.getElementById('loading');
+        const resultDiv = document.getElementById('result');
+        const geocodeIndicator = document.getElementById('geocodeIndicator');
+        const latInput = document.getElementById('latitude');
+        const lngInput = document.getElementById('longitude');
+
+        // Обработка отправки формы
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const formData = {
+                restaurant_name: document.getElementById('restaurant_name').value.trim(),
+                restaurant_type: document.getElementById('restaurant_type').value,
+                address: document.getElementById('address').value.trim(),
+                phone: document.getElementById('phone').value.trim(),
+                owner_name: document.getElementById('owner_name').value.trim(),
+                bin: document.getElementById('bin').value.trim(),
+                email: document.getElementById('email').value.trim()
+            };
+
+            // Валидация
+            if (!formData.restaurant_name) {
+                alert('Заполните название ресторана');
+                return;
+            }
+
+            if (!formData.address) {
+                alert('Заполните адрес ресторана');
+                return;
+            }
+
+            // Показываем загрузку
+            submitBtn.disabled = true;
+            loading.classList.add('active');
+            resultDiv.style.display = 'none';
+            geocodeIndicator.style.display = 'none';
+
+            try {
+                // Отправляем запрос
+                const response = await fetch('/api/register_restaurant.php', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(formData)
+                });
+
+                const data = await response.json();
+
+                // Убираем загрузку
+                loading.classList.remove('active');
+                submitBtn.disabled = false;
+
+                if (data.success) {
+                    // Показываем координаты
+                    if (data.restaurant_data) {
+                        latInput.value = data.restaurant_data.latitude || 'Не получено';
+                        lngInput.value = data.restaurant_data.longitude || 'Не получено';
+                    }
+
+                    // Показываем успех
+                    const content = `
+                        <strong>✅ Ресторан успешно зарегистрирован!</strong><br><br>
+                        <strong>ID ресторана:</strong> ${data.restaurant_id}<br>
+                        <strong>Название:</strong> ${data.restaurant_data.name}<br>
+                        <strong>Адрес:</strong> ${data.restaurant_data.address}<br>
+                        <strong>Владелец:</strong> ${data.restaurant_data.owner_name || 'Не указан'}<br>
+                        <strong>Телефон:</strong> ${data.restaurant_data.phone || 'Не указан'}<br>
+                        <strong>БИН:</strong> ${data.restaurant_data.bin || 'Не указан'}<br><br>
+                        <strong>🗺️ Координаты:</strong><br>
+                        <strong>Широта:</strong> ${data.restaurant_data.latitude || 'Не получено'}<br>
+                        <strong>Долгота:</strong> ${data.restaurant_data.longitude || 'Не получено'}<br><br>
+                        <strong>Статус геокодирования:</strong> ${data.geocode_status}
+                    `;
+                    showResult('success', 'Успех!', content);
+
+                    // Показываем статус геокодирования
+                    if (data.geocoded) {
+                        geocodeIndicator.className = 'geocode-indicator success';
+                        geocodeIndicator.textContent = '✓ Координаты получены и сохранены в базу';
+                    } else {
+                        geocodeIndicator.className = 'geocode-indicator error';
+                        geocodeIndicator.textContent = '⚠ Координаты не получены. Ресторан сохранён без координат.';
+                    }
+
+                    // Очищаем форму через 3 секунды
+                    setTimeout(() => {
+                        if (confirm('Ресторан зарегистрирован! Очистить форму для новой регистрации?')) {
+                            form.reset();
+                            latInput.value = '';
+                            lngInput.value = '';
+                        }
+                    }, 3000);
+
+                } else {
+                    showResult('error', 'Ошибка', data.message || data.error || 'Неизвестная ошибка');
+                }
+
+            } catch (error) {
+                loading.classList.remove('active');
+                submitBtn.disabled = false;
+                showResult('error', 'Ошибка сети', error.message);
+            }
+        });
+
+        function showResult(type, title, content) {
+            resultDiv.className = `result ${type}`;
+            resultDiv.innerHTML = `
+                <div class="result-title">${title}</div>
+                <div class="result-content">${content}</div>
+            `;
+            resultDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+    </script>
+</body>
+</html>

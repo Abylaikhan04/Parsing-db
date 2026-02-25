@@ -1,0 +1,24 @@
+# Apache configuration for Restor-One
+
+# Установка переменных окружения для API ключей
+# Раскомментируйте и вставьте ваши ключи:
+# SetEnv OPENROUTER_API_KEY "sk-or-v1-your-key-here"
+
+# Защита конфигурационных файлов
+<Files "config.php">
+    Require all denied
+</Files>
+
+<Files ".env">
+    Require all denied
+</Files>
+
+# Включение отображения ошибок для разработки (отключите на продакшне)
+# php_flag display_errors On
+# php_value error_reporting E_ALL
+
+# Увеличение лимитов загрузки файлов
+php_value upload_max_filesize 10M
+php_value post_max_size 10M
+php_value max_execution_time 300
+php_value memory_limit 256M

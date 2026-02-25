@@ -1,0 +1,1266 @@
+restaurant_id,slug,name,url,platform,status
+1,doner_na_satpayeva_fxkz3,Doner na satpayeva,https://eda.yandex.kz/almaty/r/doner_na_satpayeva_fxkz3,yandex,ready
+2,burger_na_satpayeva_6schq,Burger Na Satpayeva,https://eda.yandex.kz/almaty/r/burger_na_satpayeva_6schq,yandex,ready
+3,kfc_idztr,KFC Masato,https://eda.yandex.kz/almaty/r/kfc_idztr,yandex,ready
+4,burger_king_qrcjv,Burger King,https://eda.yandex.kz/almaty/r/burger_king_qrcjv,yandex,ready
+5,small_,SMALL,https://eda.yandex.kz/almaty/r/small_,yandex,ready
+6,kulikov_vc69h,Kulikov,https://eda.yandex.kz/almaty/r/kulikov_vc69h,yandex,ready
+7,europharma_cn5pr,Europharma,https://eda.yandex.kz/almaty/r/europharma_cn5pr,yandex,ready
+8,cafeteria_mcghv,Cafeteria,https://eda.yandex.kz/almaty/r/cafeteria_mcghv,yandex,ready
+9,villa_dei_fiori,Villa Dei Fiori,https://eda.yandex.kz/almaty/r/villa_dei_fiori,yandex,ready
+10,salon_f64kx,Салон вкуса,https://eda.yandex.kz/almaty/r/salon_f64kx,yandex,ready
+11,astra_grand_cafe,Astra Grand Cafe,https://eda.yandex.kz/almaty/r/astra_grand_cafe,yandex,ready
+12,zira_kafe_3tdgh,"Zira, кафе",https://eda.yandex.kz/almaty/r/zira_kafe_3tdgh,yandex,ready
+13,3027170226,Баурсаки,https://eda.yandex.kz/almaty/r/3027170226,yandex,ready
+14,3027170231,Гуйру цомян,https://eda.yandex.kz/almaty/r/3027170231,yandex,ready
+15,3027170198,Филе курицы,https://eda.yandex.kz/almaty/r/3027170198,yandex,ready
+16,3027170173,Суп по-китайски ,https://eda.yandex.kz/almaty/r/3027170173,yandex,ready
+17,3027170178,Манты с мясом,https://eda.yandex.kz/almaty/r/3027170178,yandex,ready
+18,lavka_kaz,Яндекс Лавка,https://eda.yandex.kz/almaty/r/lavka_kaz,yandex,ready
+19,91ecab5c560d4074b36ee92e78c2a994000200020000,Yandex Lavka Cappuccino,https://eda.yandex.kz/almaty/r/91ecab5c560d4074b36ee92e78c2a994000200020000,yandex,ready
+20,73f8ce59697a4d3d9c95d367d37819a0000300020001,Yandex Lavka Grand Cappuccino,https://eda.yandex.kz/almaty/r/73f8ce59697a4d3d9c95d367d37819a0000300020001,yandex,ready
+21,1a2fd037cf724b51ac860d5b799691d7000400020001,Yandex Lavka Grand Cappuccino salted caramel,https://eda.yandex.kz/almaty/r/1a2fd037cf724b51ac860d5b799691d7000400020001,yandex,ready
+22,54cf8f0bfba044f092eb2ee29cb78118000100020000,Yandex Lavka Toffee raf coffee,https://eda.yandex.kz/almaty/r/54cf8f0bfba044f092eb2ee29cb78118000100020000,yandex,ready
+23,2af9afdc20944e54a09aca0b7b392f3c000500020002,Yandex Lavka Americano,https://eda.yandex.kz/almaty/r/2af9afdc20944e54a09aca0b7b392f3c000500020002,yandex,ready
+24,vkusvill__vlndq,Вкусвилл,https://eda.yandex.kz/almaty/r/vkusvill__vlndq,yandex,ready
+25,3c5e3722-9b0f-474c-b0e5-ab16153017ba,"Напиток безалкогольный среднегазированный ""Lapochka Cherry Cola"" (Лапочка Черри Кола), кафе",https://eda.yandex.kz/almaty/r/3c5e3722-9b0f-474c-b0e5-ab16153017ba,yandex,ready
+26,7b52deb2-399c-42e2-83e4-a7ba561d3b0a,"Лимонад ""Лапочка"" ананас + личи, кафе",https://eda.yandex.kz/almaty/r/7b52deb2-399c-42e2-83e4-a7ba561d3b0a,yandex,ready
+27,ac47aa3a-a4b5-46bf-bb24-656b53c30f74,"Лимонад ""Лапочка"" персик + вербена, кафе",https://eda.yandex.kz/almaty/r/ac47aa3a-a4b5-46bf-bb24-656b53c30f74,yandex,ready
+28,e4389fc6-c786-473e-847c-f5838accf1fe,"Лимонад ""Лапочка"" грейпфрут + лимон, кафе",https://eda.yandex.kz/almaty/r/e4389fc6-c786-473e-847c-f5838accf1fe,yandex,ready
+29,270aa13b-1592-4532-98b4-5898c0af532f,"Лимонад ""Лапочка"" манго + чили, кафе",https://eda.yandex.kz/almaty/r/270aa13b-1592-4532-98b4-5898c0af532f,yandex,ready
+30,carefood,Carefood,https://eda.yandex.kz/almaty/r/carefood,yandex,ready
+31,e8e70108-eaa8-432d-aa3e-c8b78e1cf769,"Гель для чистки труб SANFOR, 750мл",https://eda.yandex.kz/almaty/r/e8e70108-eaa8-432d-aa3e-c8b78e1cf769,yandex,ready
+32,f36006c8-3316-4134-b66d-9506e293afa8,Средство чистящее Unicum от ржавчины и известкового налета спрей 500 мл,https://eda.yandex.kz/almaty/r/f36006c8-3316-4134-b66d-9506e293afa8,yandex,ready
+33,611d67ec-eb96-4438-88ae-497f463fed0d,"Гель SANFOR Белизна, 700мл",https://eda.yandex.kz/almaty/r/611d67ec-eb96-4438-88ae-497f463fed0d,yandex,ready
+34,cbf5d549-317c-4286-be5c-efe22d03d152,Блок для туалета Bref сила-актив свежесть лаванды 2*50 г,https://eda.yandex.kz/almaty/r/cbf5d549-317c-4286-be5c-efe22d03d152,yandex,ready
+35,4ca1ba57-37bb-4da5-aa3c-18adc913a939,Шар бурлящий детский Кафе красоты вишневый бум с сюрпризом 120 г,https://eda.yandex.kz/almaty/r/4ca1ba57-37bb-4da5-aa3c-18adc913a939,yandex,ready
+36,astore,A-store,https://eda.yandex.kz/almaty/r/astore,yandex,ready
+37,cd805f64-93fa-4a18-9c48-7880ea4ac655,"Средство для прочистки труб Freshouse Super 5, концентрированный, 1 л",https://eda.yandex.kz/almaty/r/cd805f64-93fa-4a18-9c48-7880ea4ac655,yandex,ready
+38,100653f7-a5dc-4cd9-b5c9-2736265c2ab4,Туалетный Утёнок 5в1 Морской 750мл,https://eda.yandex.kz/almaty/r/100653f7-a5dc-4cd9-b5c9-2736265c2ab4,yandex,ready
+39,f6274ea8-b8da-488d-bf80-9058910f7303,Туалетный утёнок Супер сила Видимый эффект 900мл,https://eda.yandex.kz/almaty/r/f6274ea8-b8da-488d-bf80-9058910f7303,yandex,ready
+40,33f5b9a5-3f85-4d04-ad8a-26a8f45364da,НАПИТОК КОФЕЙНЫЙ OKF КАФЕ ЛАТТЕ  340 МЛ,https://eda.yandex.kz/almaty/r/33f5b9a5-3f85-4d04-ad8a-26a8f45364da,yandex,ready
+41,c20673a7-61ef-4299-8855-325d8f100725,Чистящее средство Туалетный утенок 5-в-1 Цитрусовый  900 мл,https://eda.yandex.kz/almaty/r/c20673a7-61ef-4299-8855-325d8f100725,yandex,ready
+42,aptekaplyus,АПТЕКАПЛЮС,https://eda.yandex.kz/almaty/r/aptekaplyus,yandex,ready
+43,d7dadd98-bef8-4864-8895-09155ce28691,Тарталетка Баноффи  с бананом,https://eda.yandex.kz/almaty/r/d7dadd98-bef8-4864-8895-09155ce28691,yandex,ready
+44,75afc6d3-bf65-4dd9-8738-b7230d34e941,Тарталетка с голубикой,https://eda.yandex.kz/almaty/r/75afc6d3-bf65-4dd9-8738-b7230d34e941,yandex,ready
+45,c2105726-2f76-4ea5-be0a-4575af8edf62,КАФЕ КРАСОТЫ Шар бурлящий для ванны Цитрусовый сорбет 120гр,https://eda.yandex.kz/almaty/r/c2105726-2f76-4ea5-be0a-4575af8edf62,yandex,ready
+46,71f4b4c0-d7fe-437e-95b5-c967c29726f8,Вурцельброт,https://eda.yandex.kz/almaty/r/71f4b4c0-d7fe-437e-95b5-c967c29726f8,yandex,ready
+47,marwin_meloman_fjgdm,Marwin/Meloman,https://eda.yandex.kz/almaty/r/marwin_meloman_fjgdm,yandex,ready
+48,61d448c3-1142-4a5f-a439-40543eea1239,"Стрелеки Дж. П.: Кафе на краю земли. Как перестать плыть по течению и вспомнить, зачем ты живешь",https://eda.yandex.kz/almaty/r/61d448c3-1142-4a5f-a439-40543eea1239,yandex,ready
+49,815694c1-51fc-4ab5-ac8d-c3a9e3b01d4e,Картина с флоковым напылением Ночное кафе. Ван Гог 47х35 см и фломастеры 12 шт,https://eda.yandex.kz/almaty/r/815694c1-51fc-4ab5-ac8d-c3a9e3b01d4e,yandex,ready
+50,e1e19777-3b1c-4812-842a-2ef1d0bf675d,Besty: Игр. н-р Кафе Барбекю 56 пр. №2,https://eda.yandex.kz/almaty/r/e1e19777-3b1c-4812-842a-2ef1d0bf675d,yandex,ready
+51,92e56324-8351-49fd-a173-3b73c999a350,Стрелеки Дж. П.: Кафе на краю земли. Возвращение в кафе. Два бестселлера под одной обложкой,https://eda.yandex.kz/almaty/r/92e56324-8351-49fd-a173-3b73c999a350,yandex,ready
+52,metro_jdwkf,Метро,https://eda.yandex.kz/almaty/r/metro_jdwkf,yandex,ready
+53,67410c07-ced3-4996-925c-6584679b6a28,Блок для унитаза Bref сила-актив океанский бриз 51 г,https://eda.yandex.kz/almaty/r/67410c07-ced3-4996-925c-6584679b6a28,yandex,ready
+54,9927aaef-5cad-4876-9d5e-11045de98861,70Г ММ ДЛ ПРОЧИСТ ЗАСОР СЛИВ Т,https://eda.yandex.kz/almaty/r/9927aaef-5cad-4876-9d5e-11045de98861,yandex,ready
+55,f40fbb36-9835-41f2-b6d7-09c1cbfe2c60,"Средство для чистки труб TORNADO, 600гр",https://eda.yandex.kz/almaty/r/f40fbb36-9835-41f2-b6d7-09c1cbfe2c60,yandex,ready
+56,06a678dd-42d4-45f6-ad40-35f10c35a918,"Гель для чистки труб SANFOR, 750мл",https://eda.yandex.kz/almaty/r/06a678dd-42d4-45f6-ad40-35f10c35a918,yandex,ready
+57,cc0b132b-0e9e-4c19-adb7-4d8524ff035e,Средство для чистки акриловых ванн и душевых кабин Unicum 500 мл,https://eda.yandex.kz/almaty/r/cc0b132b-0e9e-4c19-adb7-4d8524ff035e,yandex,ready
+58,rich_ife,Кафе Gold,https://eda.yandex.kz/almaty/r/rich_ife,yandex,ready
+59,3017067061,Солянка сборная,https://eda.yandex.kz/almaty/r/3017067061,yandex,ready
+60,3017067634,Казан-кебаб,https://eda.yandex.kz/almaty/r/3017067634,yandex,ready
+61,3017067404,Крылья,https://eda.yandex.kz/almaty/r/3017067404,yandex,ready
+62,3017067219,Манты с говядиной ,https://eda.yandex.kz/almaty/r/3017067219,yandex,ready
+63,3017067336,Плов узбекский,https://eda.yandex.kz/almaty/r/3017067336,yandex,ready
+64,olivka_z9pwl,Семейный ресторан Оливка,https://eda.yandex.kz/almaty/r/olivka_z9pwl,yandex,ready
+65,3027466400,Паста с морепродуктами,https://eda.yandex.kz/almaty/r/3027466400,yandex,ready
+66,3027466368,Куриные стрипсы,https://eda.yandex.kz/almaty/r/3027466368,yandex,ready
+67,3027466423,Индейка с яблоком,https://eda.yandex.kz/almaty/r/3027466423,yandex,ready
+68,3027466433,Дорадо на гриле,https://eda.yandex.kz/almaty/r/3027466433,yandex,ready
+69,3027466363,Домашний Наполеон,https://eda.yandex.kz/almaty/r/3027466363,yandex,ready
+70,chajla_jwc9m,Ресторан чайla 4you,https://eda.yandex.kz/almaty/r/chajla_jwc9m,yandex,ready
+71,3028777960,Оливье с лососем и красной икрой,https://eda.yandex.kz/almaty/r/3028777960,yandex,ready
+72,3025437175,Паста Карбонара,https://eda.yandex.kz/almaty/r/3025437175,yandex,ready
+73,760ca89264bf411b91723b72a44c1813000300020000,Classic Set from Lavka,https://eda.yandex.kz/almaty/r/760ca89264bf411b91723b72a44c1813000300020000,yandex,ready
+74,b71a49cb8bf540caa9a0c8f01f6119e7000100020000,Lavkadan breakfast with chicken sausage and potatoes,https://eda.yandex.kz/almaty/r/b71a49cb8bf540caa9a0c8f01f6119e7000100020000,yandex,ready
+75,2ffa26103fcd464481f9beca2240b450000400020002,Iz Lavki sausage roll,https://eda.yandex.kz/almaty/r/2ffa26103fcd464481f9beca2240b450000400020002,yandex,ready
+76,d2ea970dd2914a35b9f0ecbdfe8bbdba000200020001,Lavkadan Roman pizza with salami,https://eda.yandex.kz/almaty/r/d2ea970dd2914a35b9f0ecbdfe8bbdba000200020001,yandex,ready
+77,7aad40cf02e1424db119b402e7163f74000300020000,Chicken with cheese and fusilli pasta,https://eda.yandex.kz/almaty/r/7aad40cf02e1424db119b402e7163f74000300020000,yandex,ready
+78,d9b2fbb4-6246-4557-9289-0562fbd1e1a7,Адамс Д.: Автостопом по Галактике. Ресторан У конца Вселенной. Эксклюзивная классика,https://eda.yandex.kz/almaty/r/d9b2fbb4-6246-4557-9289-0562fbd1e1a7,yandex,ready
+79,1d586b93-6abc-4eb3-8050-986bf51adc79,Ким М.: Зловещий ресторан,https://eda.yandex.kz/almaty/r/1d586b93-6abc-4eb3-8050-986bf51adc79,yandex,ready
+80,mamma_mia__ciao_pizza_rozybakieva_263,Mamma Mia,https://eda.yandex.kz/almaty/r/mamma_mia__ciao_pizza_rozybakieva_263,yandex,ready
+81,2093042057,Пицца Четыре сезона,https://eda.yandex.kz/almaty/r/2093042057,yandex,ready
+82,2093041972,Пицца Маргарита,https://eda.yandex.kz/almaty/r/2093041972,yandex,ready
+83,2093042017,Пицца Гавайская,https://eda.yandex.kz/almaty/r/2093042017,yandex,ready
+84,2093041987,Пицца Прошутто,https://eda.yandex.kz/almaty/r/2093041987,yandex,ready
+85,2093041997,Пицца Сырная,https://eda.yandex.kz/almaty/r/2093041997,yandex,ready
+86,tenshi_sushi_pizza,TENSHI Sushi & Pizza,https://eda.yandex.kz/almaty/r/tenshi_sushi_pizza,yandex,ready
+87,3028457297,Пицца Много мяса,https://eda.yandex.kz/almaty/r/3028457297,yandex,ready
+88,3028457351,Пицца четыре сезона,https://eda.yandex.kz/almaty/r/3028457351,yandex,ready
+89,3028457366,Цезарь,https://eda.yandex.kz/almaty/r/3028457366,yandex,ready
+90,3028456072,3 пиццы,https://eda.yandex.kz/almaty/r/3028456072,yandex,ready
+91,pizza_italiano_mikrorajon_mamyr1_8a,Pizza Italiano,https://eda.yandex.kz/almaty/r/pizza_italiano_mikrorajon_mamyr1_8a,yandex,ready
+92,3008718294,Пепперони (30 см),https://eda.yandex.kz/almaty/r/3008718294,yandex,ready
+93,3008718299,Квадроформаджи (30 см),https://eda.yandex.kz/almaty/r/3008718299,yandex,ready
+94,3008718293,Мексикано (30 см),https://eda.yandex.kz/almaty/r/3008718293,yandex,ready
+95,3008718305,Мексикано (35 см),https://eda.yandex.kz/almaty/r/3008718305,yandex,ready
+96,3008718309,Маргарита (35 см),https://eda.yandex.kz/almaty/r/3008718309,yandex,ready
+97,bauyrdaq_qazaq_fastfood_,Bauyrdaq Qazaq Fast food,https://eda.yandex.kz/almaty/r/bauyrdaq_qazaq_fastfood_,yandex,ready
+98,2084144794,Пепперони S,https://eda.yandex.kz/almaty/r/2084144794,yandex,ready
+99,2084180559,Пицца Bauyrdaq М,https://eda.yandex.kz/almaty/r/2084180559,yandex,ready
+100,2084144744,Пицца с казы S,https://eda.yandex.kz/almaty/r/2084144744,yandex,ready
+101,2084144774,Маргарита S,https://eda.yandex.kz/almaty/r/2084144774,yandex,ready
+102,2084144769,Четыре Сезона M,https://eda.yandex.kz/almaty/r/2084144769,yandex,ready
+103,cheburekmi_cpfm3,Чебурекми,https://eda.yandex.kz/almaty/r/cheburekmi_cpfm3,yandex,ready
+104,3028343764,Чебурек с курицей и картофелем XL,https://eda.yandex.kz/almaty/r/3028343764,yandex,ready
+105,3028340721,Мини-чебуреки пепперони,https://eda.yandex.kz/almaty/r/3028340721,yandex,ready
+106,3028364866,Луковые кольца ,https://eda.yandex.kz/almaty/r/3028364866,yandex,ready
+107,3028339993,Чебурек с клубникой и бананом,https://eda.yandex.kz/almaty/r/3028339993,yandex,ready
+108,3028369258,Пирог с красной рыбой,https://eda.yandex.kz/almaty/r/3028369258,yandex,ready
+109,marmaris_b9gx7,Мармарис,https://eda.yandex.kz/almaty/r/marmaris_b9gx7,yandex,ready
+110,3001687426,Пиде с сыром,https://eda.yandex.kz/almaty/r/3001687426,yandex,ready
+111,3026734238,Пицца Барбекю с курицей,https://eda.yandex.kz/almaty/r/3026734238,yandex,ready
+112,3026734235,Пицца Мексиканская,https://eda.yandex.kz/almaty/r/3026734235,yandex,ready
+113,3001687391,Пицца Маргарита,https://eda.yandex.kz/almaty/r/3001687391,yandex,ready
+114,3005393367,Пицца Четыре сезона,https://eda.yandex.kz/almaty/r/3005393367,yandex,ready
+115,maguro_sushi__pizza,Maguro Sushi & Pizza,https://eda.yandex.kz/almaty/r/maguro_sushi__pizza,yandex,ready
+116,3000919363,Четыре сыра,https://eda.yandex.kz/almaty/r/3000919363,yandex,ready
+117,3000919395,Ассорти,https://eda.yandex.kz/almaty/r/3000919395,yandex,ready
+118,989731141,Пицца Острая салями,https://eda.yandex.kz/almaty/r/989731141,yandex,ready
+119,989731121,Пицца Курица и грибы,https://eda.yandex.kz/almaty/r/989731121,yandex,ready
+120,3023965467,Пицца Мексикано,https://eda.yandex.kz/almaty/r/3023965467,yandex,ready
+121,lagman_centr_as_kazan_zhandosova_186b,Лагман Центр Ас Казан,https://eda.yandex.kz/almaty/r/lagman_centr_as_kazan_zhandosova_186b,yandex,ready
+122,3029451960,Пицца Сырная,https://eda.yandex.kz/almaty/r/3029451960,yandex,ready
+123,3029451954,Пицца 4 сезона,https://eda.yandex.kz/almaty/r/3029451954,yandex,ready
+124,3029451961,Пепперони,https://eda.yandex.kz/almaty/r/3029451961,yandex,ready
+125,3029451958,Каприозия ,https://eda.yandex.kz/almaty/r/3029451958,yandex,ready
+126,3029451957,Маргарита ,https://eda.yandex.kz/almaty/r/3029451957,yandex,ready
+127,del_cappuccino,Del Cappuccino,https://eda.yandex.kz/almaty/r/del_cappuccino,yandex,ready
+128,3022510637,Пицца Болоньезе,https://eda.yandex.kz/almaty/r/3022510637,yandex,ready
+129,2036723339,Пицца с курицей и грибами,https://eda.yandex.kz/almaty/r/2036723339,yandex,ready
+130,2036723324,Пепперони,https://eda.yandex.kz/almaty/r/2036723324,yandex,ready
+131,2036723344,Маргарита,https://eda.yandex.kz/almaty/r/2036723344,yandex,ready
+132,9f9ceda1-63da-4f14-b649-eba079a104ae,Пицца La Trattoria Пепперони 335 г,https://eda.yandex.kz/almaty/r/9f9ceda1-63da-4f14-b649-eba079a104ae,yandex,ready
+133,88b8ade6-8feb-4610-8a71-a80c3ab42d33,Основа для пиццы Diamant 400 г,https://eda.yandex.kz/almaty/r/88b8ade6-8feb-4610-8a71-a80c3ab42d33,yandex,ready
+134,edc11644-4dde-4ee1-a5a0-aee71dd95a5d,Пицца куриная с грибами,https://eda.yandex.kz/almaty/r/edc11644-4dde-4ee1-a5a0-aee71dd95a5d,yandex,ready
+135,99f17d3a-a690-49af-af2a-a2b42c5c011a,Пицца куриная с овощами,https://eda.yandex.kz/almaty/r/99f17d3a-a690-49af-af2a-a2b42c5c011a,yandex,ready
+136,c124a8f2-ca1c-4fb1-84a0-9d97286bcfd1,Пицца Цезарь,https://eda.yandex.kz/almaty/r/c124a8f2-ca1c-4fb1-84a0-9d97286bcfd1,yandex,ready
+137,medovic_md94w,Medovic,https://eda.yandex.kz/almaty/r/medovic_md94w,yandex,ready
+138,3012791149,Пицца Пепперони с говяжьими салями,https://eda.yandex.kz/almaty/r/3012791149,yandex,ready
+139,3012791083,Пицца с говяжьей ветчиной и грибами,https://eda.yandex.kz/almaty/r/3012791083,yandex,ready
+140,3012791202,Пицца Четыре сыра,https://eda.yandex.kz/almaty/r/3012791202,yandex,ready
+141,3012791082,Пицца Маргарита,https://eda.yandex.kz/almaty/r/3012791082,yandex,ready
+142,3012791177,Пицца Болоньезе,https://eda.yandex.kz/almaty/r/3012791177,yandex,ready
+143,tarym_vrshw_mikrorajon_mamyr4_5,Тарым,https://eda.yandex.kz/almaty/r/tarym_vrshw_mikrorajon_mamyr4_5,yandex,ready
+144,3009462778,Пицца Грибная,https://eda.yandex.kz/almaty/r/3009462778,yandex,ready
+145,3009462802,Пицца Маргарита,https://eda.yandex.kz/almaty/r/3009462802,yandex,ready
+146,3009462701,Пицца Лазру,https://eda.yandex.kz/almaty/r/3009462701,yandex,ready
+147,3009462699,Пицца Ассорти,https://eda.yandex.kz/almaty/r/3009462699,yandex,ready
+148,3009462746,Пицца Колбасная,https://eda.yandex.kz/almaty/r/3009462746,yandex,ready
+149,helios_wgv7k,Helios,https://eda.yandex.kz/almaty/r/helios_wgv7k,yandex,ready
+150,29eb85bc-3eb2-4528-891b-97933e03f33c,"Пицца Пеперони, Яркий Food",https://eda.yandex.kz/almaty/r/29eb85bc-3eb2-4528-891b-97933e03f33c,yandex,ready
+151,f2012439-b0fe-480b-ae76-94a82b311616,"ПИЦЦА МАРГАРИТА, ЯРКИЙ FOOD",https://eda.yandex.kz/almaty/r/f2012439-b0fe-480b-ae76-94a82b311616,yandex,ready
+152,del_papa_kfb8d,Del papa,https://eda.yandex.kz/almaty/r/del_papa_kfb8d,yandex,ready
+153,3027084417,"Цыпленок с песто, грибами и страчателлой",https://eda.yandex.kz/almaty/r/3027084417,yandex,ready
+154,3027084413,Детская пицца с салями,https://eda.yandex.kz/almaty/r/3027084413,yandex,ready
+155,3027084348,"Говяжьи митболы, вяленые томаты, халапеньо и красный лук",https://eda.yandex.kz/almaty/r/3027084348,yandex,ready
+156,3027084424,Beef Пеперони с моцареллой и томатным соусом,https://eda.yandex.kz/almaty/r/3027084424,yandex,ready
+157,3027084430,Груша горгонзола с фундуком и медом,https://eda.yandex.kz/almaty/r/3027084430,yandex,ready
+158,navat_gnms4,NAVAT,https://eda.yandex.kz/almaty/r/navat_gnms4,yandex,ready
+159,3025888948,Пицца Цезарь 35 см,https://eda.yandex.kz/almaty/r/3025888948,yandex,ready
+160,3025888947,Пицца Фри 35 см,https://eda.yandex.kz/almaty/r/3025888947,yandex,ready
+161,3025888946,Пицца Чикен Бум 35 см,https://eda.yandex.kz/almaty/r/3025888946,yandex,ready
+162,la_tartine_rozybakieva_263,La Tartine,https://eda.yandex.kz/almaty/r/la_tartine_rozybakieva_263,yandex,ready
+163,283022825,Пицца с курицей,https://eda.yandex.kz/almaty/r/283022825,yandex,ready
+164,302067457,Пицца с тунцом,https://eda.yandex.kz/almaty/r/302067457,yandex,ready
+165,283022840,Пицца Четыре сезона,https://eda.yandex.kz/almaty/r/283022840,yandex,ready
+166,283022845,Пицца Маргарита,https://eda.yandex.kz/almaty/r/283022845,yandex,ready
+167,283022820,Пицца Пепперони,https://eda.yandex.kz/almaty/r/283022820,yandex,ready
+168,sushi_picca_bereke,Суши пицца BEREKE,https://eda.yandex.kz/almaty/r/sushi_picca_bereke,yandex,ready
+169,3002358347,Комбо ХXL,https://eda.yandex.kz/almaty/r/3002358347,yandex,ready
+170,3002358061,Сет Позитив,https://eda.yandex.kz/almaty/r/3002358061,yandex,ready
+171,3002364766,Наггетсы,https://eda.yandex.kz/almaty/r/3002364766,yandex,ready
+172,3002359164,Крылышки M,https://eda.yandex.kz/almaty/r/3002359164,yandex,ready
+173,3002355920,Сет Романтик,https://eda.yandex.kz/almaty/r/3002355920,yandex,ready
+174,kausar_shajxana,Каусар шайхана,https://eda.yandex.kz/almaty/r/kausar_shajxana,yandex,ready
+175,3027177915,Балакай ,https://eda.yandex.kz/almaty/r/3027177915,yandex,ready
+176,3027177919,Пицца с белыми грибами ,https://eda.yandex.kz/almaty/r/3027177919,yandex,ready
+177,3027177913,Болоньезе,https://eda.yandex.kz/almaty/r/3027177913,yandex,ready
+178,3027177918,Мексика ,https://eda.yandex.kz/almaty/r/3027177918,yandex,ready
+179,3027177914,Карбонара ,https://eda.yandex.kz/almaty/r/3027177914,yandex,ready
+180,og_sg9mf,Og sushi,https://eda.yandex.kz/almaty/r/og_sg9mf,yandex,ready
+181,3017256986,Пепперони,https://eda.yandex.kz/almaty/r/3017256986,yandex,ready
+182,3017256976,Оуджи,https://eda.yandex.kz/almaty/r/3017256976,yandex,ready
+183,3017256983,Boscayola (грибная),https://eda.yandex.kz/almaty/r/3017256983,yandex,ready
+184,3017256984,Capriccioso (ветчина),https://eda.yandex.kz/almaty/r/3017256984,yandex,ready
+185,shafran_5lhw2,Shafran,https://eda.yandex.kz/almaty/r/shafran_5lhw2,yandex,ready
+186,3010073910,4 сыра,https://eda.yandex.kz/almaty/r/3010073910,yandex,ready
+187,3010074011,Маргарита с помидорами,https://eda.yandex.kz/almaty/r/3010074011,yandex,ready
+188,3010073848,Пепперони,https://eda.yandex.kz/almaty/r/3010073848,yandex,ready
+189,3010073788,Пицца с копченой семгой,https://eda.yandex.kz/almaty/r/3010073788,yandex,ready
+190,3014897641,Пицца Болоньезе ,https://eda.yandex.kz/almaty/r/3014897641,yandex,ready
+191,yobidoyobi_sushi,Ёбидоёби Суши,https://eda.yandex.kz/almaty/r/yobidoyobi_sushi,yandex,ready
+192,3028638521,Суши Бургер,https://eda.yandex.kz/almaty/r/3028638521,yandex,ready
+193,3028640993,Чука гункан,https://eda.yandex.kz/almaty/r/3028640993,yandex,ready
+194,3028639991,Сяке,https://eda.yandex.kz/almaty/r/3028639991,yandex,ready
+195,3028640837,Эби спайс гункан,https://eda.yandex.kz/almaty/r/3028640837,yandex,ready
+196,3028639993,Эби,https://eda.yandex.kz/almaty/r/3028639993,yandex,ready
+197,989731186,Запеченный креветки,https://eda.yandex.kz/almaty/r/989731186,yandex,ready
+198,989731226,Суши лосось,https://eda.yandex.kz/almaty/r/989731226,yandex,ready
+199,989731161,Суши гриль,https://eda.yandex.kz/almaty/r/989731161,yandex,ready
+200,989731166,Суши угорь,https://eda.yandex.kz/almaty/r/989731166,yandex,ready
+201,989731216,Острый угорь,https://eda.yandex.kz/almaty/r/989731216,yandex,ready
+202,mysatosushi,Mysatosushi - суши,https://eda.yandex.kz/almaty/r/mysatosushi,yandex,ready
+203,2085535923,И Суши аляска ролл (Вынос/ягв),https://eda.yandex.kz/almaty/r/2085535923,yandex,ready
+204,2085536338,И Суши запеченый гункан краб (Вынос/ЯГВ),https://eda.yandex.kz/almaty/r/2085536338,yandex,ready
+205,2085536328,И Суши гункан чука (Вынос/ЯГВ),https://eda.yandex.kz/almaty/r/2085536328,yandex,ready
+206,3023481981,И Суши сырные палочки,https://eda.yandex.kz/almaty/r/3023481981,yandex,ready
+207,2085536123,И Суши темпура запеченная (Вынос/ЯГВ),https://eda.yandex.kz/almaty/r/2085536123,yandex,ready
+208,planeta_sushi_almaty_tazhibaevoj_184,Планета суши,https://eda.yandex.kz/almaty/r/planeta_sushi_almaty_tazhibaevoj_184,yandex,ready
+209,362358178,Угорь темпура,https://eda.yandex.kz/almaty/r/362358178,yandex,ready
+210,362371843,Филадельфия с огурцом,https://eda.yandex.kz/almaty/r/362371843,yandex,ready
+211,362364813,Ассорти,https://eda.yandex.kz/almaty/r/362364813,yandex,ready
+212,362371308,Канада маки,https://eda.yandex.kz/almaty/r/362371308,yandex,ready
+213,362358198,Темпура с креветкой,https://eda.yandex.kz/almaty/r/362358198,yandex,ready
+214,3002358346,Комбо master,https://eda.yandex.kz/almaty/r/3002358346,yandex,ready
+215,3002358943,Крылышки S,https://eda.yandex.kz/almaty/r/3002358943,yandex,ready
+216,3002375847,Фри,https://eda.yandex.kz/almaty/r/3002375847,yandex,ready
+217,asimaki_fq4x9,Asimaki,https://eda.yandex.kz/almaty/r/asimaki_fq4x9,yandex,ready
+218,3017892846,Кимпаб с курицей,https://eda.yandex.kz/almaty/r/3017892846,yandex,ready
+219,3017891801,Суши хот-дог ,https://eda.yandex.kz/almaty/r/3017891801,yandex,ready
+220,3018011609,Чука ролл Грин маки,https://eda.yandex.kz/almaty/r/3018011609,yandex,ready
+221,3017999237,Снежный краб маки ,https://eda.yandex.kz/almaty/r/3017999237,yandex,ready
+222,3017998776, Филадельфия в кунжуте ,https://eda.yandex.kz/almaty/r/3017998776,yandex,ready
+223,sushi__rolls_mikrorajon_mamyr1_8a,Sushi & Roll's,https://eda.yandex.kz/almaty/r/sushi__rolls_mikrorajon_mamyr1_8a,yandex,ready
+224,3008719293,Аляска (жареные),https://eda.yandex.kz/almaty/r/3008719293,yandex,ready
+225,3008719300,Кукси,https://eda.yandex.kz/almaty/r/3008719300,yandex,ready
+226,3008719337,Удон с морепродуктами,https://eda.yandex.kz/almaty/r/3008719337,yandex,ready
+227,3008719340,Тирамису,https://eda.yandex.kz/almaty/r/3008719340,yandex,ready
+228,3008719249,Тигр,https://eda.yandex.kz/almaty/r/3008719249,yandex,ready
+229,veselyj_nindzya_afuvt,Веселый ниндзя,https://eda.yandex.kz/almaty/r/veselyj_nindzya_afuvt,yandex,ready
+230,1994153615,Запеченный с лососем,https://eda.yandex.kz/almaty/r/1994153615,yandex,ready
+231,1994153200,Калифорния классик,https://eda.yandex.kz/almaty/r/1994153200,yandex,ready
+232,1994153685,Калифорния темпура,https://eda.yandex.kz/almaty/r/1994153685,yandex,ready
+233,1994153605,Запеченный с угрем,https://eda.yandex.kz/almaty/r/1994153605,yandex,ready
+234,1994153600,Запеченный ролл с креветкой,https://eda.yandex.kz/almaty/r/1994153600,yandex,ready
+235,semga_3jzq5,Semga Sushi,https://eda.yandex.kz/almaty/r/semga_3jzq5,yandex,ready
+236,2062413068,Сет Япония,https://eda.yandex.kz/almaty/r/2062413068,yandex,ready
+237,2062413073,Сет Берлин,https://eda.yandex.kz/almaty/r/2062413073,yandex,ready
+238,2062413083,Сет Дубай,https://eda.yandex.kz/almaty/r/2062413083,yandex,ready
+239,2062413053,Сет Париж,https://eda.yandex.kz/almaty/r/2062413053,yandex,ready
+240,2062413078,Сет Шанхай,https://eda.yandex.kz/almaty/r/2062413078,yandex,ready
+241,sushimastera,Сушимастера,https://eda.yandex.kz/almaty/r/sushimastera,yandex,ready
+242,986471551,Ролл Филадельфия Хот,https://eda.yandex.kz/almaty/r/986471551,yandex,ready
+243,986471896,Чикен крылышки,https://eda.yandex.kz/almaty/r/986471896,yandex,ready
+244,986471721,Сет на Двоих,https://eda.yandex.kz/almaty/r/986471721,yandex,ready
+245,986471786,Пицца Грибная,https://eda.yandex.kz/almaty/r/986471786,yandex,ready
+246,1997390725,Комбо Байзакова,https://eda.yandex.kz/almaty/r/1997390725,yandex,ready
+247,3011539637,Суши креветка с трюфельной пастой,https://eda.yandex.kz/almaty/r/3011539637,yandex,ready
+248,3011539581,Суши лосось авокадо,https://eda.yandex.kz/almaty/r/3011539581,yandex,ready
+249,3011539638,Суши креветка спайси,https://eda.yandex.kz/almaty/r/3011539638,yandex,ready
+250,3011539582,Суши тунец еллоуфин ,https://eda.yandex.kz/almaty/r/3011539582,yandex,ready
+251,3011539611,Суши сет Max,https://eda.yandex.kz/almaty/r/3011539611,yandex,ready
+252,okadzaki_r7bh4,Okadzaki,https://eda.yandex.kz/almaty/r/okadzaki_r7bh4,yandex,ready
+253,3017721586,Гункан с креветками,https://eda.yandex.kz/almaty/r/3017721586,yandex,ready
+254,3024891321,Суши-бургер с курицей,https://eda.yandex.kz/almaty/r/3024891321,yandex,ready
+255,3024891320,Суши-бургер с копченой семгой,https://eda.yandex.kz/almaty/r/3024891320,yandex,ready
+256,3028764799,Суши-донер темпура,https://eda.yandex.kz/almaty/r/3028764799,yandex,ready
+257,3024891322,Суши-бургер с креветками,https://eda.yandex.kz/almaty/r/3024891322,yandex,ready
+258,sushibox_gqaoe,Sushibox,https://eda.yandex.kz/almaty/r/sushibox_gqaoe,yandex,ready
+259,3005236603,Суши-дог Окунь,https://eda.yandex.kz/almaty/r/3005236603,yandex,ready
+260,3005236600,Суши-дог лосось,https://eda.yandex.kz/almaty/r/3005236600,yandex,ready
+261,1993770645,Пицца Сушибокс,https://eda.yandex.kz/almaty/r/1993770645,yandex,ready
+262,3005236598,Суши-бургер лосось-краб,https://eda.yandex.kz/almaty/r/3005236598,yandex,ready
+263,3005236599,Суши-бургер Окунь и краб,https://eda.yandex.kz/almaty/r/3005236599,yandex,ready
+264,chaspik_sushi,Часпик Суши,https://eda.yandex.kz/almaty/r/chaspik_sushi,yandex,ready
+265,3021386509,Цезарь темпура,https://eda.yandex.kz/almaty/r/3021386509,yandex,ready
+266,3021386504,Цезарь запеченный,https://eda.yandex.kz/almaty/r/3021386504,yandex,ready
+267,3021301738,Филадельфия,https://eda.yandex.kz/almaty/r/3021301738,yandex,ready
+268,3021386508,Калифорния запеченный,https://eda.yandex.kz/almaty/r/3021386508,yandex,ready
+269,3021301744,Сяке темпура,https://eda.yandex.kz/almaty/r/3021301744,yandex,ready
+270,fruktomaniya,Фруктомания,https://eda.yandex.kz/almaty/r/fruktomaniya,yandex,ready
+271,b82d1ac0-2969-4605-8010-042d5eb478cc,Сушенный Дыня кубик,https://eda.yandex.kz/almaty/r/b82d1ac0-2969-4605-8010-042d5eb478cc,yandex,ready
+272,393f42ba-b53a-4121-9e80-e9d1acec7617,Сушенный Инжир Турция ,https://eda.yandex.kz/almaty/r/393f42ba-b53a-4121-9e80-e9d1acec7617,yandex,ready
+273,3010073779,Америка ролл,https://eda.yandex.kz/almaty/r/3010073779,yandex,ready
+274,3010073867,Унаги темпура ролл,https://eda.yandex.kz/almaty/r/3010073867,yandex,ready
+275,3010074024,Эби темпура,https://eda.yandex.kz/almaty/r/3010074024,yandex,ready
+276,3010073801,Сяке темпура,https://eda.yandex.kz/almaty/r/3010073801,yandex,ready
+277,3010073807,Дракон ролл,https://eda.yandex.kz/almaty/r/3010073807,yandex,ready
+278,maido,Maido,https://eda.yandex.kz/almaty/r/maido,yandex,ready
+279,3025020896,Дракон,https://eda.yandex.kz/almaty/r/3025020896,yandex,ready
+280,3025020904,Аляска,https://eda.yandex.kz/almaty/r/3025020904,yandex,ready
+281,3025020893,Калифорния с креветкой,https://eda.yandex.kz/almaty/r/3025020893,yandex,ready
+282,3025020898,Овощной Ролл,https://eda.yandex.kz/almaty/r/3025020898,yandex,ready
+283,3025020894,Сливочный ,https://eda.yandex.kz/almaty/r/3025020894,yandex,ready
+284,wok_wok_tgpkn,Wok wok,https://eda.yandex.kz/almaty/r/wok_wok_tgpkn,yandex,ready
+285,3024557969,Суши Угорь,https://eda.yandex.kz/almaty/r/3024557969,yandex,ready
+286,3024557966,Суши Лосось,https://eda.yandex.kz/almaty/r/3024557966,yandex,ready
+287,3024557970, Суши Креветка,https://eda.yandex.kz/almaty/r/3024557970,yandex,ready
+288,3024558036,Запеченная спайси креветка,https://eda.yandex.kz/almaty/r/3024558036,yandex,ready
+289,3024557968,Спайси угорь,https://eda.yandex.kz/almaty/r/3024557968,yandex,ready
+290,ocean_basket_rozybakieva_247a,Ocean Basket,https://eda.yandex.kz/almaty/r/ocean_basket_rozybakieva_247a,yandex,ready
+291,3000960196,Salmon rainbow rolls,https://eda.yandex.kz/almaty/r/3000960196,yandex,ready
+292,2085498403,Гункан Салмон роуз,https://eda.yandex.kz/almaty/r/2085498403,yandex,ready
+293,3029059707,Суши-платер и Borjomi Limonati,https://eda.yandex.kz/almaty/r/3029059707,yandex,ready
+294,2085498418,Суши нигири Лосось,https://eda.yandex.kz/almaty/r/2085498418,yandex,ready
+295,tamakiwok,Tamaki Wok & Pasta,https://eda.yandex.kz/almaty/r/tamakiwok,yandex,ready
+296,3021533080,Суши хот-дог с креветкой ,https://eda.yandex.kz/almaty/r/3021533080,yandex,ready
+297,3021533061,Суши хот-дог с курицей ,https://eda.yandex.kz/almaty/r/3021533061,yandex,ready
+298,3021533060,Суши хот-дог с лососем ,https://eda.yandex.kz/almaty/r/3021533060,yandex,ready
+299,3026264567,Суши бургер с лососем,https://eda.yandex.kz/almaty/r/3026264567,yandex,ready
+300,3026294574,Суши бургер с креветкой ,https://eda.yandex.kz/almaty/r/3026294574,yandex,ready
+301,bahandi_kz_yzjdb,Bahandi,https://eda.yandex.kz/almaty/r/bahandi_kz_yzjdb,yandex,ready
+302,3013332071,Burger beef,https://eda.yandex.kz/almaty/r/3013332071,yandex,ready
+303,3013332075,Cheese Burger beef х2,https://eda.yandex.kz/almaty/r/3013332075,yandex,ready
+304,3013332079,Burger beef х2,https://eda.yandex.kz/almaty/r/3013332079,yandex,ready
+305,3013332072,Burger chicken,https://eda.yandex.kz/almaty/r/3013332072,yandex,ready
+306,3013332074,Cheese Burger chicken,https://eda.yandex.kz/almaty/r/3013332074,yandex,ready
+307,salam_bro_ikbvj,Salam Bro,https://eda.yandex.kz/almaty/r/salam_bro_ikbvj,yandex,ready
+308,3026654606,Нано бургер говяжий,https://eda.yandex.kz/almaty/r/3026654606,yandex,ready
+309,3026654607,Нано бургер куриный,https://eda.yandex.kz/almaty/r/3026654607,yandex,ready
+310,1405546758,Криспи Чикен,https://eda.yandex.kz/almaty/r/1405546758,yandex,ready
+311,3027001218,Наггетс бургер с сыром комбо,https://eda.yandex.kz/almaty/r/3027001218,yandex,ready
+312,1405546818,Чизбургер,https://eda.yandex.kz/almaty/r/1405546818,yandex,ready
+313,3029318160,Хэппи Бургеры,https://eda.yandex.kz/almaty/r/3029318160,yandex,ready
+314,1405546753,Воппер,https://eda.yandex.kz/almaty/r/1405546753,yandex,ready
+315,brodvej_burger_fndls,Broadway Burger,https://eda.yandex.kz/almaty/r/brodvej_burger_fndls,yandex,ready
+316,3027141567,Классический бургер,https://eda.yandex.kz/almaty/r/3027141567,yandex,ready
+317,3027141556,Халапеньо бургер,https://eda.yandex.kz/almaty/r/3027141556,yandex,ready
+318,3027141555,Трипл смаш бургер,https://eda.yandex.kz/almaty/r/3027141555,yandex,ready
+319,3027141562,Очень сырный бургер,https://eda.yandex.kz/almaty/r/3027141562,yandex,ready
+320,3027141561,Бургер Оклахома брискет смэш,https://eda.yandex.kz/almaty/r/3027141561,yandex,ready
+321,wendys_3gvdh,Wendy's,https://eda.yandex.kz/almaty/r/wendys_3gvdh,yandex,ready
+322,3009262774,Тост с говяжьим беконом,https://eda.yandex.kz/almaty/r/3009262774,yandex,ready
+323,3009262770,Биффонатор,https://eda.yandex.kz/almaty/r/3009262770,yandex,ready
+324,3016864264,Комбо Халапеньо Чикен Бургер,https://eda.yandex.kz/almaty/r/3016864264,yandex,ready
+325,3009262772,Wendy's,https://eda.yandex.kz/almaty/r/3009262772,yandex,ready
+326,3009262721,Криспи Чикен,https://eda.yandex.kz/almaty/r/3009262721,yandex,ready
+327,3024079694,Мини Чизбургер Кетчуп,https://eda.yandex.kz/almaty/r/3024079694,yandex,ready
+328,2084180349,Комбо 3,https://eda.yandex.kz/almaty/r/2084180349,yandex,ready
+329,2084180359,Классический бауырдак с курицей,https://eda.yandex.kz/almaty/r/2084180359,yandex,ready
+330,2084180354,Классический бауырдак с говядиной,https://eda.yandex.kz/almaty/r/2084180354,yandex,ready
+331,2084180364,Комбо 4,https://eda.yandex.kz/almaty/r/2084180364,yandex,ready
+332,2084180339,Комбо 7,https://eda.yandex.kz/almaty/r/2084180339,yandex,ready
+333,coco,Coco,https://eda.yandex.kz/almaty/r/coco,yandex,ready
+334,3027163923,Халапеньо бургер,https://eda.yandex.kz/almaty/r/3027163923,yandex,ready
+335,3027163901,Кочхуджан бургер,https://eda.yandex.kz/almaty/r/3027163901,yandex,ready
+336,3027163959,Сосо бургер,https://eda.yandex.kz/almaty/r/3027163959,yandex,ready
+337,3027163914,Эми бургер,https://eda.yandex.kz/almaty/r/3027163914,yandex,ready
+338,3027163952,Азиатский Бургер,https://eda.yandex.kz/almaty/r/3027163952,yandex,ready
+339,im_q8hs4,I'M Restaurants,https://eda.yandex.kz/almaty/r/im_q8hs4,yandex,ready
+340,3023431241,Чикен Тейсти Джуниор,https://eda.yandex.kz/almaty/r/3023431241,yandex,ready
+341,3023544232,Smoky Samurai,https://eda.yandex.kz/almaty/r/3023544232,yandex,ready
+342,3023173978,Чизбургер,https://eda.yandex.kz/almaty/r/3023173978,yandex,ready
+343,3023173974,Чикен Классик,https://eda.yandex.kz/almaty/r/3023173974,yandex,ready
+344,3023173976,Биф Тейсти,https://eda.yandex.kz/almaty/r/3023173976,yandex,ready
+345,hardees_mega_center_rozybakieva_247a,Hardee's Mega Almaty,https://eda.yandex.kz/almaty/r/hardees_mega_center_rozybakieva_247a,yandex,ready
+346,3026004637,Трипл Биг Бургер,https://eda.yandex.kz/almaty/r/3026004637,yandex,ready
+347,3026004613,Трипл Халапеньо Бургер,https://eda.yandex.kz/almaty/r/3026004613,yandex,ready
+348,3026004641,Трипл Портобелло Машрум Бургер,https://eda.yandex.kz/almaty/r/3026004641,yandex,ready
+349,3026004612,Мега Стар Бургер,https://eda.yandex.kz/almaty/r/3026004612,yandex,ready
+350,space_h75t4,Space,https://eda.yandex.kz/almaty/r/space_h75t4,yandex,ready
+351,3012815380,Биф бургер с рваным говяжьим ребром,https://eda.yandex.kz/almaty/r/3012815380,yandex,ready
+352,3012815367,Чикен бургер,https://eda.yandex.kz/almaty/r/3012815367,yandex,ready
+353,3012815385,Чикен бургер,https://eda.yandex.kz/almaty/r/3012815385,yandex,ready
+354,3012815387,Биф бургер,https://eda.yandex.kz/almaty/r/3012815387,yandex,ready
+355,3012815396,Биф бургер двойной,https://eda.yandex.kz/almaty/r/3012815396,yandex,ready
+356,yumyum_fox,Yumyum fox,https://eda.yandex.kz/almaty/r/yumyum_fox,yandex,ready
+357,3029286546,Гамбургер куриный,https://eda.yandex.kz/almaty/r/3029286546,yandex,ready
+358,3029286497,Гамбургер говяжий,https://eda.yandex.kz/almaty/r/3029286497,yandex,ready
+359,3029286500,Двойной говяжий гамбургер ,https://eda.yandex.kz/almaty/r/3029286500,yandex,ready
+360,3029286551,Гамбургер куриный двоной,https://eda.yandex.kz/almaty/r/3029286551,yandex,ready
+361,3029286739,Криспи чикен Fox,https://eda.yandex.kz/almaty/r/3029286739,yandex,ready
+362,the_burger_by_havakand,The burger,https://eda.yandex.kz/almaty/r/the_burger_by_havakand,yandex,ready
+363,3029360188,Халапеньо,https://eda.yandex.kz/almaty/r/3029360188,yandex,ready
+364,3029360191,Трюфель,https://eda.yandex.kz/almaty/r/3029360191,yandex,ready
+365,3029360194,Классик,https://eda.yandex.kz/almaty/r/3029360194,yandex,ready
+366,3029360193,Оригинал,https://eda.yandex.kz/almaty/r/3029360193,yandex,ready
+367,3029360195,Онион,https://eda.yandex.kz/almaty/r/3029360195,yandex,ready
+368,tanuki_hofrx,Тануки,https://eda.yandex.kz/almaty/r/tanuki_hofrx,yandex,ready
+369,3023336364,Бургер с курицей и картошкой фри,https://eda.yandex.kz/almaty/r/3023336364,yandex,ready
+370,3023336407,Японский мини-бургер,https://eda.yandex.kz/almaty/r/3023336407,yandex,ready
+371,3023336315,Kids Box с куриным бургером (с игрушкой),https://eda.yandex.kz/almaty/r/3023336315,yandex,ready
+372,issmile,Smile s,https://eda.yandex.kz/almaty/r/issmile,yandex,ready
+373,3016890868,Chicken бургер комбо,https://eda.yandex.kz/almaty/r/3016890868,yandex,ready
+374,3016890822,Cheese бургер комбо,https://eda.yandex.kz/almaty/r/3016890822,yandex,ready
+375,3016890987,Cheese бургер,https://eda.yandex.kz/almaty/r/3016890987,yandex,ready
+376,3016890880,Chicken бургер,https://eda.yandex.kz/almaty/r/3016890880,yandex,ready
+377,3016890869,Bbq smile,https://eda.yandex.kz/almaty/r/3016890869,yandex,ready
+378,mangal_burger_h67j8,Mangal Burger,https://eda.yandex.kz/almaty/r/mangal_burger_h67j8,yandex,ready
+379,3029497218,Burger beef,https://eda.yandex.kz/almaty/r/3029497218,yandex,ready
+380,3029497206,Mix Cheese Burger,https://eda.yandex.kz/almaty/r/3029497206,yandex,ready
+381,3029497217,Cheese Burger chicken x2,https://eda.yandex.kz/almaty/r/3029497217,yandex,ready
+382,3029497221,Burger chicken x2,https://eda.yandex.kz/almaty/r/3029497221,yandex,ready
+383,3029497195,Burger beef x2,https://eda.yandex.kz/almaty/r/3029497195,yandex,ready
+384,bochonok,Бочонок,https://eda.yandex.kz/almaty/r/bochonok,yandex,ready
+385,3006176657,Бургер из мраморной говядины,https://eda.yandex.kz/almaty/r/3006176657,yandex,ready
+386,3026184037,Бургер черри блючиз,https://eda.yandex.kz/almaty/r/3026184037,yandex,ready
+387,5000000019100257,Чикен Бургер с огурцами в бурбоне,https://eda.yandex.kz/almaty/r/5000000019100257,yandex,ready
+388,pelmen_3tmzj,Пельмень,https://eda.yandex.kz/almaty/r/pelmen_3tmzj,yandex,ready
+389,3001204072,Бургер с котлетой из курочки,https://eda.yandex.kz/almaty/r/3001204072,yandex,ready
+390,3001204084,Бургер с котлетой из телятины,https://eda.yandex.kz/almaty/r/3001204084,yandex,ready
+391,kafe_mars,Марс,https://eda.yandex.kz/almaty/r/kafe_mars,yandex,ready
+392,5000000008232932,Ти-бон на мангале,https://eda.yandex.kz/almaty/r/5000000008232932,yandex,ready
+393,5000000008218102,Люля-кебаб в оболочке,https://eda.yandex.kz/almaty/r/5000000008218102,yandex,ready
+394,2037582779,Форель,https://eda.yandex.kz/almaty/r/2037582779,yandex,ready
+395,5000000008216042,Антрекот из баранины,https://eda.yandex.kz/almaty/r/5000000008216042,yandex,ready
+396,5000000008232937,Сёмга,https://eda.yandex.kz/almaty/r/5000000008232937,yandex,ready
+397,3009462716,Шашлык кавказский,https://eda.yandex.kz/almaty/r/3009462716,yandex,ready
+398,3009462739,Шашлык люля-кебаб,https://eda.yandex.kz/almaty/r/3009462739,yandex,ready
+399,3009462759,Шашлык печень в оболочке,https://eda.yandex.kz/almaty/r/3009462759,yandex,ready
+400,3014893791,Шашлык овощной,https://eda.yandex.kz/almaty/r/3014893791,yandex,ready
+401,3009462820,Шашлык из почек,https://eda.yandex.kz/almaty/r/3009462820,yandex,ready
+402,altyn_eumtk,Altyn Altai,https://eda.yandex.kz/almaty/r/altyn_eumtk,yandex,ready
+403,1488875974,Баранина,https://eda.yandex.kz/almaty/r/1488875974,yandex,ready
+404,1488875969,Окорочка,https://eda.yandex.kz/almaty/r/1488875969,yandex,ready
+405,1488875979,Крылышки,https://eda.yandex.kz/almaty/r/1488875979,yandex,ready
+406,1488876004,Шампиньоны,https://eda.yandex.kz/almaty/r/1488876004,yandex,ready
+407,1488875984,Люля-кебаб,https://eda.yandex.kz/almaty/r/1488875984,yandex,ready
+408,esmeralda,Esmeralda,https://eda.yandex.kz/almaty/r/esmeralda,yandex,ready
+409,2010236999,Бараний деликатес,https://eda.yandex.kz/almaty/r/2010236999,yandex,ready
+410,2010237084,Шашлык из куриного филе,https://eda.yandex.kz/almaty/r/2010237084,yandex,ready
+411,5000000013931672,Ассорти шашлыков большое,https://eda.yandex.kz/almaty/r/5000000013931672,yandex,ready
+412,5000000013931917,Ассорти шашлыков маленькое,https://eda.yandex.kz/almaty/r/5000000013931917,yandex,ready
+413,2026440154,Шашлык из сёмги,https://eda.yandex.kz/almaty/r/2026440154,yandex,ready
+414,sahlii,Sahli,https://eda.yandex.kz/almaty/r/sahlii,yandex,ready
+415,3025149782,Ассорти из шашлыков малое,https://eda.yandex.kz/almaty/r/3025149782,yandex,ready
+416,3024349328,Антрекот ,https://eda.yandex.kz/almaty/r/3024349328,yandex,ready
+417,3025149842,Ассорти из шашлыков среднее,https://eda.yandex.kz/almaty/r/3025149842,yandex,ready
+418,3024349323,Баранина,https://eda.yandex.kz/almaty/r/3024349323,yandex,ready
+419,3024349334,Печень в оболочке,https://eda.yandex.kz/almaty/r/3024349334,yandex,ready
+420,3001687314,Кёфте куриные,https://eda.yandex.kz/almaty/r/3001687314,yandex,ready
+421,3001687313,Изгара кёфте,https://eda.yandex.kz/almaty/r/3001687313,yandex,ready
+422,3001687393,Шашлык ассорти,https://eda.yandex.kz/almaty/r/3001687393,yandex,ready
+423,3020554875,Шашлык из куриных крылышек,https://eda.yandex.kz/almaty/r/3020554875,yandex,ready
+424,3001687396,Шашлык на компанию,https://eda.yandex.kz/almaty/r/3001687396,yandex,ready
+425,gaziza_cafe,Gaziza,https://eda.yandex.kz/almaty/r/gaziza_cafe,yandex,ready
+426,2019685429,Куриное филе,https://eda.yandex.kz/almaty/r/2019685429,yandex,ready
+427,2019685494,Красный соус,https://eda.yandex.kz/almaty/r/2019685494,yandex,ready
+428,2019685414,Баранина,https://eda.yandex.kz/almaty/r/2019685414,yandex,ready
+429,2019685444,Печень в оболочке,https://eda.yandex.kz/almaty/r/2019685444,yandex,ready
+430,2019685459,Утка,https://eda.yandex.kz/almaty/r/2019685459,yandex,ready
+431,3017198203,Шашлык из куриного филе,https://eda.yandex.kz/almaty/r/3017198203,yandex,ready
+432,3017198206,Шашлык из ягненка,https://eda.yandex.kz/almaty/r/3017198206,yandex,ready
+433,3017198202,Шашлык из куриных крыльев,https://eda.yandex.kz/almaty/r/3017198202,yandex,ready
+434,3017198273,Шашлык из шампиньонов,https://eda.yandex.kz/almaty/r/3017198273,yandex,ready
+435,3017198207,Шашлык из телятины,https://eda.yandex.kz/almaty/r/3017198207,yandex,ready
+436,medved_traktir,Трактир Медведь,https://eda.yandex.kz/almaty/r/medved_traktir,yandex,ready
+437,997401222,Курица,https://eda.yandex.kz/almaty/r/997401222,yandex,ready
+438,997379997,Шашлык Медведь,https://eda.yandex.kz/almaty/r/997379997,yandex,ready
+439,997401227,Крылышки,https://eda.yandex.kz/almaty/r/997401227,yandex,ready
+440,997401237,Шампиньоны,https://eda.yandex.kz/almaty/r/997401237,yandex,ready
+441,997380002,Баранина,https://eda.yandex.kz/almaty/r/997380002,yandex,ready
+442,lee_house,Lee House,https://eda.yandex.kz/almaty/r/lee_house,yandex,ready
+443,2019705384,Семечки,https://eda.yandex.kz/almaty/r/2019705384,yandex,ready
+444,2019707099,Пан Пан чикен,https://eda.yandex.kz/almaty/r/2019707099,yandex,ready
+445,2019707094,Лепешка на мангале,https://eda.yandex.kz/almaty/r/2019707094,yandex,ready
+446,2019707104,Яннем чикен,https://eda.yandex.kz/almaty/r/2019707104,yandex,ready
+447,2019705404,Утка,https://eda.yandex.kz/almaty/r/2019705404,yandex,ready
+448,3001690470,Антрекот из баранины,https://eda.yandex.kz/almaty/r/3001690470,yandex,ready
+449,3026240390,Ассорти из шашлыков,https://eda.yandex.kz/almaty/r/3026240390,yandex,ready
+450,3026240412,Шашлык из печени,https://eda.yandex.kz/almaty/r/3026240412,yandex,ready
+451,3001690466,Шашлык из курицы,https://eda.yandex.kz/almaty/r/3001690466,yandex,ready
+452,3001690469,Шашлык из баранины,https://eda.yandex.kz/almaty/r/3001690469,yandex,ready
+453,belyj_zhuravl_7r63q,Белый Журавль,https://eda.yandex.kz/almaty/r/belyj_zhuravl_7r63q,yandex,ready
+454,3012396087,Жигар,https://eda.yandex.kz/almaty/r/3012396087,yandex,ready
+455,3012396097,Люля-кебаб из баранины,https://eda.yandex.kz/almaty/r/3012396097,yandex,ready
+456,3012396099,Соус к шашлыку,https://eda.yandex.kz/almaty/r/3012396099,yandex,ready
+457,3012396094,Свинина,https://eda.yandex.kz/almaty/r/3012396094,yandex,ready
+458,daredzhani_navoi_328,Дареджани,https://eda.yandex.kz/almaty/r/daredzhani_navoi_328,yandex,ready
+459,3027144926,Шашлык из курицы с картофелем фри,https://eda.yandex.kz/almaty/r/3027144926,yandex,ready
+460,3029634619,Ассорти шашлыков,https://eda.yandex.kz/almaty/r/3029634619,yandex,ready
+461,3025303548,Шашлык из куриного филе,https://eda.yandex.kz/almaty/r/3025303548,yandex,ready
+462,3027177780,Фарш рулет большой ,https://eda.yandex.kz/almaty/r/3027177780,yandex,ready
+463,3027177778,Овощной шашлык,https://eda.yandex.kz/almaty/r/3027177778,yandex,ready
+464,3027177777,Фарш,https://eda.yandex.kz/almaty/r/3027177777,yandex,ready
+465,3027177785,Кусковой из баранины ,https://eda.yandex.kz/almaty/r/3027177785,yandex,ready
+466,3027177783,Фарш рулет маленький ,https://eda.yandex.kz/almaty/r/3027177783,yandex,ready
+467,pavlin_mavlin_frdm7,Павлин Мавлин,https://eda.yandex.kz/almaty/r/pavlin_mavlin_frdm7,yandex,ready
+468,3016347775,Бараньи семечки,https://eda.yandex.kz/almaty/r/3016347775,yandex,ready
+469,3016347947,Люля из курицы,https://eda.yandex.kz/almaty/r/3016347947,yandex,ready
+470,3016347946,Шашлык из куриного филе,https://eda.yandex.kz/almaty/r/3016347946,yandex,ready
+471,3017070293,Шашлык овощной,https://eda.yandex.kz/almaty/r/3017070293,yandex,ready
+472,3017070290, Шашлык из почек,https://eda.yandex.kz/almaty/r/3017070290,yandex,ready
+473,3022447461,Шашлыки из креветок на гриле,https://eda.yandex.kz/almaty/r/3022447461,yandex,ready
+474,9ee4b48c-9b93-49c3-a555-d9d00cb2fb8e,Шашлык маринованый из свинины вес,https://eda.yandex.kz/almaty/r/9ee4b48c-9b93-49c3-a555-d9d00cb2fb8e,yandex,ready
+475,b41d6b05-0b3f-4c1f-a348-3f0a12b2170a,Сухарики Flint шашлык 110 гр,https://eda.yandex.kz/almaty/r/b41d6b05-0b3f-4c1f-a348-3f0a12b2170a,yandex,ready
+476,f1dcb3ce-ddac-46ad-b0c7-065232d16f0d,Соус З Желания К шашлыку 250 гр,https://eda.yandex.kz/almaty/r/f1dcb3ce-ddac-46ad-b0c7-065232d16f0d,yandex,ready
+477,0907a66e-48b9-4ff5-988e-3577a292614c,Сухарики Flint со вкусом шашлыка 190 г,https://eda.yandex.kz/almaty/r/0907a66e-48b9-4ff5-988e-3577a292614c,yandex,ready
+478,636a8353-8c3a-4c18-9cd4-221c1546a9b7,ЧИПСЫ ШАШЛЫК LAYS 140Г,https://eda.yandex.kz/almaty/r/636a8353-8c3a-4c18-9cd4-221c1546a9b7,yandex,ready
+479,suli_da_guli_czx3q,Suli da guli 7hills,https://eda.yandex.kz/almaty/r/suli_da_guli_czx3q,yandex,ready
+480,3027303542,Шашлык из баранины,https://eda.yandex.kz/almaty/r/3027303542,yandex,ready
+481,3027303508,Шашлык из шампиньонов,https://eda.yandex.kz/almaty/r/3027303508,yandex,ready
+482,3027303554,Шашлык из овощей,https://eda.yandex.kz/almaty/r/3027303554,yandex,ready
+483,3027303571,Шашлык из куриного филе,https://eda.yandex.kz/almaty/r/3027303571,yandex,ready
+484,qazaq_7wxtk,Qazaq kebab,https://eda.yandex.kz/almaty/r/qazaq_7wxtk,yandex,ready
+485,3023702771,Люля-кебаб из баранины,https://eda.yandex.kz/almaty/r/3023702771,yandex,ready
+486,3023702778,Люля-кебаб из говядины BBQ,https://eda.yandex.kz/almaty/r/3023702778,yandex,ready
+487,3023702770,Люля-кебаб по-ташкентски,https://eda.yandex.kz/almaty/r/3023702770,yandex,ready
+488,3023702774,Говяжий люля-кебаб с чили,https://eda.yandex.kz/almaty/r/3023702774,yandex,ready
+489,3023702768,Люля-кебаб из говядины,https://eda.yandex.kz/almaty/r/3023702768,yandex,ready
+490,kafe_mizam,Abai's gourmet,https://eda.yandex.kz/almaty/r/kafe_mizam,yandex,ready
+491,5000000004627902,Шашлык из куриного филе,https://eda.yandex.kz/almaty/r/5000000004627902,yandex,ready
+492,5000000004627882,Шашлык из крылышек,https://eda.yandex.kz/almaty/r/5000000004627882,yandex,ready
+493,5000000005109632,Шашлык Гиждуван,https://eda.yandex.kz/almaty/r/5000000005109632,yandex,ready
+494,5000000004627892,Шашлык из баранины,https://eda.yandex.kz/almaty/r/5000000004627892,yandex,ready
+495,5000000004627887,Шашлык из говядины,https://eda.yandex.kz/almaty/r/5000000004627887,yandex,ready
+496,3001204042,Фунчоза в азиатском стиле с куриным филе,https://eda.yandex.kz/almaty/r/3001204042,yandex,ready
+497,3001204117,Фунчоза в азиатском стиле с морепродуктами,https://eda.yandex.kz/almaty/r/3001204117,yandex,ready
+498,3020327685,Медальоны из телятины с овощами и в азиатском соусе,https://eda.yandex.kz/almaty/r/3020327685,yandex,ready
+499,3023336320,Лимонад Азиатские цитрусы,https://eda.yandex.kz/almaty/r/3023336320,yandex,ready
+500,tang_ramen_bar,Tang Ramen Bar,https://eda.yandex.kz/almaty/r/tang_ramen_bar,yandex,ready
+501,1338219799,Азиатские огурцы ,https://eda.yandex.kz/almaty/r/1338219799,yandex,ready
+502,da3b7c6f-2251-4555-9a52-a8cd99988b51,"Sen Soy Соус столовый Wok, 310 г",https://eda.yandex.kz/almaty/r/da3b7c6f-2251-4555-9a52-a8cd99988b51,yandex,ready
+503,02c93ad9-0d0e-4c5d-b7ff-b375b230e392,СОУС OTTOGI ПЕРЦОВАЯ TAE YANG CHO GOCHUJANG 500Г ПЛ/КОНТ,https://eda.yandex.kz/almaty/r/02c93ad9-0d0e-4c5d-b7ff-b375b230e392,yandex,ready
+504,f8a8dbfa-a3f2-4624-b5fa-58a51f9f1470,СОУС ASIAN FUSION ЧИЛИ КИСЛО СЛАДКИЙ ПЭТ/БУТ 250 МЛ,https://eda.yandex.kz/almaty/r/f8a8dbfa-a3f2-4624-b5fa-58a51f9f1470,yandex,ready
+505,9043dd16-d919-4ef4-a39c-2eaf41740bd6,"Соус для яки удон Чим-Чим, 90 гр.",https://eda.yandex.kz/almaty/r/9043dd16-d919-4ef4-a39c-2eaf41740bd6,yandex,ready
+506,70bbabf8-2dc5-4b24-975a-c0ac148516c9,Соус Чим Чим для приготовления свинины в кисло-сладком соусе 150г,https://eda.yandex.kz/almaty/r/70bbabf8-2dc5-4b24-975a-c0ac148516c9,yandex,ready
+507,free__ompany_qxfnk,Free Cоmpany - Hot Point,https://eda.yandex.kz/almaty/r/free__ompany_qxfnk,yandex,ready
+508,3024838192,Азиатская закуска в коробке,https://eda.yandex.kz/almaty/r/3024838192,yandex,ready
+509,c9051323-756f-4e66-81ae-ea136fdb53a3,Соус Чим Чим Кисло-сладкий 300Г,https://eda.yandex.kz/almaty/r/c9051323-756f-4e66-81ae-ea136fdb53a3,yandex,ready
+510,81104c6d-6cb2-4aee-8cbb-6619d89e612e,Соуc Папричи киcло-cладкий 320 г,https://eda.yandex.kz/almaty/r/81104c6d-6cb2-4aee-8cbb-6619d89e612e,yandex,ready
+511,d058eb55-c887-434a-a4e8-47801eb48709,Соус Чим Чим терияки 320 гр,https://eda.yandex.kz/almaty/r/d058eb55-c887-434a-a4e8-47801eb48709,yandex,ready
+512,2a10e8d9ccb34c2aa077c7f236d0938e000200020001,Sen Soy sushi seaweed,https://eda.yandex.kz/almaty/r/2a10e8d9ccb34c2aa077c7f236d0938e000200020001,yandex,ready
+513,bc00e5ca733c4a5da0b782e409a7f6eb000300020000,Nongshim Shin Ramyun noodles,https://eda.yandex.kz/almaty/r/bc00e5ca733c4a5da0b782e409a7f6eb000300020000,yandex,ready
+514,d1a39a23ce3c4fd8a328930336ebded2000300020000,Sen Soy Unagi marinade sauce,https://eda.yandex.kz/almaty/r/d1a39a23ce3c4fd8a328930336ebded2000300020000,yandex,ready
+515,6eee0dd67ab44507bdbcfa0e21d6280f000300020000,Rice with vegetables and chicken,https://eda.yandex.kz/almaty/r/6eee0dd67ab44507bdbcfa0e21d6280f000300020000,yandex,ready
+516,d69c751b1ebf4e81b1a65990ea7c37da000400020002,"Iz Lavki breaded shrimp, 8 pcs.",https://eda.yandex.kz/almaty/r/d69c751b1ebf4e81b1a65990ea7c37da000400020002,yandex,ready
+517,dd9be120-59b5-4b41-af0e-dcf585bdc986,Соус Sen Soy кисло-сладкий 260 г,https://eda.yandex.kz/almaty/r/dd9be120-59b5-4b41-af0e-dcf585bdc986,yandex,ready
+518,55d10b4d-69ad-41d3-bfb6-f6990bb7fa94,Рис Пассим длиннозерный азиатский 800 г,https://eda.yandex.kz/almaty/r/55d10b4d-69ad-41d3-bfb6-f6990bb7fa94,yandex,ready
+519,9150aa21-9038-4d8e-b7d9-b64e7a5d7785,Лазджан Hifood острый 250 г,https://eda.yandex.kz/almaty/r/9150aa21-9038-4d8e-b7d9-b64e7a5d7785,yandex,ready
+520,c44c1e96-c96a-44be-ae01-b7037bb4e240,Заправка Чим-Чим для спаржи корейская 60 г,https://eda.yandex.kz/almaty/r/c44c1e96-c96a-44be-ae01-b7037bb4e240,yandex,ready
+521,1162b72a-448b-4b74-970a-e19dc7e4a2f6,Заправка Чим-Чим для хе из курицы корейская 60 г,https://eda.yandex.kz/almaty/r/1162b72a-448b-4b74-970a-e19dc7e4a2f6,yandex,ready
+522,coffee_original_navoi,Coffee original,https://eda.yandex.kz/almaty/r/coffee_original_navoi,yandex,ready
+523,3029486710,Баклажаны в азиатском соусе с халуми,https://eda.yandex.kz/almaty/r/3029486710,yandex,ready
+524,3029486750,Рис в азиатском стиле,https://eda.yandex.kz/almaty/r/3029486750,yandex,ready
+525,3028738935,Дорадо на гриле в азиатском соусе ,https://eda.yandex.kz/almaty/r/3028738935,yandex,ready
+526,myata_bjvmz,Мята на Алтынсарина,https://eda.yandex.kz/almaty/r/myata_bjvmz,yandex,ready
+527,3018987031,Салат Азиатский с телятиной ,https://eda.yandex.kz/almaty/r/3018987031,yandex,ready
+528,1dadadb1-afd0-4226-97e8-cc1c3391b003,"Суп-основа для Том Ям с кокосовым молоком, 250 мл",https://eda.yandex.kz/almaty/r/1dadadb1-afd0-4226-97e8-cc1c3391b003,yandex,ready
+529,skazki_iz_kastryuli_lvsm4,Сказки из Кастрюли Баганашил,https://eda.yandex.kz/almaty/r/skazki_iz_kastryuli_lvsm4,yandex,ready
+530,3017877628,Сет Азиатский (1чел),https://eda.yandex.kz/almaty/r/3017877628,yandex,ready
+531,nut_79rcj,НУТ Баганашил,https://eda.yandex.kz/almaty/r/nut_79rcj,yandex,ready
+532,3017875298,Сет Азиатский (1чел),https://eda.yandex.kz/almaty/r/3017875298,yandex,ready
+533,lapsha_bar__wok,Lапша Bar & Wok,https://eda.yandex.kz/almaty/r/lapsha_bar__wok,yandex,ready
+534,3024339655,Азиатское мраморное ребро ,https://eda.yandex.kz/almaty/r/3024339655,yandex,ready
+535,d7aa1b42-52bd-46cd-a0c6-d1d4fce913ba,"Соевый соус SEN SOY классический, 1л",https://eda.yandex.kz/almaty/r/d7aa1b42-52bd-46cd-a0c6-d1d4fce913ba,yandex,ready
+536,1f2cd65c-870f-4dac-b9fb-65a750e2b7b5,"Соус Соевый ЮНН, 500 мл",https://eda.yandex.kz/almaty/r/1f2cd65c-870f-4dac-b9fb-65a750e2b7b5,yandex,ready
+537,f8a30d0c-bb4b-4879-912f-afcded1883fa,"Смесь овощная Азиатская с грибами и соусом замороженная, 400г",https://eda.yandex.kz/almaty/r/f8a30d0c-bb4b-4879-912f-afcded1883fa,yandex,ready
+538,42f07c37-ac82-43b0-91ca-a392632f4c7e,Соевый соус Чим-Чим  350гр,https://eda.yandex.kz/almaty/r/42f07c37-ac82-43b0-91ca-a392632f4c7e,yandex,ready
+539,f68ad550-7749-4c55-8908-4a15adea6581,"Соус соевый Sen Soy ""Классический"" 250МЛ",https://eda.yandex.kz/almaty/r/f68ad550-7749-4c55-8908-4a15adea6581,yandex,ready
+540,wok_jvgx2,Wokcoffee,https://eda.yandex.kz/almaty/r/wok_jvgx2,yandex,ready
+541,3025661007,Рис в азиатском стиле с курицей,https://eda.yandex.kz/almaty/r/3025661007,yandex,ready
+542,flirtshopkz,Flirtshop.kz,https://eda.yandex.kz/almaty/r/flirtshopkz,yandex,ready
+543,b1b084bc-0122-4e9a-b9a9-3bd1d8bdb9bd,"Массажное масло с ароматом   Азиатские нотки  Shunga Massage Oil, 240 мл (15.6.37.5)",https://eda.yandex.kz/almaty/r/b1b084bc-0122-4e9a-b9a9-3bd1d8bdb9bd,yandex,ready
+544,2093042287,Суп рыбный по-итальянски,https://eda.yandex.kz/almaty/r/2093042287,yandex,ready
+545,skyberry_xw9vn,Skyberry,https://eda.yandex.kz/almaty/r/skyberry_xw9vn,yandex,ready
+546,3009149822,Итальянский завтрак,https://eda.yandex.kz/almaty/r/3009149822,yandex,ready
+547,coffee_boom_tokni,Coffee BOOM,https://eda.yandex.kz/almaty/r/coffee_boom_tokni,yandex,ready
+548,3024250854,Итальянский завтрак,https://eda.yandex.kz/almaty/r/3024250854,yandex,ready
+549,3029486771,Итальянская фриттата,https://eda.yandex.kz/almaty/r/3029486771,yandex,ready
+550,3029486681,Суп рыбный по-итальянски New,https://eda.yandex.kz/almaty/r/3029486681,yandex,ready
+551,scrocchiarella_kazaxstan_rozybakieva_247a,Perla di Roma,https://eda.yandex.kz/almaty/r/scrocchiarella_kazaxstan_rozybakieva_247a,yandex,ready
+552,2084400275,Итальянский микс-салат со свежими овощами,https://eda.yandex.kz/almaty/r/2084400275,yandex,ready
+553,62f2bcbd-d04c-4dd5-8968-ef82772479f0,Салями Останкино Итальянская сырокопченая 150 г,https://eda.yandex.kz/almaty/r/62f2bcbd-d04c-4dd5-8968-ef82772479f0,yandex,ready
+554,033340b9-841b-41f9-bfe7-a7a29474f446,Чебупицца Горячая Штучка Курочка по-итальянски 300 г,https://eda.yandex.kz/almaty/r/033340b9-841b-41f9-bfe7-a7a29474f446,yandex,ready
+555,b8cb1d86-d527-4ad4-bbcc-f32d54ecffe0,Смесь Мираторг Итальянская замороженная 400 г,https://eda.yandex.kz/almaty/r/b8cb1d86-d527-4ad4-bbcc-f32d54ecffe0,yandex,ready
+556,62404a28-3320-4d23-993a-f75adb5671fd,Кетчуп Heinz Итальянский 320 г,https://eda.yandex.kz/almaty/r/62404a28-3320-4d23-993a-f75adb5671fd,yandex,ready
+557,f3c11fd9-7a2e-45a4-8164-7670779142e0,Колбаса Останкино Салями Итальянская сырокопченая 250 г,https://eda.yandex.kz/almaty/r/f3c11fd9-7a2e-45a4-8164-7670779142e0,yandex,ready
+558,malinamix_,MalinaMix,https://eda.yandex.kz/almaty/r/malinamix_,yandex,ready
+559,3022548711,Итальянская лазанья ,https://eda.yandex.kz/almaty/r/3022548711,yandex,ready
+560,3022380581,Итальянский салат Страчетти,https://eda.yandex.kz/almaty/r/3022380581,yandex,ready
+561,penkafood,PENKA,https://eda.yandex.kz/almaty/r/penkafood,yandex,ready
+562,3007904332,Итальянская паста Четыре сыра,https://eda.yandex.kz/almaty/r/3007904332,yandex,ready
+563,3007904368,Итальянская паста с морепродуктами,https://eda.yandex.kz/almaty/r/3007904368,yandex,ready
+564,3006451875,Итальянский завтрак,https://eda.yandex.kz/almaty/r/3006451875,yandex,ready
+565,09986ec9-45e3-4f62-9214-5ff1cfe9c60e,Каминская А. и.: Итальянский язык без репетитора. Самоучитель итальянского языка,https://eda.yandex.kz/almaty/r/09986ec9-45e3-4f62-9214-5ff1cfe9c60e,yandex,ready
+566,3303eb55-5ba7-4f0d-96b8-85ff4879fc20,Криспы кукурузно-рисовые цельнозерновые Happy crisp Итальянская пицца 50г,https://eda.yandex.kz/almaty/r/3303eb55-5ba7-4f0d-96b8-85ff4879fc20,yandex,ready
+567,3027084392,"Завтрак со страчателлой, с итальянской ветчиной, авокадо, яйцом, фокаччей, итальянской ветчиной",https://eda.yandex.kz/almaty/r/3027084392,yandex,ready
+568,0cc6a43fe2084e438ebc98ac726da053000200020000,Miratorg Italian mix herbs,https://eda.yandex.kz/almaty/r/0cc6a43fe2084e438ebc98ac726da053000200020000,yandex,ready
+569,a943dfa1ab58497798e3c8eebb377be2000300020001,Brand Oil sun-dried Italian-style tomatoes,https://eda.yandex.kz/almaty/r/a943dfa1ab58497798e3c8eebb377be2000300020001,yandex,ready
+570,c37e46f79b2f43988f0e35a46cddd978000300020002,Kotanyi Italian herbs,https://eda.yandex.kz/almaty/r/c37e46f79b2f43988f0e35a46cddd978000300020002,yandex,ready
+571,8f9466c5af544f418805622038a2b85e000300020002,Maggi Italian Herbs seasoning,https://eda.yandex.kz/almaty/r/8f9466c5af544f418805622038a2b85e000300020002,yandex,ready
+572,107e9faa7b3c4f4ab0e991eecc9e16ae000300020000,Kotanyi Italian herbs,https://eda.yandex.kz/almaty/r/107e9faa7b3c4f4ab0e991eecc9e16ae000300020000,yandex,ready
+573,the_39d7k,The pizza,https://eda.yandex.kz/almaty/r/the_39d7k,yandex,ready
+574,3020540906,Итальянская,https://eda.yandex.kz/almaty/r/3020540906,yandex,ready
+575,764fa985-45b1-4e5b-8741-86819265d0f5,Соус томатный с итальянскими травами,https://eda.yandex.kz/almaty/r/764fa985-45b1-4e5b-8741-86819265d0f5,yandex,ready
+576,0ebcdab7-3c1f-438f-8c33-da334bb0f8bf,"Хлебные палочки ""Сушка итальянская"", 200 г",https://eda.yandex.kz/almaty/r/0ebcdab7-3c1f-438f-8c33-da334bb0f8bf,yandex,ready
+577,66933420-7d58-4728-a440-9d3d0dfb9908,"Приправа ""Паста карбонара по-итальянски""",https://eda.yandex.kz/almaty/r/66933420-7d58-4728-a440-9d3d0dfb9908,yandex,ready
+578,621dd243-949e-47ad-b2f2-99820e8e5d24,"Итальянские травы, 12 г",https://eda.yandex.kz/almaty/r/621dd243-949e-47ad-b2f2-99820e8e5d24,yandex,ready
+579,d61ae7bb-2517-40ed-ac79-7a072d7d1b94,"Кофе жареный молотый ""Итальянский завтрак""",https://eda.yandex.kz/almaty/r/d61ae7bb-2517-40ed-ac79-7a072d7d1b94,yandex,ready
+580,craftman_59nhk,КРАФТ MAN,https://eda.yandex.kz/almaty/r/craftman_59nhk,yandex,ready
+581,5f930fe8-a8bf-4f5b-a3ee-a70e0f22f0fa,Вино Итальянское красное полусладкое,https://eda.yandex.kz/almaty/r/5f930fe8-a8bf-4f5b-a3ee-a70e0f22f0fa,yandex,ready
+582,5b6651b4-3ce6-4f76-a6bc-b301aad580ed,Вино Итальянское красное,https://eda.yandex.kz/almaty/r/5b6651b4-3ce6-4f76-a6bc-b301aad580ed,yandex,ready
+583,7ebd8b2b-db88-47f3-a5fc-db454becce41,Криспы HAPPY CRISP кукурузно-рисовые итальянская пицца 50 г,https://eda.yandex.kz/almaty/r/7ebd8b2b-db88-47f3-a5fc-db454becce41,yandex,ready
+584,bcd601e2-1fa6-490b-9921-14a2d7bbc2b9,Чебупицца Горячая штучка Курочка по-Итальянски 250г,https://eda.yandex.kz/almaty/r/bcd601e2-1fa6-490b-9921-14a2d7bbc2b9,yandex,ready
+585,cc60ba5b-ab48-4799-a685-5933d6627067,"Салями Итальянская сырокопченая нарезка Останкино, 150 г",https://eda.yandex.kz/almaty/r/cc60ba5b-ab48-4799-a685-5933d6627067,yandex,ready
+586,17ff35b5-e97c-4805-8ae0-1bc4ac745921,"Суп Yelli ""Итальянский"" с мелкой пастой 250гр",https://eda.yandex.kz/almaty/r/17ff35b5-e97c-4805-8ae0-1bc4ac745921,yandex,ready
+587,44abcb04-8d70-4bd8-a0ab-4c8baea05a96,Крем для рук Белоручка итальянские каникулы 75 мл,https://eda.yandex.kz/almaty/r/44abcb04-8d70-4bd8-a0ab-4c8baea05a96,yandex,ready
+588,volna_oferta_drugaya_,Магазин Volna,https://eda.yandex.kz/almaty/r/volna_oferta_drugaya_,yandex,ready
+589,be7c2b46-dd40-493a-82bb-e4bc06e09e99,Beldi-Vino Bianco Итальянское вино разливное,https://eda.yandex.kz/almaty/r/be7c2b46-dd40-493a-82bb-e4bc06e09e99,yandex,ready
+590,8563e07a-6c33-4374-9f74-92e399b1dd56,Beldi White semi-sweet Итальянское вино разливное,https://eda.yandex.kz/almaty/r/8563e07a-6c33-4374-9f74-92e399b1dd56,yandex,ready
+591,caa11a8f-7256-49e0-8f53-c7af9137a745,Beldi-Vino Rosso Итальянское вино разливное,https://eda.yandex.kz/almaty/r/caa11a8f-7256-49e0-8f53-c7af9137a745,yandex,ready
+592,6fb3fa68-562d-41b2-a6d2-cfe7b17c8c45,Trebbiiano Rubicone Итальянское вино разливное,https://eda.yandex.kz/almaty/r/6fb3fa68-562d-41b2-a6d2-cfe7b17c8c45,yandex,ready
+593,0461e7c8-011d-49a4-a120-2eccb3ee6eb9,Beldi Red semi-sweet Итальянское вино разливное,https://eda.yandex.kz/almaty/r/0461e7c8-011d-49a4-a120-2eccb3ee6eb9,yandex,ready
+594,1562f161-d9f8-48d8-9f12-65c33dd80070,Багет итальянский Banderos 200 г,https://eda.yandex.kz/almaty/r/1562f161-d9f8-48d8-9f12-65c33dd80070,yandex,ready
+595,dd5a4319-2220-4b00-a11a-b292cf843ba9,Колбаса Останкино итальянская салями сырокопченая 250 г,https://eda.yandex.kz/almaty/r/dd5a4319-2220-4b00-a11a-b292cf843ba9,yandex,ready
+596,monaco_shamgona_kazhygalieva_13,Tamakisushi,https://eda.yandex.kz/almaty/r/monaco_shamgona_kazhygalieva_13,yandex,ready
+597,2088627452,Паста с сёмгой,https://eda.yandex.kz/almaty/r/2088627452,yandex,ready
+598,2088627457,Паста Курица с грибами,https://eda.yandex.kz/almaty/r/2088627457,yandex,ready
+599,2088629242,Паста с креветками,https://eda.yandex.kz/almaty/r/2088629242,yandex,ready
+600,3023828384,Картофель по-домашнему,https://eda.yandex.kz/almaty/r/3023828384,yandex,ready
+601,3025010296,Курица в сливочном соусе,https://eda.yandex.kz/almaty/r/3025010296,yandex,ready
+602,leya_,Лея,https://eda.yandex.kz/almaty/r/leya_,yandex,ready
+603,5000000009035167,Салат Итальянский,https://eda.yandex.kz/almaty/r/5000000009035167,yandex,ready
+604,myata_platinum_ala_park,Мята Platinum Ala Park,https://eda.yandex.kz/almaty/r/myata_platinum_ala_park,yandex,ready
+605,3008634418,Итальянская с морепродуктами,https://eda.yandex.kz/almaty/r/3008634418,yandex,ready
+606,3014102610,Чизкейк по казахский,https://eda.yandex.kz/almaty/r/3014102610,yandex,ready
+607,3012791206,Чай по-казахский,https://eda.yandex.kz/almaty/r/3012791206,yandex,ready
+608,3016813848,Казахский завтрак,https://eda.yandex.kz/almaty/r/3016813848,yandex,ready
+609,3017198140,Казахские национальные сладости,https://eda.yandex.kz/almaty/r/3017198140,yandex,ready
+610,yaposha_sushi__pizza_zharokova_191,Yaposha Sushi & Pizza,https://eda.yandex.kz/almaty/r/yaposha_sushi__pizza_zharokova_191,yandex,ready
+611,1978222060,Казахская,https://eda.yandex.kz/almaty/r/1978222060,yandex,ready
+612,35f90341-8289-4b14-a4f8-8e640db95551,Русско-казахский разговорник,https://eda.yandex.kz/almaty/r/35f90341-8289-4b14-a4f8-8e640db95551,yandex,ready
+613,d818e002-2fee-4911-b5bc-80877e39b0d5,Дюсембина Г. ж.: Казахский язык? Легко! Самоучитель в 9-ти простых правилах,https://eda.yandex.kz/almaty/r/d818e002-2fee-4911-b5bc-80877e39b0d5,yandex,ready
+614,8342ba8d-32bf-4610-9cb9-c1b0c75ff274,Кубаева И.: Қазақ тілі/Казахский язык. Просто о невероятно сложном,https://eda.yandex.kz/almaty/r/8342ba8d-32bf-4610-9cb9-c1b0c75ff274,yandex,ready
+615,e17f487e-7ca3-49c5-995d-11b89132ca13,Тынышпаев М.: История казахского народа,https://eda.yandex.kz/almaty/r/e17f487e-7ca3-49c5-995d-11b89132ca13,yandex,ready
+616,9f523156-3e45-404e-9613-05b840c02f44,Остин Дж.: Тәкаппар ғашықтар,https://eda.yandex.kz/almaty/r/9f523156-3e45-404e-9613-05b840c02f44,yandex,ready
+617,3025381098,Казахский сет,https://eda.yandex.kz/almaty/r/3025381098,yandex,ready
+618,3029486670,Казахский завтрак New,https://eda.yandex.kz/almaty/r/3029486670,yandex,ready
+619,4c296d62574e474aae217e975795f1f5000200020000,Tassay still water,https://eda.yandex.kz/almaty/r/4c296d62574e474aae217e975795f1f5000200020000,yandex,ready
+620,acc7dfa54e48419cad38e1c5e14770e5000400020001,Tassay still water,https://eda.yandex.kz/almaty/r/acc7dfa54e48419cad38e1c5e14770e5000400020001,yandex,ready
+621,f737980aa8ff4beba5405a4f9ad8f12c000500020002,Tassay still water,https://eda.yandex.kz/almaty/r/f737980aa8ff4beba5405a4f9ad8f12c000500020002,yandex,ready
+622,87ac1f958b9c4ad4a1ea1dac3650bafd000200020001,Vici Atlantic mackerel gutted,https://eda.yandex.kz/almaty/r/87ac1f958b9c4ad4a1ea1dac3650bafd000200020001,yandex,ready
+623,b89f99180696433ebe7f5a4e67e2d62d000500020002,Tassay sparkling water,https://eda.yandex.kz/almaty/r/b89f99180696433ebe7f5a4e67e2d62d000500020002,yandex,ready
+624,3025437299,Казахский завтрак,https://eda.yandex.kz/almaty/r/3025437299,yandex,ready
+625,delish__l3mnk,Delish city coffe club,https://eda.yandex.kz/almaty/r/delish__l3mnk,yandex,ready
+626,3007963557,Казахский,https://eda.yandex.kz/almaty/r/3007963557,yandex,ready
+627,3027266538,Казахский сет и Kombucha Кок Tea,https://eda.yandex.kz/almaty/r/3027266538,yandex,ready
+628,alash_ulttyq_tagam_ortalygy,Alash,https://eda.yandex.kz/almaty/r/alash_ulttyq_tagam_ortalygy,yandex,ready
+629,3028579127,Бешбармак,https://eda.yandex.kz/almaty/r/3028579127,yandex,ready
+630,yolo_j6mcs,Yolo,https://eda.yandex.kz/almaty/r/yolo_j6mcs,yandex,ready
+631,3024312089,Казахский чай ,https://eda.yandex.kz/almaty/r/3024312089,yandex,ready
+632,fix_c3r5p,Fix price,https://eda.yandex.kz/almaty/r/fix_c3r5p,yandex,ready
+633,149589c0-a85b-4441-8653-1780e2abc2a9,"Серия сказок на казахском языке, Ранок, в ассортименте",https://eda.yandex.kz/almaty/r/149589c0-a85b-4441-8653-1780e2abc2a9,yandex,ready
+634,3025828627,Чай казахский,https://eda.yandex.kz/almaty/r/3025828627,yandex,ready
+635,imbir_mlqc7,Имбирь,https://eda.yandex.kz/almaty/r/imbir_mlqc7,yandex,ready
+636,3019443101,Казахский завтрак,https://eda.yandex.kz/almaty/r/3019443101,yandex,ready
+637,coffee_milka,Coffee Milka,https://eda.yandex.kz/almaty/r/coffee_milka,yandex,ready
+638,3006015016,Казахский с молоком,https://eda.yandex.kz/almaty/r/3006015016,yandex,ready
+639,yarmarka_kel_al,Ярмарка кел ал,https://eda.yandex.kz/almaty/r/yarmarka_kel_al,yandex,ready
+640,8b5f7ebe-abca-42df-ba27-30e5d7b62068,"Папка Казахские красавицы, А4, розовый",https://eda.yandex.kz/almaty/r/8b5f7ebe-abca-42df-ba27-30e5d7b62068,yandex,ready
+641,f9dae883-4e2e-45da-9036-9b8d35580960,"Папка Казахские красавицы, А4, синий",https://eda.yandex.kz/almaty/r/f9dae883-4e2e-45da-9036-9b8d35580960,yandex,ready
+642,zaman_9723q,Zaman empire,https://eda.yandex.kz/almaty/r/zaman_9723q,yandex,ready
+643,3018211134,Шурпа по казахский,https://eda.yandex.kz/almaty/r/3018211134,yandex,ready
+644,zelenyj_b7ltg,Зеленый базар,https://eda.yandex.kz/almaty/r/zelenyj_b7ltg,yandex,ready
+645,e5504b28-6055-4fd3-835a-d2bdd4f5f751,Казахское национальное лакомство в форме сердечек 300гр,https://eda.yandex.kz/almaty/r/e5504b28-6055-4fd3-835a-d2bdd4f5f751,yandex,ready
+646,2084170954,Нан бауырдак с курицей,https://eda.yandex.kz/almaty/r/2084170954,yandex,ready
+647,3017805030,Xaн бешбармак,https://eda.yandex.kz/almaty/r/3017805030,yandex,ready
+648,3013222669,Цезарь с курицей ,https://eda.yandex.kz/almaty/r/3013222669,yandex,ready
+649,3016813893,Бауырдак на тарелке с говядиной,https://eda.yandex.kz/almaty/r/3016813893,yandex,ready
+650,2084144799,Пицца с казы M,https://eda.yandex.kz/almaty/r/2084144799,yandex,ready
+651,taksim_fastfood_mega_almaty_,Taksim Fastfood,https://eda.yandex.kz/almaty/r/taksim_fastfood_mega_almaty_,yandex,ready
+652,2065664698,Анадолу дурум,https://eda.yandex.kz/almaty/r/2065664698,yandex,ready
+653,2065667608,Пиде из говядины,https://eda.yandex.kz/almaty/r/2065667608,yandex,ready
+654,2065664043,Адана кебаб,https://eda.yandex.kz/almaty/r/2065664043,yandex,ready
+655,2065730413,Пицца Рома,https://eda.yandex.kz/almaty/r/2065730413,yandex,ready
+656,2065664708,Салат Чобан,https://eda.yandex.kz/almaty/r/2065664708,yandex,ready
+657,44a2f5d76c8e4767b44aab78613f26d8000400020001,Lavkadan nuggets with fries and cheese sauce,https://eda.yandex.kz/almaty/r/44a2f5d76c8e4767b44aab78613f26d8000400020001,yandex,ready
+658,9069e95c802f4e76adf283d44288b477000300020002,"Lavkadan small portion of mozzarella sticks with lingonberry sauce, 4 pcs",https://eda.yandex.kz/almaty/r/9069e95c802f4e76adf283d44288b477000300020002,yandex,ready
+659,adff614ed23b41469f0eeffaf88070c0000500020002,Kuhne Chipotle Burger style sauce,https://eda.yandex.kz/almaty/r/adff614ed23b41469f0eeffaf88070c0000500020002,yandex,ready
+660,13e22a31fed942139aac4bd3db0ab7b6000200020000,"Lavkadan large portion of nuggets with ketchup and cheese sauce, 12 pcs",https://eda.yandex.kz/almaty/r/13e22a31fed942139aac4bd3db0ab7b6000200020000,yandex,ready
+661,7ff8a32d96de4ec988e0fee14826bfd5000300020001,"Lavkadan large portion of chicken strips with cheese sauce and ketchup, 6 pcs",https://eda.yandex.kz/almaty/r/7ff8a32d96de4ec988e0fee14826bfd5000300020001,yandex,ready
+662,3028948210,Персиковый эспрессо тоник,https://eda.yandex.kz/almaty/r/3028948210,yandex,ready
+663,3008989477,Ice Cappuccino,https://eda.yandex.kz/almaty/r/3008989477,yandex,ready
+664,3014102573,Гляссе,https://eda.yandex.kz/almaty/r/3014102573,yandex,ready
+665,3008989471,Ice Americano,https://eda.yandex.kz/almaty/r/3008989471,yandex,ready
+666,3022510629,Ice Blueberry Latte,https://eda.yandex.kz/almaty/r/3022510629,yandex,ready
+667,3021910263,Шакшука,https://eda.yandex.kz/almaty/r/3021910263,yandex,ready
+668,3001204066,Том Ям,https://eda.yandex.kz/almaty/r/3001204066,yandex,ready
+669,3021915592,Пенне Арабьята,https://eda.yandex.kz/almaty/r/3021915592,yandex,ready
+670,3022728833,Салат с семгой и черри,https://eda.yandex.kz/almaty/r/3022728833,yandex,ready
+671,urbo_zxh63,Urbo Coffee,https://eda.yandex.kz/almaty/r/urbo_zxh63,yandex,ready
+672,3025869869,Ice Американо,https://eda.yandex.kz/almaty/r/3025869869,yandex,ready
+673,3025869871,Ice Латте,https://eda.yandex.kz/almaty/r/3025869871,yandex,ready
+674,3025869870,Ice tea гранатовый,https://eda.yandex.kz/almaty/r/3025869870,yandex,ready
+675,3025869861,Ice tea персик,https://eda.yandex.kz/almaty/r/3025869861,yandex,ready
+676,3025869860,Гляссе,https://eda.yandex.kz/almaty/r/3025869860,yandex,ready
+677,3024250856,Ice Coffee Boom,https://eda.yandex.kz/almaty/r/3024250856,yandex,ready
+678,3024250680,Ice Coffee,https://eda.yandex.kz/almaty/r/3024250680,yandex,ready
+679,coffee_59lw6,Coffee shake,https://eda.yandex.kz/almaty/r/coffee_59lw6,yandex,ready
+680,3019578214,Milkshake Coffee Shake,https://eda.yandex.kz/almaty/r/3019578214,yandex,ready
+681,fidelio,Fidelio coffee,https://eda.yandex.kz/almaty/r/fidelio,yandex,ready
+682,3020184527,Сет Coffee Box,https://eda.yandex.kz/almaty/r/3020184527,yandex,ready
+683,3029486693,Бургер с курицей,https://eda.yandex.kz/almaty/r/3029486693,yandex,ready
+684,3029486635,Том ям с креветками и семгой,https://eda.yandex.kz/almaty/r/3029486635,yandex,ready
+685,3029486726,Теплый салат с телятиной,https://eda.yandex.kz/almaty/r/3029486726,yandex,ready
+686,3029486699,Пицца пепперони,https://eda.yandex.kz/almaty/r/3029486699,yandex,ready
+687,3029486791,Тартин капрезе,https://eda.yandex.kz/almaty/r/3029486791,yandex,ready
+688,urbo_coffee_set_ekspresskofeen,Urbo coffee,https://eda.yandex.kz/almaty/r/urbo_coffee_set_ekspresskofeen,yandex,ready
+689,3008517623,Торт Молочная девочка (1/6),https://eda.yandex.kz/almaty/r/3008517623,yandex,ready
+690,3008517548,Панини с индейкой,https://eda.yandex.kz/almaty/r/3008517548,yandex,ready
+691,3011848019,Поке-Боул с креветкой,https://eda.yandex.kz/almaty/r/3011848019,yandex,ready
+692,3008517624,Пончики,https://eda.yandex.kz/almaty/r/3008517624,yandex,ready
+693,3011848135,Суп-лапша по домашнему,https://eda.yandex.kz/almaty/r/3011848135,yandex,ready
+694,travelers_coffee_kemcg,Traveler's Coffee,https://eda.yandex.kz/almaty/r/travelers_coffee_kemcg,yandex,ready
+695,3028562743,Сельдь под шубой,https://eda.yandex.kz/almaty/r/3028562743,yandex,ready
+696,3016484440,Хлебная корзина,https://eda.yandex.kz/almaty/r/3016484440,yandex,ready
+697,3019217670,Салат Цезарь с филе цыпленка,https://eda.yandex.kz/almaty/r/3019217670,yandex,ready
+698,3016484314,Сироп Routin,https://eda.yandex.kz/almaty/r/3016484314,yandex,ready
+699,3019217768,Ролл Цезарь с куриным филе,https://eda.yandex.kz/almaty/r/3019217768,yandex,ready
+700,coffeevitta,CoffeeVitta,https://eda.yandex.kz/almaty/r/coffeevitta,yandex,ready
+701,3020899863,Меренговый рулет,https://eda.yandex.kz/almaty/r/3020899863,yandex,ready
+702,3021568097,Ленивый хачапури ,https://eda.yandex.kz/almaty/r/3021568097,yandex,ready
+703,3016097101,Клаб-сэндвич с курицей ,https://eda.yandex.kz/almaty/r/3016097101,yandex,ready
+704,3012537171,Круассан с семгой,https://eda.yandex.kz/almaty/r/3012537171,yandex,ready
+705,3024580637,Горячий сэндвич Крок-мадам,https://eda.yandex.kz/almaty/r/3024580637,yandex,ready
+706,coffeedelia_coffee_and_wine,Coffeedelia Coffee and Wine,https://eda.yandex.kz/almaty/r/coffeedelia_coffee_and_wine,yandex,ready
+707,3018481642,С цыпленком и шпинатом,https://eda.yandex.kz/almaty/r/3018481642,yandex,ready
+708,3022601993,Трюфельный бургер,https://eda.yandex.kz/almaty/r/3022601993,yandex,ready
+709,costa_coffee_mega_almaty_rozybakieva_247a,Costa Coffee Mega Almaty,https://eda.yandex.kz/almaty/r/costa_coffee_mega_almaty_rozybakieva_247a,yandex,ready
+710,3015132102,Термокружка Etna Pink,https://eda.yandex.kz/almaty/r/3015132102,yandex,ready
+711,5000000014698247,Миндальный круассан,https://eda.yandex.kz/almaty/r/5000000014698247,yandex,ready
+712,3015123704,Бейгл с тунцом,https://eda.yandex.kz/almaty/r/3015123704,yandex,ready
+713,5000000014698592,Айс-ти Персик,https://eda.yandex.kz/almaty/r/5000000014698592,yandex,ready
+714,eva_coffee_house_gagarin,Eva Сoffee House,https://eda.yandex.kz/almaty/r/eva_coffee_house_gagarin,yandex,ready
+715,3002004229,Фирменный бургер,https://eda.yandex.kz/almaty/r/3002004229,yandex,ready
+716,3016395732,Боул с семгой,https://eda.yandex.kz/almaty/r/3016395732,yandex,ready
+717,2036297544,Тостовый хлеб,https://eda.yandex.kz/almaty/r/2036297544,yandex,ready
+718,3005684452,Скрэмбл с копченой колбасой,https://eda.yandex.kz/almaty/r/3005684452,yandex,ready
+719,3016395750,Бифштекс из мраморной говядины,https://eda.yandex.kz/almaty/r/3016395750,yandex,ready
+720,adera_coffee_24fst,Adera coffee,https://eda.yandex.kz/almaty/r/adera_coffee_24fst,yandex,ready
+721,3026311393,Трубочка,https://eda.yandex.kz/almaty/r/3026311393,yandex,ready
+722,3003981585,Суп чечевичный,https://eda.yandex.kz/almaty/r/3003981585,yandex,ready
+723,3023700129,Бельгийские вафли с карамелью,https://eda.yandex.kz/almaty/r/3023700129,yandex,ready
+724,3013706559,Паста Карбонара,https://eda.yandex.kz/almaty/r/3013706559,yandex,ready
+725,3003981558,Салат Цезарь,https://eda.yandex.kz/almaty/r/3003981558,yandex,ready
+726,ristoro_coffee_club,Ristoro Coffee Club,https://eda.yandex.kz/almaty/r/ristoro_coffee_club,yandex,ready
+727,3022772828,Креветки Динамит,https://eda.yandex.kz/almaty/r/3022772828,yandex,ready
+728,2090376362,Суп лапша по-домашнему,https://eda.yandex.kz/almaty/r/2090376362,yandex,ready
+729,2090376192,Пельмени,https://eda.yandex.kz/almaty/r/2090376192,yandex,ready
+730,5000000006667227,Сэндвич классический,https://eda.yandex.kz/almaty/r/5000000006667227,yandex,ready
+731,2090376282,Стейк Пеппер,https://eda.yandex.kz/almaty/r/2090376282,yandex,ready
+732,barakat_burger_usbpn,Barakat Burger,https://eda.yandex.kz/almaty/r/barakat_burger_usbpn,yandex,ready
+733,5000000006231907,Комбо двойной куриный,https://eda.yandex.kz/almaty/r/5000000006231907,yandex,ready
+734,2095937787,Чизбургер двойной куриный,https://eda.yandex.kz/almaty/r/2095937787,yandex,ready
+735,5000000006231857,Комбо куриный,https://eda.yandex.kz/almaty/r/5000000006231857,yandex,ready
+736,2095937767,Чизбургер куриный,https://eda.yandex.kz/almaty/r/2095937767,yandex,ready
+737,5000000006231882,Комбо говяжий,https://eda.yandex.kz/almaty/r/5000000006231882,yandex,ready
+738,000a0405-c137-43c1-8253-c976b668176c,Ice coffee XXL (600 мл) (take&go),https://eda.yandex.kz/almaty/r/000a0405-c137-43c1-8253-c976b668176c,yandex,ready
+739,ccbf76f4-8ef2-454c-830a-18f75a7b88b6," Кофе ""Фраппучино"" (400 мл.)",https://eda.yandex.kz/almaty/r/ccbf76f4-8ef2-454c-830a-18f75a7b88b6,yandex,ready
+740,19227036-e3b3-4058-89d4-362c495a7430," Кофе ""Айс Кофе"" (400 мл.)",https://eda.yandex.kz/almaty/r/19227036-e3b3-4058-89d4-362c495a7430,yandex,ready
+741,99548fe3-b4ce-4e4d-afc5-c98517175e11,"Кофе ""Эспрессо тоник"" (400 мл.)",https://eda.yandex.kz/almaty/r/99548fe3-b4ce-4e4d-afc5-c98517175e11,yandex,ready
+742,072f3834-ceec-4e18-a83b-6fbaa8d7edc2," Кофе ""Айс Американо"" (400 мл.)",https://eda.yandex.kz/almaty/r/072f3834-ceec-4e18-a83b-6fbaa8d7edc2,yandex,ready
+743,boba_bubble_tea_and_coffee,Boba bubble tea and coffee,https://eda.yandex.kz/almaty/r/boba_bubble_tea_and_coffee,yandex,ready
+744,3007517107,Улун,https://eda.yandex.kz/almaty/r/3007517107,yandex,ready
+745,3007517106,Тайский,https://eda.yandex.kz/almaty/r/3007517106,yandex,ready
+746,3007517109,Матча,https://eda.yandex.kz/almaty/r/3007517109,yandex,ready
+747,3020293580,Персик-малина,https://eda.yandex.kz/almaty/r/3020293580,yandex,ready
+748,3020293579,Лайм-Питахайя,https://eda.yandex.kz/almaty/r/3020293579,yandex,ready
+749,170141143,Суп с лапшой по-китайски,https://eda.yandex.kz/almaty/r/170141143,yandex,ready
+750,3012396083,Тубу по-китайски,https://eda.yandex.kz/almaty/r/3012396083,yandex,ready
+751,qingdao_mikrorajon_mamyr4_103,Qingdao,https://eda.yandex.kz/almaty/r/qingdao_mikrorajon_mamyr4_103,yandex,ready
+752,5000000009113957,Китайская фунчоза с говядиной,https://eda.yandex.kz/almaty/r/5000000009113957,yandex,ready
+753,204087680,Китайские пампушки микс,https://eda.yandex.kz/almaty/r/204087680,yandex,ready
+754,204087675,Китайские пампушки жареные,https://eda.yandex.kz/almaty/r/204087675,yandex,ready
+755,3017198272,Курица с арахисом по-китайски,https://eda.yandex.kz/almaty/r/3017198272,yandex,ready
+756,3019738485,Битые огурцы по-китайски,https://eda.yandex.kz/almaty/r/3019738485,yandex,ready
+757,turandot_set_restoranov_gqf53,Turandot,https://eda.yandex.kz/almaty/r/turandot_set_restoranov_gqf53,yandex,ready
+758,2096659457,Китайский уксус,https://eda.yandex.kz/almaty/r/2096659457,yandex,ready
+759,2096659197,Шашлык по-китайски,https://eda.yandex.kz/almaty/r/2096659197,yandex,ready
+760,2096658782,Бифштекс по-китайски,https://eda.yandex.kz/almaty/r/2096658782,yandex,ready
+761,adbba16f-6e06-49e9-9460-f9b29d2b75d8,Москаленко М. в.: Интенсивный курс китайского языка для начинающих,https://eda.yandex.kz/almaty/r/adbba16f-6e06-49e9-9460-f9b29d2b75d8,yandex,ready
+762,283c6684-58df-4dd6-bcea-c00dbe3db1c6,"Марчук А.: Хитрый, как лис, ловкий, как тигр. 36 китайских стратагем, которые научат выходить победителем из любой ситуации",https://eda.yandex.kz/almaty/r/283c6684-58df-4dd6-bcea-c00dbe3db1c6,yandex,ready
+763,c34661f8-3d84-4e35-9593-9b65f8eab898,"Феникс-Презент: Стеклянное подвесное украшение: Китайский фонарик, салатовый. 4x4x8см",https://eda.yandex.kz/almaty/r/c34661f8-3d84-4e35-9593-9b65f8eab898,yandex,ready
+764,e5a14e30-cb36-4af5-bdfd-8b188e25d4e1,"Hyton Китайский чай бирюзовый Улун, корица, кардамон, фенхель и эрл грей 90г",https://eda.yandex.kz/almaty/r/e5a14e30-cb36-4af5-bdfd-8b188e25d4e1,yandex,ready
+765,498109ef-99b0-4fb3-9475-9d6d43303067,"Hyton Китайский чай бирюзовый Улун, кумкват, лемонграсс и корень лакричника 90г",https://eda.yandex.kz/almaty/r/498109ef-99b0-4fb3-9475-9d6d43303067,yandex,ready
+766,936c307b-254c-4505-b4de-91e881f32baf,Капуста китайская острая 450 г,https://eda.yandex.kz/almaty/r/936c307b-254c-4505-b4de-91e881f32baf,yandex,ready
+767,eac114d6-024e-4d8e-adb6-1aa5bf7420ca,Лапша по-китайски с курицей 300 г,https://eda.yandex.kz/almaty/r/eac114d6-024e-4d8e-adb6-1aa5bf7420ca,yandex,ready
+768,f481fde3-96ed-4a5d-8d4e-6dbe3d17ae0f,Огурцы Bonduelle маринованные по-китайски 500 мл,https://eda.yandex.kz/almaty/r/f481fde3-96ed-4a5d-8d4e-6dbe3d17ae0f,yandex,ready
+769,b5852c0c-49e6-4455-8764-14328a1b2bb3,Чай зеленый китайский с жасмином Хуа Лун Чжу,https://eda.yandex.kz/almaty/r/b5852c0c-49e6-4455-8764-14328a1b2bb3,yandex,ready
+770,6bad8e25-70e7-4774-a9d4-078e8705f9f6,Чай зеленый китайский с жасмином Хуа Чжу Ча,https://eda.yandex.kz/almaty/r/6bad8e25-70e7-4774-a9d4-078e8705f9f6,yandex,ready
+771,ec453f9a-c1b3-4300-bd10-7354345eec62,Чай улун китайский Тегуанинь высший сорт,https://eda.yandex.kz/almaty/r/ec453f9a-c1b3-4300-bd10-7354345eec62,yandex,ready
+772,158d3494-850b-45b7-bf10-5d9eba90f16e,Чай улун китайский Тегуанинь,https://eda.yandex.kz/almaty/r/158d3494-850b-45b7-bf10-5d9eba90f16e,yandex,ready
+773,1a16b808ff474e5e80441e03e42076ae000300020001,Chinese mandarins,https://eda.yandex.kz/almaty/r/1a16b808ff474e5e80441e03e42076ae000300020001,yandex,ready
+774,86ed645926e4476387a8c3c72c5fcb83000500020002,Sen Soy funchoza with mushrooms in sauce,https://eda.yandex.kz/almaty/r/86ed645926e4476387a8c3c72c5fcb83000500020002,yandex,ready
+775,9ba1c125550f4eb1850da3269bdfc362000100020000,Siem Sam Hellishly Spicy Ramen noodles,https://eda.yandex.kz/almaty/r/9ba1c125550f4eb1850da3269bdfc362000100020000,yandex,ready
+776,ee32950eb97e4f5b99f5f813eeba0bb0000400020001,Siem Sam Sichuan noodles,https://eda.yandex.kz/almaty/r/ee32950eb97e4f5b99f5f813eeba0bb0000400020001,yandex,ready
+777,d3c4f4434a54410f82646a963914cfa7000500020002,Siem Sam Spicy Lanzhou noodles,https://eda.yandex.kz/almaty/r/d3c4f4434a54410f82646a963914cfa7000500020002,yandex,ready
+778,hogo_lanzhou,Hogo lanzhou,https://eda.yandex.kz/almaty/r/hogo_lanzhou,yandex,ready
+779,3017346432,Уха по-китайски,https://eda.yandex.kz/almaty/r/3017346432,yandex,ready
+780,3019099238,Жареная кукуруза в Китайском стиле,https://eda.yandex.kz/almaty/r/3019099238,yandex,ready
+781,3019099043,Мясная нарезка по-китайски,https://eda.yandex.kz/almaty/r/3019099043,yandex,ready
+782,3019099519,Филе утки по-китайски,https://eda.yandex.kz/almaty/r/3019099519,yandex,ready
+783,tau_uzbechka,TAU Uzbechka,https://eda.yandex.kz/almaty/r/tau_uzbechka,yandex,ready
+784,3026431109,Фри с мясом,https://eda.yandex.kz/almaty/r/3026431109,yandex,ready
+785,3026431229,Курица по-синьцзянски,https://eda.yandex.kz/almaty/r/3026431229,yandex,ready
+786,3026431162,Говядина с фунчозой,https://eda.yandex.kz/almaty/r/3026431162,yandex,ready
+787,3026431170,Хрустящая курица в кунжуте,https://eda.yandex.kz/almaty/r/3026431170,yandex,ready
+788,3026431219,Попкорн из креветок с авокадо и чили,https://eda.yandex.kz/almaty/r/3026431219,yandex,ready
+789,gutenberg_tea__soffee_shop,Gutenberg tea & Сoffee shop,https://eda.yandex.kz/almaty/r/gutenberg_tea__soffee_shop,yandex,ready
+790,16addc2f-7e52-4b28-ab47-5526f707c8df,Чай улун китайский Тегуанинь,https://eda.yandex.kz/almaty/r/16addc2f-7e52-4b28-ab47-5526f707c8df,yandex,ready
+791,7601ce24-7f73-4657-872e-61a346d2336c,Чай улун китайский Тегуанинь высший сорт,https://eda.yandex.kz/almaty/r/7601ce24-7f73-4657-872e-61a346d2336c,yandex,ready
+792,08a8f885-b0ac-4d13-93df-7e31e553e14a,Чай зеленый китайский с жасмином Хуа Чжу Ча,https://eda.yandex.kz/almaty/r/08a8f885-b0ac-4d13-93df-7e31e553e14a,yandex,ready
+793,3024557933,Пампушки с говядиной по-китайски,https://eda.yandex.kz/almaty/r/3024557933,yandex,ready
+794,3015157825,Китайский кебаб,https://eda.yandex.kz/almaty/r/3015157825,yandex,ready
+795,6b206c4a-0a41-4a44-9b74-6dde8fd49ba9,ЛАПША Б/ПРИГ. SIEM SAM КИТАЙСКАЯ ПО-СЫЧУАНЬСКИ ТУШЕНАЯ ГОВЯДИНЫ 90 Г ПАК.,https://eda.yandex.kz/almaty/r/6b206c4a-0a41-4a44-9b74-6dde8fd49ba9,yandex,ready
+796,0e6d816d-dd6a-4ec6-a9c7-3bae02750978,Чай зеленый Верблюд китайский с клубникой 50 г,https://eda.yandex.kz/almaty/r/0e6d816d-dd6a-4ec6-a9c7-3bae02750978,yandex,ready
+797,36883744-2561-479b-8562-5cee5557d58a,КРЕМ Д/ТЕЛА TESORI ПАРФЮМИРОВАННЫЙ КИТАЙСКАЯ ОРХИДЕЯ 300МЛ,https://eda.yandex.kz/almaty/r/36883744-2561-479b-8562-5cee5557d58a,yandex,ready
+798,a29c5def-b569-43c8-bcc9-96ed5085a054,"Чай черный элитный китайский байховый Улун с женьшенем Charming, 100 гр",https://eda.yandex.kz/almaty/r/a29c5def-b569-43c8-bcc9-96ed5085a054,yandex,ready
+799,d4ea34b2-17c6-4196-8b3a-783a7cbe2f40,Лапша быстрого приготовления Sen soy Фунчоза под китайским устричным соусом 125Г,https://eda.yandex.kz/almaty/r/d4ea34b2-17c6-4196-8b3a-783a7cbe2f40,yandex,ready
+800,lagram,Lagram,https://eda.yandex.kz/almaty/r/lagram,yandex,ready
+801,3026513396,Битые огурцы по-китайски,https://eda.yandex.kz/almaty/r/3026513396,yandex,ready
+802,ris_restoran_3cw6l,MAHALLA,https://eda.yandex.kz/almaty/r/ris_restoran_3cw6l,yandex,ready
+803,3022989278,Гуйру цомян,https://eda.yandex.kz/almaty/r/3022989278,yandex,ready
+804,3022989234,Ганбян цомян,https://eda.yandex.kz/almaty/r/3022989234,yandex,ready
+805,3022989223,Дин дин цомян,https://eda.yandex.kz/almaty/r/3022989223,yandex,ready
+806,texas_7kht9,Texas,https://eda.yandex.kz/almaty/r/texas_7kht9,yandex,ready
+807,3018033836,Бараньи ребрышки по-китайски,https://eda.yandex.kz/almaty/r/3018033836,yandex,ready
+808,2096248102,Китайский хлеб,https://eda.yandex.kz/almaty/r/2096248102,yandex,ready
+809,2096248162,Китайский острый огурец,https://eda.yandex.kz/almaty/r/2096248162,yandex,ready
+810,3027170172,Салат с огурцами по-китайски ,https://eda.yandex.kz/almaty/r/3027170172,yandex,ready
+811,3025626437,Корейский сэндвич с тунцом,https://eda.yandex.kz/almaty/r/3025626437,yandex,ready
+812,asian_barbeque,Asian BarBeQue,https://eda.yandex.kz/almaty/r/asian_barbeque,yandex,ready
+813,1991139590,Токпокки,https://eda.yandex.kz/almaty/r/1991139590,yandex,ready
+814,1991141445,Наггетсы темпура,https://eda.yandex.kz/almaty/r/1991141445,yandex,ready
+815,1991139490,Чаджанмен,https://eda.yandex.kz/almaty/r/1991139490,yandex,ready
+816,1991137015,Кукси,https://eda.yandex.kz/almaty/r/1991137015,yandex,ready
+817,1991141335,Наггетсы фрайд,https://eda.yandex.kz/almaty/r/1991141335,yandex,ready
+818,kim_chi_mikrorajon_orbita2_6,Kim Chi,https://eda.yandex.kz/almaty/r/kim_chi_mikrorajon_orbita2_6,yandex,ready
+819,2061868273,Ассорти корейских салатов,https://eda.yandex.kz/almaty/r/2061868273,yandex,ready
+820,3020188016,Сырный рамён L,https://eda.yandex.kz/almaty/r/3020188016,yandex,ready
+821,3020189030,Рамён с морепродуктами,https://eda.yandex.kz/almaty/r/3020189030,yandex,ready
+822,3020190424,Рамён с куриным рулетом,https://eda.yandex.kz/almaty/r/3020190424,yandex,ready
+823,3020188017,Рамен с говядиной L,https://eda.yandex.kz/almaty/r/3020188017,yandex,ready
+824,bonjuk_,Bonjuk,https://eda.yandex.kz/almaty/r/bonjuk_,yandex,ready
+825,3029427902,Тыквенная каша,https://eda.yandex.kz/almaty/r/3029427902,yandex,ready
+826,3029427607,Каша с тунцом,https://eda.yandex.kz/almaty/r/3029427607,yandex,ready
+827,3029417903,Овощная каша ,https://eda.yandex.kz/almaty/r/3029417903,yandex,ready
+828,3029427977,Каша из красной фасоли,https://eda.yandex.kz/almaty/r/3029427977,yandex,ready
+829,3029428258,Каша с морепродуктами,https://eda.yandex.kz/almaty/r/3029428258,yandex,ready
+830,chicko_g8c3v,CHICKO,https://eda.yandex.kz/almaty/r/chicko_g8c3v,yandex,ready
+831,3004707281,Яннём чикен кисло-сладкий,https://eda.yandex.kz/almaty/r/3004707281,yandex,ready
+832,3004707309,Канпунги сладко-острый,https://eda.yandex.kz/almaty/r/3004707309,yandex,ready
+833,3004707372,Корейский сендвич орео банан,https://eda.yandex.kz/almaty/r/3004707372,yandex,ready
+834,3004707282,Яннём чикен сладко-острый,https://eda.yandex.kz/almaty/r/3004707282,yandex,ready
+835,3021390366,Канпунги сырный,https://eda.yandex.kz/almaty/r/3021390366,yandex,ready
+836,hanbap,Hanbap,https://eda.yandex.kz/almaty/r/hanbap,yandex,ready
+837,3029547529,Корейская вафля Хотток,https://eda.yandex.kz/almaty/r/3029547529,yandex,ready
+838,466e1268-975a-4e4e-b11d-ce3e4453cb11,квашеная капуста ,https://eda.yandex.kz/almaty/r/466e1268-975a-4e4e-b11d-ce3e4453cb11,yandex,ready
+839,558021a8-4aca-4309-b081-e6905430406b,фунчоза салат,https://eda.yandex.kz/almaty/r/558021a8-4aca-4309-b081-e6905430406b,yandex,ready
+840,8064d9fb-6db9-40e2-b59c-dc3aaab5c7ba,Кимчи салат,https://eda.yandex.kz/almaty/r/8064d9fb-6db9-40e2-b59c-dc3aaab5c7ba,yandex,ready
+841,17b859d3-7cca-449c-b689-be1a4adb0151,Морковь салат,https://eda.yandex.kz/almaty/r/17b859d3-7cca-449c-b689-be1a4adb0151,yandex,ready
+842,6d0e5b0b-f7a9-4108-99d8-0cf3b78995a5,черный грибы салат,https://eda.yandex.kz/almaty/r/6d0e5b0b-f7a9-4108-99d8-0cf3b78995a5,yandex,ready
+843,tokio_ramen_,Токио Рамен,https://eda.yandex.kz/almaty/r/tokio_ramen_,yandex,ready
+844,3021036436,Корейская морковь со спаржей,https://eda.yandex.kz/almaty/r/3021036436,yandex,ready
+845,d0e6142f-2983-42f6-b491-23e87ac23d08,"Корейская заправка Чим-чим для острой моркови, 60 гр.",https://eda.yandex.kz/almaty/r/d0e6142f-2983-42f6-b491-23e87ac23d08,yandex,ready
+846,ffa99c7e-287a-48d6-9dc1-8a7ccc3b8384,Приправа для корейской моркови ПРИПРАВЫЧ 15гр,https://eda.yandex.kz/almaty/r/ffa99c7e-287a-48d6-9dc1-8a7ccc3b8384,yandex,ready
+847,0c7eaa40-d1c7-48ec-a808-bb4ef67edcb9,Заправка Чим Чим для огурцов корейская 60 г,https://eda.yandex.kz/almaty/r/0c7eaa40-d1c7-48ec-a808-bb4ef67edcb9,yandex,ready
+848,4a50743e-c01d-43d8-b02b-9b572cc00b3e,"Корейская заправка ЧИМ-ЧИМ для хе из рыбы, 60г",https://eda.yandex.kz/almaty/r/4a50743e-c01d-43d8-b02b-9b572cc00b3e,yandex,ready
+849,2292cca2-b49f-41c6-ba91-6f74fb8103eb,Заправка Sen Soy корейская для баклажанов и грибов 80 г,https://eda.yandex.kz/almaty/r/2292cca2-b49f-41c6-ba91-6f74fb8103eb,yandex,ready
+850,f1534ca0-0f32-4a5c-9e51-571f8acad3a7,Заправка Чим-Чим для фунчозы корейская 60 г,https://eda.yandex.kz/almaty/r/f1534ca0-0f32-4a5c-9e51-571f8acad3a7,yandex,ready
+851,391c84f4-521a-4ffd-99b3-01bba7563a3e,Заправка Чим-Чим для моркови корейская 60 г,https://eda.yandex.kz/almaty/r/391c84f4-521a-4ffd-99b3-01bba7563a3e,yandex,ready
+852,e0987035-8d18-4796-bcd1-83e01220a5ce,Заправка Чим-Чим для капусты корейская 60 г,https://eda.yandex.kz/almaty/r/e0987035-8d18-4796-bcd1-83e01220a5ce,yandex,ready
+853,fce3bdee-2cfd-49aa-bece-9934aba6beb8,Заправка Чим-Чим для огурцов корейская 60 г,https://eda.yandex.kz/almaty/r/fce3bdee-2cfd-49aa-bece-9934aba6beb8,yandex,ready
+854,cb8aca2b-7cda-4690-a10c-a439ce9231a3,Корейский суп с морскими водорослями,https://eda.yandex.kz/almaty/r/cb8aca2b-7cda-4690-a10c-a439ce9231a3,yandex,ready
+855,daf11b13-6fa5-4a94-830c-9ad858ed6127,Лапша корейская рисовая быстрого приготовления со вкусом супа Комтан,https://eda.yandex.kz/almaty/r/daf11b13-6fa5-4a94-830c-9ad858ed6127,yandex,ready
+856,2a7ea3c530d740259e22e2c6e1747411000200020001,Nongshim Shin Ramyun noodles,https://eda.yandex.kz/almaty/r/2a7ea3c530d740259e22e2c6e1747411000200020001,yandex,ready
+857,327620be4a624b6f973b541cf39e0d6b000300020001,Sen Soy Premium nori chips,https://eda.yandex.kz/almaty/r/327620be4a624b6f973b541cf39e0d6b000300020001,yandex,ready
+858,aad88fd079a14ca1a941e0e958113675000300020000,Sen Soy nori with wasabi,https://eda.yandex.kz/almaty/r/aad88fd079a14ca1a941e0e958113675000300020000,yandex,ready
+859,3c5f98be-ba93-430a-8416-02012bbe912d,"Чипсы нори ""Корейское BBQ"", 5 г",https://eda.yandex.kz/almaty/r/3c5f98be-ba93-430a-8416-02012bbe912d,yandex,ready
+860,mangal_grill,Mangal Grill,https://eda.yandex.kz/almaty/r/mangal_grill,yandex,ready
+861,3019233014,Салат из корейской морковки,https://eda.yandex.kz/almaty/r/3019233014,yandex,ready
+862,12224c24-3b8a-42a1-964a-c6c44871b00b,Заправка Чим Чим для огурцов корейская 60 г,https://eda.yandex.kz/almaty/r/12224c24-3b8a-42a1-964a-c6c44871b00b,yandex,ready
+863,da060177-a74f-4758-b628-a862d6ea737f,"Корейская заправка ЧИМ-ЧИМ для моркови, 60г",https://eda.yandex.kz/almaty/r/da060177-a74f-4758-b628-a862d6ea737f,yandex,ready
+864,26847637-b923-491a-8419-ee4b4e7de3e2,"Корейская заправка ЧИМ-ЧИМ для хе из рыбы, 60г",https://eda.yandex.kz/almaty/r/26847637-b923-491a-8419-ee4b4e7de3e2,yandex,ready
+865,f513c9b8-b985-4953-99dc-4e0cb9ff7176,Заправка для фунчозы Sen soy Корейская 80 г,https://eda.yandex.kz/almaty/r/f513c9b8-b985-4953-99dc-4e0cb9ff7176,yandex,ready
+866,9da9c324-6823-458e-b109-a8678d35ee6c,"Корейская заправка ЧИМ-ЧИМ для фунчозы, 60г",https://eda.yandex.kz/almaty/r/9da9c324-6823-458e-b109-a8678d35ee6c,yandex,ready
+867,kazmyaso_5t26s,КазМясо,https://eda.yandex.kz/almaty/r/kazmyaso_5t26s,yandex,ready
+868,31d54fff-6d4a-403e-8ff6-d98cfa774fd1,Соус Чили Корейский,https://eda.yandex.kz/almaty/r/31d54fff-6d4a-403e-8ff6-d98cfa774fd1,yandex,ready
+869,8c4f6482-ae44-4aa8-96ef-da244a9e74af,Приправа “Корейский BBQ”,https://eda.yandex.kz/almaty/r/8c4f6482-ae44-4aa8-96ef-da244a9e74af,yandex,ready
+870,2a1a0c52-6c77-43dd-a307-5ee1f5f567f5,"Корейская заправка ЧИМ-ЧИМ для моркови, 60г",https://eda.yandex.kz/almaty/r/2a1a0c52-6c77-43dd-a307-5ee1f5f567f5,yandex,ready
+871,ce791572-c820-4c4e-98fc-59c3518a98f7,"Корейская заправка ЧИМ-ЧИМ для фунчозы, 60г",https://eda.yandex.kz/almaty/r/ce791572-c820-4c4e-98fc-59c3518a98f7,yandex,ready
+872,0cdd6669-4c81-4f7b-b0df-dbd026b4aa06,Ан А. в.: Корейский язык за 26 часов,https://eda.yandex.kz/almaty/r/0cdd6669-4c81-4f7b-b0df-dbd026b4aa06,yandex,ready
+873,3945cbb7-ba7f-40cc-ace2-20d4ae8336f7,"Чун Ин Сун, Погадаева А. в.: Корейский разговорник. Лучший разговорник для путешествий",https://eda.yandex.kz/almaty/r/3945cbb7-ba7f-40cc-ace2-20d4ae8336f7,yandex,ready
+874,2096248042,Корейский сет,https://eda.yandex.kz/almaty/r/2096248042,yandex,ready
+875,sushizza_arena,Sushizza Arena,https://eda.yandex.kz/almaty/r/sushizza_arena,yandex,ready
+876,3025098883,Японский пончик с лососем ,https://eda.yandex.kz/almaty/r/3025098883,yandex,ready
+877,3025098852,Японский пончик с курицей ,https://eda.yandex.kz/almaty/r/3025098852,yandex,ready
+878,3029214187,Японский эклер с тунцом,https://eda.yandex.kz/almaty/r/3029214187,yandex,ready
+879,3023336298,Курица с рисом по-японски,https://eda.yandex.kz/almaty/r/3023336298,yandex,ready
+880,3024250823,Рис с куриным филе в японском стиле,https://eda.yandex.kz/almaty/r/3024250823,yandex,ready
+881,3024250822,Рис с говядиной в японском стиле,https://eda.yandex.kz/almaty/r/3024250822,yandex,ready
+882,b42df659f0d143588d34f9bcb27c05b7000300020001,Sen Soy Classic wasabi,https://eda.yandex.kz/almaty/r/b42df659f0d143588d34f9bcb27c05b7000300020001,yandex,ready
+883,5492cc2b-9eca-4277-b977-ff9196187f72,Сыщикова А. н.: Японский язык для начинающих. Базовый курс,https://eda.yandex.kz/almaty/r/5492cc2b-9eca-4277-b977-ff9196187f72,yandex,ready
+884,a62e069c-79af-4b9d-a12e-c5cba9993a97,Надежкина Н. в.: Все правила японского языка,https://eda.yandex.kz/almaty/r/a62e069c-79af-4b9d-a12e-c5cba9993a97,yandex,ready
+885,454c94db-f0ba-4b90-a52b-4d8b15f7d0c2,Моги К.: Икигай: Смысл жизни по-японски,https://eda.yandex.kz/almaty/r/454c94db-f0ba-4b90-a52b-4d8b15f7d0c2,yandex,ready
+886,6894e45f-e407-463f-a6b2-e86ffb357187,"Моти Bamboo House Голубика в японском стиле180г,(Тайвань)",https://eda.yandex.kz/almaty/r/6894e45f-e407-463f-a6b2-e86ffb357187,yandex,ready
+887,301887e9-2a75-4cb0-be2f-62d2edcfd982,"Моти Bamboo House Клубника в японском стиле 180г,(Тайвань)",https://eda.yandex.kz/almaty/r/301887e9-2a75-4cb0-be2f-62d2edcfd982,yandex,ready
+888,7b619625-999f-48e7-8626-5d9af1d10e4c,Японский снек микс 5 Тако Самурай,https://eda.yandex.kz/almaty/r/7b619625-999f-48e7-8626-5d9af1d10e4c,yandex,ready
+889,9871d862-af7f-47ec-bee4-e3ddadc699e0,Кальмар Японский деликатес,https://eda.yandex.kz/almaty/r/9871d862-af7f-47ec-bee4-e3ddadc699e0,yandex,ready
+890,0099a058-b2d6-4e24-b233-255d2e55b5d8,Скумбрия Vici Японская кусочки холодного копчения 300 г,https://eda.yandex.kz/almaty/r/0099a058-b2d6-4e24-b233-255d2e55b5d8,yandex,ready
+891,354618b4-ad4e-424c-abab-78650c1323ea,Освежитель воздуха Glade японский сад 300 мл,https://eda.yandex.kz/almaty/r/354618b4-ad4e-424c-abab-78650c1323ea,yandex,ready
+892,a51ca662-791b-4e61-955d-3047bde578b9,"Виски Tenjaku японский 0,5 л",https://eda.yandex.kz/almaty/r/a51ca662-791b-4e61-955d-3047bde578b9,yandex,ready
+893,3df54fe4-4713-4dbb-b8e2-41360764d88d,"Виски Tenjaku японский 0,7 л",https://eda.yandex.kz/almaty/r/3df54fe4-4713-4dbb-b8e2-41360764d88d,yandex,ready
+894,ecc3c7a0-363c-434e-8433-39758f84baa6,"ГЕЛЬ ДЛЯ СТИРКИ YOKOSUN ЯПОНСКИЙ ОРГАНИЧЕСКИЙ ХЛОПОК 2,1Л",https://eda.yandex.kz/almaty/r/ecc3c7a0-363c-434e-8433-39758f84baa6,yandex,ready
+895,3d1f049d-f079-43fd-84b5-143765c0a545,Скумбрия японская кусочки холодного копчения охл. ' VICI' 300 г.,https://eda.yandex.kz/almaty/r/3d1f049d-f079-43fd-84b5-143765c0a545,yandex,ready
+896,9443935a-d0a1-4fc7-a9fc-fcbeb7c68e1d,Соус соевый Bonsai японский 250мл,https://eda.yandex.kz/almaty/r/9443935a-d0a1-4fc7-a9fc-fcbeb7c68e1d,yandex,ready
+897,894c3963-eb9a-47af-acc8-dccc71a77d9e,СРЕДСТВО EXPEL ЧИСТЯЩЕЕ ДЛЯ УНИТАЗА AROMAPOWER ЯПОНСКИЙ САД 120Г,https://eda.yandex.kz/almaty/r/894c3963-eb9a-47af-acc8-dccc71a77d9e,yandex,ready
+898,a62edffd-e0a0-4ee0-9e87-ec8e685c55e3,Лапша быстрого приготовления Sen Soy Фунчоза под японским соусом 125гр,https://eda.yandex.kz/almaty/r/a62edffd-e0a0-4ee0-9e87-ec8e685c55e3,yandex,ready
+899,3027084406,"Sencha senpai, японский зеленый",https://eda.yandex.kz/almaty/r/3027084406,yandex,ready
+900,1166115659,Японский десерт Motiko,https://eda.yandex.kz/almaty/r/1166115659,yandex,ready
+901,3027520281,"Поке боул с лососем, васаби, йогуртом, японским рисом",https://eda.yandex.kz/almaty/r/3027520281,yandex,ready
+902,3027520345,"Поке боул с цыпленком, шрирача айоли, японским рисом",https://eda.yandex.kz/almaty/r/3027520345,yandex,ready
+903,1338483914,Чиизу рамен S,https://eda.yandex.kz/almaty/r/1338483914,yandex,ready
+904,2003131025,Дайзу Рамен L,https://eda.yandex.kz/almaty/r/2003131025,yandex,ready
+905,3023759032,Классический рамен с говядиной,https://eda.yandex.kz/almaty/r/3023759032,yandex,ready
+906,1376511034,Унаги Рамен S,https://eda.yandex.kz/almaty/r/1376511034,yandex,ready
+907,2003139335,Чиизу рамен L,https://eda.yandex.kz/almaty/r/2003139335,yandex,ready
+908,51e17e0b-6aa1-4033-a865-51af42cc1510,"Гель для стирки ""Японский хлопок""",https://eda.yandex.kz/almaty/r/51e17e0b-6aa1-4033-a865-51af42cc1510,yandex,ready
+909,50ea76ae-6cdf-418c-add6-0b16751fb31f,KILLYS Пилочка прямая японская сакура,https://eda.yandex.kz/almaty/r/50ea76ae-6cdf-418c-add6-0b16751fb31f,yandex,ready
+910,39a1a5e9-0c82-44b0-bbf4-5fd36ddfe1ab,ЯПОНСКАЯ КОСМЕТИКА Порошок-краситель для волос каштановый 96,https://eda.yandex.kz/almaty/r/39a1a5e9-0c82-44b0-bbf4-5fd36ddfe1ab,yandex,ready
+911,f5aad1ed-dbcc-46ee-9963-c0a8b74a77e7,ЯПОНСКАЯ КОСМЕТИКА Порошок-краситель для волос темно-каштановый 48,https://eda.yandex.kz/almaty/r/f5aad1ed-dbcc-46ee-9963-c0a8b74a77e7,yandex,ready
+912,1d509d7a-2802-4626-b65e-9376e24cf614,ЯПОНСКАЯ КОСМЕТИКА Краска-кондиционер для волос натуральный коричневый 884,https://eda.yandex.kz/almaty/r/1d509d7a-2802-4626-b65e-9376e24cf614,yandex,ready
+913,5c3d5014-c415-4fb3-b7d1-f62b506e5256,ЯПОНСКАЯ КОСМЕТИКА Краска-кондиционер для волос темно-коричневый 883,https://eda.yandex.kz/almaty/r/5c3d5014-c415-4fb3-b7d1-f62b506e5256,yandex,ready
+914,kafe_venera,Венера,https://eda.yandex.kz/almaty/r/kafe_venera,yandex,ready
+915,5000000017423202,Японский салат острый,https://eda.yandex.kz/almaty/r/5000000017423202,yandex,ready
+916,mezza_luna_8j_mikrorajon_37_1,Mezza Luna,https://eda.yandex.kz/almaty/r/mezza_luna_8j_mikrorajon_37_1,yandex,ready
+917,3025581190,Лосось Темпура,https://eda.yandex.kz/almaty/r/3025581190,yandex,ready
+918,3025581284,Эби (креветка),https://eda.yandex.kz/almaty/r/3025581284,yandex,ready
+919,3025581259,Дракон,https://eda.yandex.kz/almaty/r/3025581259,yandex,ready
+920,3025581291,Аляска (теплый ролл),https://eda.yandex.kz/almaty/r/3025581291,yandex,ready
+921,3025581223,Унаги (угорь) Хасомаки,https://eda.yandex.kz/almaty/r/3025581223,yandex,ready
+922,3015157749,Салат Японский,https://eda.yandex.kz/almaty/r/3015157749,yandex,ready
+923,2096248467,Японские моти с ягодами,https://eda.yandex.kz/almaty/r/2096248467,yandex,ready
+924,aff1eebc-7377-4268-ae42-bffb271d1bbd,Скумбрия японская кусочки холодного копчения охл. ' VICI' 300 г.,https://eda.yandex.kz/almaty/r/aff1eebc-7377-4268-ae42-bffb271d1bbd,yandex,ready
+925,9d6f3860-f348-4a9c-baa7-1070673a0ff6,Лапша быстрого приготовления Sen Soy Фунчоза под японским соусом 125гр,https://eda.yandex.kz/almaty/r/9d6f3860-f348-4a9c-baa7-1070673a0ff6,yandex,ready
+926,alazani_hxirf,Алазани,https://eda.yandex.kz/almaty/r/alazani_hxirf,yandex,ready
+927,3015231993,Салат из телятины в остройи японской заправке,https://eda.yandex.kz/almaty/r/3015231993,yandex,ready
+928,3018034212,Попиллет в фольге,https://eda.yandex.kz/almaty/r/3018034212,yandex,ready
+929,3018315999,Котлеты говяжьи,https://eda.yandex.kz/almaty/r/3018315999,yandex,ready
+930,3018037576,Феттуччини с курицей ,https://eda.yandex.kz/almaty/r/3018037576,yandex,ready
+931,alua_s_lagman_house,Alua s Lagman House,https://eda.yandex.kz/almaty/r/alua_s_lagman_house,yandex,ready
+932,3002387080,Фрикасе,https://eda.yandex.kz/almaty/r/3002387080,yandex,ready
+933,3002387075,Мясо дуэт,https://eda.yandex.kz/almaty/r/3002387075,yandex,ready
+934,3002387100,Мясо по тайски,https://eda.yandex.kz/almaty/r/3002387100,yandex,ready
+935,2019741989,Цезарь,https://eda.yandex.kz/almaty/r/2019741989,yandex,ready
+936,2019740984,Сельдь под шубой,https://eda.yandex.kz/almaty/r/2019740984,yandex,ready
+937,2019743199,Русская закуска,https://eda.yandex.kz/almaty/r/2019743199,yandex,ready
+938,2019745629,Омлет фаршированный,https://eda.yandex.kz/almaty/r/2019745629,yandex,ready
+939,2019741314,Гнездо глухаря,https://eda.yandex.kz/almaty/r/2019741314,yandex,ready
+940,3028535447,Европейский,https://eda.yandex.kz/almaty/r/3028535447,yandex,ready
+941,3025381096,Европейский сет,https://eda.yandex.kz/almaty/r/3025381096,yandex,ready
+942,885d2c7e3fd84f66b6005f135d9ecd6a000400020002,Mr. Proper floor and wall cleaner,https://eda.yandex.kz/almaty/r/885d2c7e3fd84f66b6005f135d9ecd6a000400020002,yandex,ready
+943,fb21b37cc1094f48a5d48ce666c5119e000400020002,A'su still water,https://eda.yandex.kz/almaty/r/fb21b37cc1094f48a5d48ce666c5119e000400020002,yandex,ready
+944,1c93a89824b04fc6adf0cdd165395608000300020002,7 Morey salmon slices,https://eda.yandex.kz/almaty/r/1c93a89824b04fc6adf0cdd165395608000300020002,yandex,ready
+945,c2a2d33afcf949d78a6b6f1f43dbd991000200020000,Samal still water,https://eda.yandex.kz/almaty/r/c2a2d33afcf949d78a6b6f1f43dbd991000200020000,yandex,ready
+946,95b42e97bd1048ab8e266babbdc797dd000300020002,Line 21 Decordi dry rosé sparking wine,https://eda.yandex.kz/almaty/r/95b42e97bd1048ab8e266babbdc797dd000300020002,yandex,ready
+947,3026431139,Бризоль,https://eda.yandex.kz/almaty/r/3026431139,yandex,ready
+948,3026431100,Куриная грудка со шпинатным соусом,https://eda.yandex.kz/almaty/r/3026431100,yandex,ready
+949,3026431137,Цыпленок табака,https://eda.yandex.kz/almaty/r/3026431137,yandex,ready
+950,3026431213,Бургер,https://eda.yandex.kz/almaty/r/3026431213,yandex,ready
+951,3026431227,Бефстроганов,https://eda.yandex.kz/almaty/r/3026431227,yandex,ready
+952,be3a3608-4bb1-487f-a5f3-69f84080c026,"Печенье ""Европейское овсяное""",https://eda.yandex.kz/almaty/r/be3a3608-4bb1-487f-a5f3-69f84080c026,yandex,ready
+953,3017877629,Сет Европейский (1чел),https://eda.yandex.kz/almaty/r/3017877629,yandex,ready
+954,medina_6qpkh,Medina,https://eda.yandex.kz/almaty/r/medina_6qpkh,yandex,ready
+955,3015727319,Фрикасе с грибами,https://eda.yandex.kz/almaty/r/3015727319,yandex,ready
+956,3017875299,Сет Европейский (1чел),https://eda.yandex.kz/almaty/r/3017875299,yandex,ready
+957,3015157766,Куриная грудка по-европейски,https://eda.yandex.kz/almaty/r/3015157766,yandex,ready
+958,2dceba2b-8328-463c-aafd-0992943eb23b,РЕ-ЭПИТОЛ 30 гр мазь  Рафинированная смола ели европейской,https://eda.yandex.kz/almaty/r/2dceba2b-8328-463c-aafd-0992943eb23b,yandex,ready
+959,lagmanxana_vostochka,Восточка,https://eda.yandex.kz/almaty/r/lagmanxana_vostochka,yandex,ready
+960,2014981639,Бризоль из говядины,https://eda.yandex.kz/almaty/r/2014981639,yandex,ready
+961,2070029589,Вареники,https://eda.yandex.kz/almaty/r/2070029589,yandex,ready
+962,3019988727,Фрикасе,https://eda.yandex.kz/almaty/r/3019988727,yandex,ready
+963,2014983159,Картофель по-деревенски,https://eda.yandex.kz/almaty/r/2014983159,yandex,ready
+964,2014980289,Курица на жаровне,https://eda.yandex.kz/almaty/r/2014980289,yandex,ready
+965,shashlychnyj_dvor_m82bt,Шашлычный Двор,https://eda.yandex.kz/almaty/r/shashlychnyj_dvor_m82bt,yandex,ready
+966,3019132572,Телятина с грибами в сливочном соусе,https://eda.yandex.kz/almaty/r/3019132572,yandex,ready
+967,3019132591,Бефстроган с картофельным пюре,https://eda.yandex.kz/almaty/r/3019132591,yandex,ready
+968,3029037562,Томленый барашек с овощами ,https://eda.yandex.kz/almaty/r/3029037562,yandex,ready
+969,3029037360,Гриль-стейк из курицы с ананасами ,https://eda.yandex.kz/almaty/r/3029037360,yandex,ready
+970,3019132588,Мясо по-тайски,https://eda.yandex.kz/almaty/r/3019132588,yandex,ready
+971,steakmaster_prospekt_gagarina_206v,Steakmaster,https://eda.yandex.kz/almaty/r/steakmaster_prospekt_gagarina_206v,yandex,ready
+972,206448585,Куриное филе с овощами,https://eda.yandex.kz/almaty/r/206448585,yandex,ready
+973,1995307320,Мистер Твистер,https://eda.yandex.kz/almaty/r/1995307320,yandex,ready
+974,1995307755,Курица Терияки,https://eda.yandex.kz/almaty/r/1995307755,yandex,ready
+975,439497206,Крылышки имбирные,https://eda.yandex.kz/almaty/r/439497206,yandex,ready
+976,3003436519,Амир Тимур,https://eda.yandex.kz/almaty/r/3003436519,yandex,ready
+977,3026847904,Мясо по-тайски с рисом,https://eda.yandex.kz/almaty/r/3026847904,yandex,ready
+978,3026847901,Мясо с зеленым луком,https://eda.yandex.kz/almaty/r/3026847901,yandex,ready
+979,2014951084,Самса с мясом,https://eda.yandex.kz/almaty/r/2014951084,yandex,ready
+980,3029451959,Брокколи с мясом,https://eda.yandex.kz/almaty/r/3029451959,yandex,ready
+981,3026847900,Фри с мясом,https://eda.yandex.kz/almaty/r/3026847900,yandex,ready
+982,1488876009,Сельдерей с мясом,https://eda.yandex.kz/almaty/r/1488876009,yandex,ready
+983,1488876024,Жареное мясо с черными грибами,https://eda.yandex.kz/almaty/r/1488876024,yandex,ready
+984,1488876019,Мясо с белыми грибами,https://eda.yandex.kz/almaty/r/1488876019,yandex,ready
+985,1488876149,Дрожжевые манты с мясом,https://eda.yandex.kz/almaty/r/1488876149,yandex,ready
+986,1488876054,Жареная фунчоза с мясом,https://eda.yandex.kz/almaty/r/1488876054,yandex,ready
+987,c0698e95-352d-4336-b43c-b98734ddcb2f,"Яйцо куриное фермерское, 15 шт",https://eda.yandex.kz/almaty/r/c0698e95-352d-4336-b43c-b98734ddcb2f,yandex,ready
+988,cb76b869-3952-4700-ba69-6a2654b11af1,"Яйцо куриное фермерское, 10 шт",https://eda.yandex.kz/almaty/r/cb76b869-3952-4700-ba69-6a2654b11af1,yandex,ready
+989,7880dda0-081b-44df-a6a2-abe54bb0fe2a,Чипсы с кайенским перцем из мяса птицы,https://eda.yandex.kz/almaty/r/7880dda0-081b-44df-a6a2-abe54bb0fe2a,yandex,ready
+990,c8c34b9d-497b-4b73-9949-14acf530ee54,Шужык из мяса индейки зам. 1кг,https://eda.yandex.kz/almaty/r/c8c34b9d-497b-4b73-9949-14acf530ee54,yandex,ready
+991,f6a1dbb7-8ea8-41c7-8f41-a1817ca5ee39,"Котлета для бургера из мраморной говядины, вакуум зам., 390 г",https://eda.yandex.kz/almaty/r/f6a1dbb7-8ea8-41c7-8f41-a1817ca5ee39,yandex,ready
+992,2019751749,Мясо по-королевски,https://eda.yandex.kz/almaty/r/2019751749,yandex,ready
+993,2019751859,Мясо по-французски,https://eda.yandex.kz/almaty/r/2019751859,yandex,ready
+994,2019738774,Шампиньоны жареные с мясом,https://eda.yandex.kz/almaty/r/2019738774,yandex,ready
+995,2019742789,Лаваш с мясом,https://eda.yandex.kz/almaty/r/2019742789,yandex,ready
+996,2019753744,Рамен с мясом,https://eda.yandex.kz/almaty/r/2019753744,yandex,ready
+997,qaganat_bigay,Qaganat,https://eda.yandex.kz/almaty/r/qaganat_bigay,yandex,ready
+998,3029108673,Орама с тыквой и мясом,https://eda.yandex.kz/almaty/r/3029108673,yandex,ready
+999,3027050229,Чебурек с мясом,https://eda.yandex.kz/almaty/r/3027050229,yandex,ready
+1000,2023552779,Самса с мясом,https://eda.yandex.kz/almaty/r/2023552779,yandex,ready
+1001,3014416237,Орама с мясом с картофелем,https://eda.yandex.kz/almaty/r/3014416237,yandex,ready
+1002,de4e7544-249a-410a-b201-e7aa1a71f728,Филе Кус-Вкус охлажденное весовое,https://eda.yandex.kz/almaty/r/de4e7544-249a-410a-b201-e7aa1a71f728,yandex,ready
+1003,205bb7ef-8d4f-49fc-9f5f-f1c426def8db,Чебупели Горячая Штучка Сочные с мясом 300 г,https://eda.yandex.kz/almaty/r/205bb7ef-8d4f-49fc-9f5f-f1c426def8db,yandex,ready
+1004,b690b147-3bb1-487d-a403-4f02e134c70a,Наггетсы куриные Мираторг Классические 250 г,https://eda.yandex.kz/almaty/r/b690b147-3bb1-487d-a403-4f02e134c70a,yandex,ready
+1005,dfb8942e-39d9-473c-b88c-24d49fd2604d,Окорочок цыпленка-бройлера Ресурс Разделка замороженный,https://eda.yandex.kz/almaty/r/dfb8942e-39d9-473c-b88c-24d49fd2604d,yandex,ready
+1006,f2b814d2-8c0d-43c0-b536-7cac64a32a2b,Самса слоеная с мясом 100 г,https://eda.yandex.kz/almaty/r/f2b814d2-8c0d-43c0-b536-7cac64a32a2b,yandex,ready
+1007,3009462797,Фри с мясом,https://eda.yandex.kz/almaty/r/3009462797,yandex,ready
+1008,tagam_mikrorajon_orbita3_1,Tagam,https://eda.yandex.kz/almaty/r/tagam_mikrorajon_orbita3_1,yandex,ready
+1009,3015604294,Мясо по-тайски,https://eda.yandex.kz/almaty/r/3015604294,yandex,ready
+1010,3014202304,Орама с мясом,https://eda.yandex.kz/almaty/r/3014202304,yandex,ready
+1011,3017198192,Мясо по-казахски,https://eda.yandex.kz/almaty/r/3017198192,yandex,ready
+1012,3017198275,Хан Чебурек с мясом,https://eda.yandex.kz/almaty/r/3017198275,yandex,ready
+1013,3017198142,Самса с мясом,https://eda.yandex.kz/almaty/r/3017198142,yandex,ready
+1014,3017198146,Блинчики с мясом,https://eda.yandex.kz/almaty/r/3017198146,yandex,ready
+1015,3001687429,Пиде с рубленым мясом,https://eda.yandex.kz/almaty/r/3001687429,yandex,ready
+1016,3001687355,Мясо по-казахски,https://eda.yandex.kz/almaty/r/3001687355,yandex,ready
+1017,3001687417,Оливье с мясом,https://eda.yandex.kz/almaty/r/3001687417,yandex,ready
+1018,3001687404,Чебупели с мясом,https://eda.yandex.kz/almaty/r/3001687404,yandex,ready
+1019,2010236284,Фри с мясом,https://eda.yandex.kz/almaty/r/2010236284,yandex,ready
+1020,2010236734,Хычины с мясом,https://eda.yandex.kz/almaty/r/2010236734,yandex,ready
+1021,2010236269,Мясо по-деревенски,https://eda.yandex.kz/almaty/r/2010236269,yandex,ready
+1022,2010236294,Мясо по-тайски,https://eda.yandex.kz/almaty/r/2010236294,yandex,ready
+1023,2010236164,Оливье с мясом,https://eda.yandex.kz/almaty/r/2010236164,yandex,ready
+1024,plov_v_korobochke_rozybakieva_247a,#ПЛОВ_ВКОРОБОЧКЕ,https://eda.yandex.kz/almaty/r/plov_v_korobochke_rozybakieva_247a,yandex,ready
+1025,3020612322,Двойное мясо на лагман,https://eda.yandex.kz/almaty/r/3020612322,yandex,ready
+1026,3023779218,Двойное мясо на плов,https://eda.yandex.kz/almaty/r/3023779218,yandex,ready
+1027,1990376925,Мясо с овощами в кисло-остром соусе,https://eda.yandex.kz/almaty/r/1990376925,yandex,ready
+1028,zhan_plov_lagmana,Жан Плов Лагман,https://eda.yandex.kz/almaty/r/zhan_plov_lagmana,yandex,ready
+1029,3026746641,Мясо по-тайски с рисом,https://eda.yandex.kz/almaty/r/3026746641,yandex,ready
+1030,2093980952,Картофель с мясом по-домашнему,https://eda.yandex.kz/almaty/r/2093980952,yandex,ready
+1031,3001204074,Блинчики с мясом,https://eda.yandex.kz/almaty/r/3001204074,yandex,ready
+1032,3001204036,Жареная картошечка по-домашнему с луком и мясом,https://eda.yandex.kz/almaty/r/3001204036,yandex,ready
+1033,3022729357,Рамен жареный с мясом,https://eda.yandex.kz/almaty/r/3022729357,yandex,ready
+1034,3012396078,Мясо по-тайски,https://eda.yandex.kz/almaty/r/3012396078,yandex,ready
+1035,3012395984,Мясо Хе,https://eda.yandex.kz/almaty/r/3012395984,yandex,ready
+1036,3012396043,Мясо на жаровне,https://eda.yandex.kz/almaty/r/3012396043,yandex,ready
+1037,3012396104,Картофель по-домашнему с мясом,https://eda.yandex.kz/almaty/r/3012396104,yandex,ready
+1038,3022379085,Сковорода с жареным мясом ,https://eda.yandex.kz/almaty/r/3022379085,yandex,ready
+1039,3022379882,Курица в кисло-сладком соусе ,https://eda.yandex.kz/almaty/r/3022379882,yandex,ready
+1040,3022379886,Бефстроганов ,https://eda.yandex.kz/almaty/r/3022379886,yandex,ready
+1041,3022379883,Пастуший пирог ,https://eda.yandex.kz/almaty/r/3022379883,yandex,ready
+1042,3026345015,Курочка с пастой Rosmarino,https://eda.yandex.kz/almaty/r/3026345015,yandex,ready
+1043,kochere_kafe,Kochere Рatisserie,https://eda.yandex.kz/almaty/r/kochere_kafe,yandex,ready
+1044,3001756795,Мясо с овощами,https://eda.yandex.kz/almaty/r/3001756795,yandex,ready
+1045,3001756793,Мясо с цветной капустой на жаровне,https://eda.yandex.kz/almaty/r/3001756793,yandex,ready
+1046,3001756797,Обжаренное мясо на сковороде,https://eda.yandex.kz/almaty/r/3001756797,yandex,ready
+1047,3001756798,Мясо по-азиатски на жаровне,https://eda.yandex.kz/almaty/r/3001756798,yandex,ready
+1048,3001756761,Пиде с мясом,https://eda.yandex.kz/almaty/r/3001756761,yandex,ready
+1049,3024250924,Хачапури с мясом,https://eda.yandex.kz/almaty/r/3024250924,yandex,ready
+1050,3024250839,Завтрак с сыром халуми и копченым мясом,https://eda.yandex.kz/almaty/r/3024250839,yandex,ready
+1051,2036723539,Десерт Молочная девочка,https://eda.yandex.kz/almaty/r/2036723539,yandex,ready
+1052,2036723534,Десерт Медовик,https://eda.yandex.kz/almaty/r/2036723534,yandex,ready
+1053,3024525364,Десерт Кукис,https://eda.yandex.kz/almaty/r/3024525364,yandex,ready
+1054,3008989486,Десерт Сникерс,https://eda.yandex.kz/almaty/r/3008989486,yandex,ready
+1055,2036723554,Десерт Чизкейк Испанский,https://eda.yandex.kz/almaty/r/2036723554,yandex,ready
+1056,3019244383,Пироженое Чизкейк с шоколадной крошкой,https://eda.yandex.kz/almaty/r/3019244383,yandex,ready
+1057,3019244384,Донат Клубничный,https://eda.yandex.kz/almaty/r/3019244384,yandex,ready
+1058,3009462792,Пироженое Чизкейк,https://eda.yandex.kz/almaty/r/3009462792,yandex,ready
+1059,3009462744,Пряник 300гр,https://eda.yandex.kz/almaty/r/3009462744,yandex,ready
+1060,3017390090,Донат Орео,https://eda.yandex.kz/almaty/r/3017390090,yandex,ready
+1061,3014202245,"Торт ""Красный бархат""",https://eda.yandex.kz/almaty/r/3014202245,yandex,ready
+1062,whoopie_pznoi,Whoopie Cakes,https://eda.yandex.kz/almaty/r/whoopie_pznoi,yandex,ready
+1063,2036394059,Капкейк,https://eda.yandex.kz/almaty/r/2036394059,yandex,ready
+1064,3025900848,Snickers Roll,https://eda.yandex.kz/almaty/r/3025900848,yandex,ready
+1065,3029145899,Raspberry Tart,https://eda.yandex.kz/almaty/r/3029145899,yandex,ready
+1066,3029145895,Eskimo,https://eda.yandex.kz/almaty/r/3029145895,yandex,ready
+1067,994daf1b-4578-4074-932c-4db3a543ced9,"Десерт ""Macarons"" Ассорти (0,150 кг)",https://eda.yandex.kz/almaty/r/994daf1b-4578-4074-932c-4db3a543ced9,yandex,ready
+1068,26befa15-928d-45b3-b578-ea294126f7b2,"Десерт в стаканчике ""Тирамису"" халал (0,130 кг)",https://eda.yandex.kz/almaty/r/26befa15-928d-45b3-b578-ea294126f7b2,yandex,ready
+1069,be1e7922-de57-42e2-a558-208e8f76298a,"Пирожное ""Картошка"" рулет  (0,450 кг)",https://eda.yandex.kz/almaty/r/be1e7922-de57-42e2-a558-208e8f76298a,yandex,ready
+1070,e35d7d2c-dd73-4667-a9b0-d13e40d8b1fc,"Пирожное ""Эскимо"" (0,05 кг)",https://eda.yandex.kz/almaty/r/e35d7d2c-dd73-4667-a9b0-d13e40d8b1fc,yandex,ready
+1071,fcb113bf-322b-4238-9200-95ab32e8890f,"Десерт в стаканчике ""Три шоко"" (0,110 кг)",https://eda.yandex.kz/almaty/r/fcb113bf-322b-4238-9200-95ab32e8890f,yandex,ready
+1072,3026009870,Маффин шоколадный,https://eda.yandex.kz/almaty/r/3026009870,yandex,ready
+1073,3026009871,Маффин апельсиновый,https://eda.yandex.kz/almaty/r/3026009871,yandex,ready
+1074,3024493299,Вишневый пирожок,https://eda.yandex.kz/almaty/r/3024493299,yandex,ready
+1075,3026037022,Синнабон,https://eda.yandex.kz/almaty/r/3026037022,yandex,ready
+1076,3026755942,Трайфл Медовый,https://eda.yandex.kz/almaty/r/3026755942,yandex,ready
+1077,3026755941,Трайфл Лесные Ягоды,https://eda.yandex.kz/almaty/r/3026755941,yandex,ready
+1078,3026452714,Айс Микс тройная шоколадная крошка,https://eda.yandex.kz/almaty/r/3026452714,yandex,ready
+1079,3001687319,Кешгул,https://eda.yandex.kz/almaty/r/3001687319,yandex,ready
+1080,3005393378,Сут баклава,https://eda.yandex.kz/almaty/r/3005393378,yandex,ready
+1081,3026734237,Трилече,https://eda.yandex.kz/almaty/r/3026734237,yandex,ready
+1082,3001687320,Шоколадный пудинг,https://eda.yandex.kz/almaty/r/3001687320,yandex,ready
+1083,3001687432,Хавуч делим с фисташкой,https://eda.yandex.kz/almaty/r/3001687432,yandex,ready
+1084,3023336477,Наполеон-сан,https://eda.yandex.kz/almaty/r/3023336477,yandex,ready
+1085,3023336379,Спелый ананас,https://eda.yandex.kz/almaty/r/3023336379,yandex,ready
+1086,3023336475,Амаи миру,https://eda.yandex.kz/almaty/r/3023336475,yandex,ready
+1087,3023336341,Топленое молоко с мисо-карамелью,https://eda.yandex.kz/almaty/r/3023336341,yandex,ready
+1088,3005684474,Сливочные орешки,https://eda.yandex.kz/almaty/r/3005684474,yandex,ready
+1089,2036297574,Донат шоколадный,https://eda.yandex.kz/almaty/r/2036297574,yandex,ready
+1090,269668610,Тарталетка с малиной,https://eda.yandex.kz/almaty/r/269668610,yandex,ready
+1091,269668645,Эклер шоколадный,https://eda.yandex.kz/almaty/r/269668645,yandex,ready
+1092,506166548,Тирамису,https://eda.yandex.kz/almaty/r/506166548,yandex,ready
+1093,269668650,Вафли Льеж,https://eda.yandex.kz/almaty/r/269668650,yandex,ready
+1094,283154230,Тарталетка безе с лимоном,https://eda.yandex.kz/almaty/r/283154230,yandex,ready
+1095,im_restaurants_,I'M Cafe,https://eda.yandex.kz/almaty/r/im_restaurants_,yandex,ready
+1096,3016615235,Донат Ягодный,https://eda.yandex.kz/almaty/r/3016615235,yandex,ready
+1097,3022306110,Круассан с сыром DLV,https://eda.yandex.kz/almaty/r/3022306110,yandex,ready
+1098,3022306108,Донат орео DLV,https://eda.yandex.kz/almaty/r/3022306108,yandex,ready
+1099,3022306096,Донат клубничный DLV,https://eda.yandex.kz/almaty/r/3022306096,yandex,ready
+1100,3022306100,Круассан DLV,https://eda.yandex.kz/almaty/r/3022306100,yandex,ready
+1101,totsshu_,Totsshu,https://eda.yandex.kz/almaty/r/totsshu_,yandex,ready
+1102,3026844624,Жент в шоколаде L,https://eda.yandex.kz/almaty/r/3026844624,yandex,ready
+1103,3026844630,Жент в шоколаде M,https://eda.yandex.kz/almaty/r/3026844630,yandex,ready
+1104,3026844629,Орешки со сгущенкой,https://eda.yandex.kz/almaty/r/3026844629,yandex,ready
+1105,3026844623,Наполеон,https://eda.yandex.kz/almaty/r/3026844623,yandex,ready
+1106,3026844631,Медовик,https://eda.yandex.kz/almaty/r/3026844631,yandex,ready
+1107,374cc1b9-b375-4ff4-9c87-efca499f06e8,"Десерт ""QVINTO"", Essen, 174 г, в ассортименте",https://eda.yandex.kz/almaty/r/374cc1b9-b375-4ff4-9c87-efca499f06e8,yandex,ready
+1108,35c02879-6b52-449d-b52e-88ef9265a937,"Десерт ""Ломтишка"", Акконд, 140 г",https://eda.yandex.kz/almaty/r/35c02879-6b52-449d-b52e-88ef9265a937,yandex,ready
+1109,06a313a6-eb55-499e-8d8b-bf270ae93ce8,"Десерт ""Bonjour"", Konti, 232 г, в ассортименте",https://eda.yandex.kz/almaty/r/06a313a6-eb55-499e-8d8b-bf270ae93ce8,yandex,ready
+1110,3d72da14-118f-41d1-934e-4a09dbba9184,"Десерт с подарком, Kids Box, 20 г, в ассортименте",https://eda.yandex.kz/almaty/r/3d72da14-118f-41d1-934e-4a09dbba9184,yandex,ready
+1111,ce1e6320-450a-444c-a6fb-4bee1079c0ea,"Пастила ""Белёвская"", Белёвский десерт, без сахара, 55 г, в ассортименте",https://eda.yandex.kz/almaty/r/ce1e6320-450a-444c-a6fb-4bee1079c0ea,yandex,ready
+1112,3015123885,Клубничный пончик,https://eda.yandex.kz/almaty/r/3015123885,yandex,ready
+1113,5000000014698382,Чизкейк,https://eda.yandex.kz/almaty/r/5000000014698382,yandex,ready
+1114,5000000014698402,Шоколадный маффин,https://eda.yandex.kz/almaty/r/5000000014698402,yandex,ready
+1115,3008718375,Чизкейк New-York,https://eda.yandex.kz/almaty/r/3008718375,yandex,ready
+1116,3008718394,Торт Три Шоколада,https://eda.yandex.kz/almaty/r/3008718394,yandex,ready
+1117,3008718385,Наполеон,https://eda.yandex.kz/almaty/r/3008718385,yandex,ready
+1118,a02c12d3-439b-4b36-ad5a-ab07dae69ca2,Пончик с розовой глазурью и лесными ягодами,https://eda.yandex.kz/almaty/r/a02c12d3-439b-4b36-ad5a-ab07dae69ca2,yandex,ready
+1119,250d3f2b-7389-4f48-82e2-f9537c445f9a,Пончик с ореховой начинкой,https://eda.yandex.kz/almaty/r/250d3f2b-7389-4f48-82e2-f9537c445f9a,yandex,ready
+1120,6b566398-3385-40dd-9d8c-176273ac3c99,ДОНАТ МАЛИНОВЫЙ,https://eda.yandex.kz/almaty/r/6b566398-3385-40dd-9d8c-176273ac3c99,yandex,ready
+1121,beca3d91-6f33-4403-87ac-633b6eae482b,ДОНАТ КОКОСОВЫЙ С ШОК.ГЛАЗ.И КОКОС.ПОСЫПКОЙ,https://eda.yandex.kz/almaty/r/beca3d91-6f33-4403-87ac-633b6eae482b,yandex,ready
+1122,880cf236-2b43-4da4-9a86-00c8f4c4cce9,ДОНАТ С РОЗОВОЙ ГЛАЗУРЬЮ И МЭРШМЭЛЛОУ STOKSON,https://eda.yandex.kz/almaty/r/880cf236-2b43-4da4-9a86-00c8f4c4cce9,yandex,ready
+1123,5000000009235582,Муравейник,https://eda.yandex.kz/almaty/r/5000000009235582,yandex,ready
+1124,3014416201,Чизкейк Нью-Йорк,https://eda.yandex.kz/almaty/r/3014416201,yandex,ready
+1125,pxalixinkali_asljx,Лали Хинкали,https://eda.yandex.kz/almaty/r/pxalixinkali_asljx,yandex,ready
+1126,3027692913,Мини Хинкали с вишней и сыром креметте,https://eda.yandex.kz/almaty/r/3027692913,yandex,ready
+1127,2096320202,Чизкейк испанский,https://eda.yandex.kz/almaty/r/2096320202,yandex,ready
+1128,3006564643,Клюквенный сметанник,https://eda.yandex.kz/almaty/r/3006564643,yandex,ready
+1129,755906ec-5bab-4e54-8a93-03c8d1013167,Пирожное Kinder охл молочный ломтик т-20 28 г,https://eda.yandex.kz/almaty/r/755906ec-5bab-4e54-8a93-03c8d1013167,yandex,ready
+1130,d74ac534-09d4-4cf2-b22b-8c814d83187e,"Десерт Ehrmann Шоколад 4,9% 200 г",https://eda.yandex.kz/almaty/r/d74ac534-09d4-4cf2-b22b-8c814d83187e,yandex,ready
+1131,a13e902a-f286-44c2-896c-9c3c60df7abf,"Творожок Чудо черника 4,2% 100 г",https://eda.yandex.kz/almaty/r/a13e902a-f286-44c2-896c-9c3c60df7abf,yandex,ready
+1132,b611933e-b84e-4f97-aabf-ce6e920dac1f,Творожок Чудо двухслойный клубника-земляника 4% 100 г,https://eda.yandex.kz/almaty/r/b611933e-b84e-4f97-aabf-ce6e920dac1f,yandex,ready
+1133,7b921d5c-8d3f-40f6-aa56-ef47ac159db7,Творожок Простоквашино клубника-земляника 130 г,https://eda.yandex.kz/almaty/r/7b921d5c-8d3f-40f6-aa56-ef47ac159db7,yandex,ready
+1134,3011305799,Сырники с иримшиком,https://eda.yandex.kz/almaty/r/3011305799,yandex,ready
+1135,2067678509,Сырники классические,https://eda.yandex.kz/almaty/r/2067678509,yandex,ready
+1136,3021308174,"Омлет с грибами и сыром и каша рисовая с кусочками персика и Капучино 0,3",https://eda.yandex.kz/almaty/r/3021308174,yandex,ready
+1137,3028948218,Казакша завтрак,https://eda.yandex.kz/almaty/r/3028948218,yandex,ready
+1138,2036723104,Английский завтрак,https://eda.yandex.kz/almaty/r/2036723104,yandex,ready
+1139,3009149788,Круассан классический,https://eda.yandex.kz/almaty/r/3009149788,yandex,ready
+1140,3028977483,Круассан Капрезе,https://eda.yandex.kz/almaty/r/3028977483,yandex,ready
+1141,3009149818,Круассан с лососем,https://eda.yandex.kz/almaty/r/3009149818,yandex,ready
+1142,3009149810,Сырники под ванильной заливкой,https://eda.yandex.kz/almaty/r/3009149810,yandex,ready
+1143,3009149801,Блины с нутеллой,https://eda.yandex.kz/almaty/r/3009149801,yandex,ready
+1144,2036393899,Shrimp Breakfast,https://eda.yandex.kz/almaty/r/2036393899,yandex,ready
+1145,2036393964,Morning in Nice,https://eda.yandex.kz/almaty/r/2036393964,yandex,ready
+1146,2036393934,Hampton,https://eda.yandex.kz/almaty/r/2036393934,yandex,ready
+1147,2036393944,Grandma from Brooklyn,https://eda.yandex.kz/almaty/r/2036393944,yandex,ready
+1148,2036393894,Your baby breakfast,https://eda.yandex.kz/almaty/r/2036393894,yandex,ready
+1149,270040915,Provence,https://eda.yandex.kz/almaty/r/270040915,yandex,ready
+1150,493557530,Сырники по-французски,https://eda.yandex.kz/almaty/r/493557530,yandex,ready
+1151,270040910,Bonjour,https://eda.yandex.kz/almaty/r/270040910,yandex,ready
+1152,493560840,Гранола,https://eda.yandex.kz/almaty/r/493560840,yandex,ready
+1153,533633473,Круассан Atlantique,https://eda.yandex.kz/almaty/r/533633473,yandex,ready
+1154,angel_in_us_cmqdp_prospekt_nazarbaeva_226,Angel in us,https://eda.yandex.kz/almaty/r/angel_in_us_cmqdp_prospekt_nazarbaeva_226,yandex,ready
+1155,2065665273,Блины классические,https://eda.yandex.kz/almaty/r/2065665273,yandex,ready
+1156,2065487678,Белковый Ролл-омлет,https://eda.yandex.kz/almaty/r/2065487678,yandex,ready
+1157,2065487653,Каша овсянная,https://eda.yandex.kz/almaty/r/2065487653,yandex,ready
+1158,2065487888,Гранола,https://eda.yandex.kz/almaty/r/2065487888,yandex,ready
+1159,2065487688,Авокадо тост,https://eda.yandex.kz/almaty/r/2065487688,yandex,ready
+1160,3001687341,Яйцо вареное,https://eda.yandex.kz/almaty/r/3001687341,yandex,ready
+1161,3001687302,Сырники,https://eda.yandex.kz/almaty/r/3001687302,yandex,ready
+1162,3013605113,Клаб-сэндвич,https://eda.yandex.kz/almaty/r/3013605113,yandex,ready
+1163,3001687414,Яичница с куриными сосисками,https://eda.yandex.kz/almaty/r/3001687414,yandex,ready
+1164,3001687413,Блины с творогом,https://eda.yandex.kz/almaty/r/3001687413,yandex,ready
+1165,3016813863,Каша овсяная,https://eda.yandex.kz/almaty/r/3016813863,yandex,ready
+1166,3016813851,Рисовая каша,https://eda.yandex.kz/almaty/r/3016813851,yandex,ready
+1167,2023552114,Яичница с колбасой,https://eda.yandex.kz/almaty/r/2023552114,yandex,ready
+1168,2023552134,Яйцо вареное,https://eda.yandex.kz/almaty/r/2023552134,yandex,ready
+1169,fbd12996-cef2-4d60-ac25-53b5753f86a8,Завтрак Natige Breakfast овсяный с бананом 140 г,https://eda.yandex.kz/almaty/r/fbd12996-cef2-4d60-ac25-53b5753f86a8,yandex,ready
+1170,349a8ac5-f8fb-445a-bd26-4aff80fa655b,Завтрак Natige Breakfast овсяный яблоко-корица 140 г,https://eda.yandex.kz/almaty/r/349a8ac5-f8fb-445a-bd26-4aff80fa655b,yandex,ready
+1171,8c8714de-8ec9-40a3-8549-dfb629bc4dae,Завтрак Natige Breakfast овсяный с цветочным медом 140 г,https://eda.yandex.kz/almaty/r/8c8714de-8ec9-40a3-8549-dfb629bc4dae,yandex,ready
+1172,98759beb-5c07-4c28-b4e5-3bcaf0fc0b47,Завтрак Nestlé шоколадный 460 г,https://eda.yandex.kz/almaty/r/98759beb-5c07-4c28-b4e5-3bcaf0fc0b47,yandex,ready
+1173,e8546c56-8a3c-4597-ac72-e8b85fecc5dd,Завтрак сухой пшеница с медом 150 г,https://eda.yandex.kz/almaty/r/e8546c56-8a3c-4597-ac72-e8b85fecc5dd,yandex,ready
+1174,3029486764,Неаполитанский завтрак New,https://eda.yandex.kz/almaty/r/3029486764,yandex,ready
+1175,3029486644,Швейцарский завтрак,https://eda.yandex.kz/almaty/r/3029486644,yandex,ready
+1176,3029486641,Американский завтрак,https://eda.yandex.kz/almaty/r/3029486641,yandex,ready
+1177,3029486728,Кипрский завтрак,https://eda.yandex.kz/almaty/r/3029486728,yandex,ready
+1178,3019217714,Авторский завтрак с лососем,https://eda.yandex.kz/almaty/r/3019217714,yandex,ready
+1179,3019217789,Деревенский завтрак,https://eda.yandex.kz/almaty/r/3019217789,yandex,ready
+1180,3019217964,Баварский завтрак,https://eda.yandex.kz/almaty/r/3019217964,yandex,ready
+1181,3019217685,Каша овсяная на молоке с ягодами,https://eda.yandex.kz/almaty/r/3019217685,yandex,ready
+1182,3012791146,Тартин Бенедикт с говяжьей ветчиной,https://eda.yandex.kz/almaty/r/3012791146,yandex,ready
+1183,3017884728,"Панкейки с ягодами, бананом и кленовым сиропом",https://eda.yandex.kz/almaty/r/3017884728,yandex,ready
+1184,3012791120,Тартин Бенедикт с малосольным лососем,https://eda.yandex.kz/almaty/r/3012791120,yandex,ready
+1185,3015816529,Картофельные драники с домашней сметаной,https://eda.yandex.kz/almaty/r/3015816529,yandex,ready
+1186,3012791172,Фирменная гранола с чиа йогуртом,https://eda.yandex.kz/almaty/r/3012791172,yandex,ready
+1187,2036297289,Сырники с творожным кремом и ягодным компоте,https://eda.yandex.kz/almaty/r/2036297289,yandex,ready
+1188,2036297324,Блины с джемом и сметаной,https://eda.yandex.kz/almaty/r/2036297324,yandex,ready
+1189,2036297334,Блины с курицей и грибами,https://eda.yandex.kz/almaty/r/2036297334,yandex,ready
+1190,2036297344,Блинчики с творогом,https://eda.yandex.kz/almaty/r/2036297344,yandex,ready
+1191,3002004198,Английский завтрак,https://eda.yandex.kz/almaty/r/3002004198,yandex,ready
+1192,3021910261,Американский завтрак,https://eda.yandex.kz/almaty/r/3021910261,yandex,ready
+1193,3021910258,Греческий завтрак,https://eda.yandex.kz/almaty/r/3021910258,yandex,ready
+1194,3021910264,Английский завтрак,https://eda.yandex.kz/almaty/r/3021910264,yandex,ready
+1195,3027084388,"Завтрак со страчателлой, колбасками, авокадо, яйцом, фокаччей, колбасками",https://eda.yandex.kz/almaty/r/3027084388,yandex,ready
+1196,3027084382,"Панини с говяжьей мортаделлой, рукколой, страчателлой и фисташкой",https://eda.yandex.kz/almaty/r/3027084382,yandex,ready
+1197,3027084359,Сырники c рикоттой и лимонным курдом,https://eda.yandex.kz/almaty/r/3027084359,yandex,ready
+1198,3027084443,"Панини с томатами, песто, страчателлой и рукколой",https://eda.yandex.kz/almaty/r/3027084443,yandex,ready
+1199,3027084364,"Завтрак по-милански со скремблом, томатной сальсой, слабосоленым лососем, мятым авокадо и фокаччей",https://eda.yandex.kz/almaty/r/3027084364,yandex,ready
+1200,3025842382,Скрэмбл с индейкой,https://eda.yandex.kz/almaty/r/3025842382,yandex,ready
+1201,3025842381,На седьмом небе,https://eda.yandex.kz/almaty/r/3025842381,yandex,ready
+1202,3025842380,Омлет с авокадо,https://eda.yandex.kz/almaty/r/3025842380,yandex,ready
+1203,3025835653,Бельгиский вафли,https://eda.yandex.kz/almaty/r/3025835653,yandex,ready
+1204,3025842492,Творог с бананом и ягодами,https://eda.yandex.kz/almaty/r/3025842492,yandex,ready
+1205,teadot_pf538,Teadot,https://eda.yandex.kz/almaty/r/teadot_pf538,yandex,ready
+1206,3029359460,Тамагояки с десертом,https://eda.yandex.kz/almaty/r/3029359460,yandex,ready
+1207,3029359481,Королевский завтрак,https://eda.yandex.kz/almaty/r/3029359481,yandex,ready
+1208,3029359527,Сладкие блины с орешками,https://eda.yandex.kz/almaty/r/3029359527,yandex,ready
+1209,3029359666,Сырники Se,https://eda.yandex.kz/almaty/r/3029359666,yandex,ready
+1210,3029439352,Американский завтрак,https://eda.yandex.kz/almaty/r/3029439352,yandex,ready
+1211,3029439283,Французский завтрак,https://eda.yandex.kz/almaty/r/3029439283,yandex,ready
+1212,3029439157,Английский завтрак,https://eda.yandex.kz/almaty/r/3029439157,yandex,ready
+1213,3029439406,Клаб - сэндвич с курицей,https://eda.yandex.kz/almaty/r/3029439406,yandex,ready
+1214,3029505430,Сырники,https://eda.yandex.kz/almaty/r/3029505430,yandex,ready
+1215,3025374607,Турецкий завтрак ,https://eda.yandex.kz/almaty/r/3025374607,yandex,ready
+1216,3025437289,Английский завтрак,https://eda.yandex.kz/almaty/r/3025437289,yandex,ready
+1217,3025437314,Рисовая каша,https://eda.yandex.kz/almaty/r/3025437314,yandex,ready
+1218,3025437273,Яйца пашот с авокадо,https://eda.yandex.kz/almaty/r/3025437273,yandex,ready
+1219,014f02f4-7e4c-4bef-b496-52d6cd6802f0,Круассан фисташковый Яркий Food,https://eda.yandex.kz/almaty/r/014f02f4-7e4c-4bef-b496-52d6cd6802f0,yandex,ready
+1220,8309ddd1-0522-48d2-8996-1d4fade63354,Круассан с шоколадом Яркий Food,https://eda.yandex.kz/almaty/r/8309ddd1-0522-48d2-8996-1d4fade63354,yandex,ready
+1221,9f3c1f98-5838-458d-a61a-7fffddca811f,Круассан с малиной Яркий Food,https://eda.yandex.kz/almaty/r/9f3c1f98-5838-458d-a61a-7fffddca811f,yandex,ready
+1222,31956b84-4845-4bd8-993f-fa038d2fc811,Круассан с сыром Яркий Food,https://eda.yandex.kz/almaty/r/31956b84-4845-4bd8-993f-fa038d2fc811,yandex,ready
+1223,shoq_doner,SHOQ Doner,https://eda.yandex.kz/almaty/r/shoq_doner,yandex,ready
+1224,3026501695,Детский обед с говяжьим бургером,https://eda.yandex.kz/almaty/r/3026501695,yandex,ready
+1225,3026501677,Детский обед с куриным бургером,https://eda.yandex.kz/almaty/r/3026501677,yandex,ready
+1226,pf_changs_kazakhstan,P.F. Chang's,https://eda.yandex.kz/almaty/r/pf_changs_kazakhstan,yandex,ready
+1227,3027231515,Mongolian beef premium lunch,https://eda.yandex.kz/almaty/r/3027231515,yandex,ready
+1228,3017413448,Mongolian chicken lunch,https://eda.yandex.kz/almaty/r/3017413448,yandex,ready
+1229,3017413435,Mongolian beef standard lunch,https://eda.yandex.kz/almaty/r/3017413435,yandex,ready
+1230,3028385839,Комбо Чебупати,https://eda.yandex.kz/almaty/r/3028385839,yandex,ready
+1231,3028339989,Чебурек с моцареллой,https://eda.yandex.kz/almaty/r/3028339989,yandex,ready
+1232,3028343758,Чебурек с ветчиной и сыром XL,https://eda.yandex.kz/almaty/r/3028343758,yandex,ready
+1233,3028369168,Пирог пепперони ,https://eda.yandex.kz/almaty/r/3028369168,yandex,ready
+1234,3028340717,Мини-чебуреки охотничьи ,https://eda.yandex.kz/almaty/r/3028340717,yandex,ready
+1235,3024250739,Фитнес обед,https://eda.yandex.kz/almaty/r/3024250739,yandex,ready
+1236,409ef546-b793-4f3f-b51f-526066f99f9d,"""ГД"" Котлеты с пюре (0,270 кг.)",https://eda.yandex.kz/almaty/r/409ef546-b793-4f3f-b51f-526066f99f9d,yandex,ready
+1237,7c1222be-f535-47eb-9602-854921cf401f,"""ГД"" Фрикасе с курицей и грибами (0,320 кг.)",https://eda.yandex.kz/almaty/r/7c1222be-f535-47eb-9602-854921cf401f,yandex,ready
+1238,548c51fd-a0bc-4cf1-a424-80eb39421229,"""ГД"" Шницель с рисом и овощами (0,310 кг.)",https://eda.yandex.kz/almaty/r/548c51fd-a0bc-4cf1-a424-80eb39421229,yandex,ready
+1239,91e0d526-539e-403c-8659-02a0df0738b3,"""ГД"" Киноа с лососем и овощами  (0,290 кг.)",https://eda.yandex.kz/almaty/r/91e0d526-539e-403c-8659-02a0df0738b3,yandex,ready
+1240,4cb4bc88d52b4169baf2537590b1bf16000200020001,Chicken cutlet with puree and vegetables,https://eda.yandex.kz/almaty/r/4cb4bc88d52b4169baf2537590b1bf16000200020001,yandex,ready
+1241,7cd6af7d72014b78b575ed3c3aa23f66000100020000,Chicken pilaf,https://eda.yandex.kz/almaty/r/7cd6af7d72014b78b575ed3c3aa23f66000100020000,yandex,ready
+1242,dc4fcd5858954218ae8850b2a108e087000100020000,Chicken kebab with rice and sauce,https://eda.yandex.kz/almaty/r/dc4fcd5858954218ae8850b2a108e087000100020000,yandex,ready
+1243,9b5dd7a4dbae45c0b793853b521ea00e000200020000,Chicken cutlets with mashed potatoes,https://eda.yandex.kz/almaty/r/9b5dd7a4dbae45c0b793853b521ea00e000200020000,yandex,ready
+1244,fb59dfe5f9b84e6d8314c7ece46a11d0000200020000,Lavkadan Bavarian Meat Pizza,https://eda.yandex.kz/almaty/r/fb59dfe5f9b84e6d8314c7ece46a11d0000200020000,yandex,ready
+1245,4da95ea5-e343-42c9-bfe3-e92f37b17aa8,"Тарелка обеденная, O'Kitchen, 26,5 см",https://eda.yandex.kz/almaty/r/4da95ea5-e343-42c9-bfe3-e92f37b17aa8,yandex,ready
+1246,714de658-fb7b-46c5-96c7-1b9e1bb3f591,"Тарелка обеденная ""Opal Gold Line"", 25 с",https://eda.yandex.kz/almaty/r/714de658-fb7b-46c5-96c7-1b9e1bb3f591,yandex,ready
+1247,23087864-39a7-4856-9ca4-2f6da06f147d,"Тарелка обеденная, O’Kitchen, 26,5 см, в ассортименте",https://eda.yandex.kz/almaty/r/23087864-39a7-4856-9ca4-2f6da06f147d,yandex,ready
+1248,f7966a5a-d57a-4482-937c-c8aa697df2a2,"Тарелка обеденная, TUN ART, 26,5 см, в ассортименте",https://eda.yandex.kz/almaty/r/f7966a5a-d57a-4482-937c-c8aa697df2a2,yandex,ready
+1249,72fa74ed-5659-485a-aac1-52bd3d78b281,"Тарелка обеденная, O’Kitchen, 23 см, в ассортименте",https://eda.yandex.kz/almaty/r/72fa74ed-5659-485a-aac1-52bd3d78b281,yandex,ready
+1250,15ecbcae-ff5a-418c-ab35-f4f17f2fe046,Лапша Доширак Сытный обед Говядина 110 г.,https://eda.yandex.kz/almaty/r/15ecbcae-ff5a-418c-ab35-f4f17f2fe046,yandex,ready
+1251,d817a9a7-7871-451c-9af5-2e1336ee1e3b,"ТАРЕЛКА ОБЕДЕННАЯ 20 СМ ""BASILICO"", LAVA GREY 9309347",https://eda.yandex.kz/almaty/r/d817a9a7-7871-451c-9af5-2e1336ee1e3b,yandex,ready
+1252,5a0832ec-9380-41d4-8326-000efa23100b,Лапша Доширак Сытный обед Курица 110 г.,https://eda.yandex.kz/almaty/r/5a0832ec-9380-41d4-8326-000efa23100b,yandex,ready
+1253,81b21c87-fd82-4729-a588-62e602778c5c,Сухой корм для собак Chappi «Сытный мясной обед. С говядиной по-домашнему» 15кг,https://eda.yandex.kz/almaty/r/81b21c87-fd82-4729-a588-62e602778c5c,yandex,ready
+1254,e355b71d-f2df-4b2f-9a4e-9081a41d9ed8,TZLine Тарелка обеденная 23 см с утолщенным краем WL-991014,https://eda.yandex.kz/almaty/r/e355b71d-f2df-4b2f-9a4e-9081a41d9ed8,yandex,ready
+1255,3017721490,Фитнес обед с рисом,https://eda.yandex.kz/almaty/r/3017721490,yandex,ready
+1256,48387376-b592-4e71-9609-ae0e043583cf,Сухой корм для собак Chappi «Сытный мясной обед. С говядиной по-домашнему» 15кг,https://eda.yandex.kz/almaty/r/48387376-b592-4e71-9609-ae0e043583cf,yandex,ready
+1257,e566c487-28a9-48d8-8f7c-42aeea5b3c4e,Набор тарелок обеденные 6 шт*24 см,https://eda.yandex.kz/almaty/r/e566c487-28a9-48d8-8f7c-42aeea5b3c4e,yandex,ready
+1258,7061286c-60f2-460f-b072-db408cffe057,Лапша Доширак Сытный обед Курица 110 г.,https://eda.yandex.kz/almaty/r/7061286c-60f2-460f-b072-db408cffe057,yandex,ready
+1259,062dc23c-9d1b-4f43-9d4e-d4af4a18396a,Тарелка Metro Professional Fine Dining обеденная 30 см.,https://eda.yandex.kz/almaty/r/062dc23c-9d1b-4f43-9d4e-d4af4a18396a,yandex,ready
+1260,e2ab67ed-c392-4dee-9ad1-ea9c4a886117,"""METRO PROFESSIONAL"" Тарелка обеденная 30x30см",https://eda.yandex.kz/almaty/r/e2ab67ed-c392-4dee-9ad1-ea9c4a886117,yandex,ready
+1261,pf_changs,P.F. Chang’s Ala-Park,https://eda.yandex.kz/almaty/r/pf_changs,yandex,ready
+1262,3023943560,Mongolian beef standart lunch,https://eda.yandex.kz/almaty/r/3023943560,yandex,ready
+1263,3023943576,Mongolian chicken lunch,https://eda.yandex.kz/almaty/r/3023943576,yandex,ready
+1264,921baaa0-70a7-4e34-b7f6-1d25f4586879,Лапша Доширак Сытный обед Курица 110 г.,https://eda.yandex.kz/almaty/r/921baaa0-70a7-4e34-b7f6-1d25f4586879,yandex,ready
+1265,6a6e43a2-d5c8-43e0-86e4-706a4a9cb144,ФРУТО НЯНЯ Пюре полноценный обед индейка/овощи 100гр,https://eda.yandex.kz/almaty/r/6a6e43a2-d5c8-43e0-86e4-706a4a9cb144,yandex,ready

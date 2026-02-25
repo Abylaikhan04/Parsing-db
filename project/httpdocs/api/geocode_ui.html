@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Геокодирование адресов - Restor1</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2rem;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1rem;
+        }
+        .info-box {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        .warning-box {
+            background: #fff3e0;
+            border-left: 4px solid #ff9800;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1rem;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+            font-weight: 600;
+        }
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        button:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+        #progress {
+            display: none;
+            margin-top: 20px;
+        }
+        .progress-bar {
+            background: #e0e0e0;
+            height: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+        .progress-fill {
+            background: linear-gradient(90deg, #00ff66, #00cc52);
+            height: 100%;
+            width: 0%;
+            transition: width 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        #log {
+            background: #f5f5f5;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 15px;
+            max-height: 300px;
+            overflow-y: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+        .log-entry {
+            margin-bottom: 5px;
+            padding: 5px;
+            border-radius: 3px;
+        }
+        .log-success { background: #e8f5e9; color: #2e7d32; }
+        .log-error { background: #ffebee; color: #c62828; }
+        .log-info { background: #e3f2fd; color: #1565c0; }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .stat-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🗺️ Геокодирование адресов</h1>
+        <p class="subtitle">Автоматическое получение координат для ресторанов</p>
+        
+        <div class="info-box">
+            📍 Этот инструмент найдет все рестораны без координат и получит их из адресов через Google Maps API
+        </div>
+        
+        <div class="warning-box">
+            ⚠️ <strong>Важно:</strong> Процесс может занять несколько минут из-за ограничений API (1 запрос в секунду)
+        </div>
+        
+        <button id="startBtn" onclick="startGeocoding()">Начать геокодирование</button>
+        
+        <div id="progress">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill">0%</div>
+            </div>
+            <div id="log"></div>
+            <div class="stats" id="stats" style="display: none;">
+                <div class="stat-box">
+                    <div class="stat-number" id="totalCount">0</div>
+                    <div class="stat-label">Всего</div>
+                </div>
+                <div class="stat-box" style="background: linear-gradient(135deg, #00ff66, #00cc52);">
+                    <div class="stat-number" id="successCount">0</div>
+                    <div class="stat-label">Успешно</div>
+                </div>
+                <div class="stat-box" style="background: linear-gradient(135deg, #ff5252, #d32f2f);">
+                    <div class="stat-number" id="failCount">0</div>
+                    <div class="stat-label">Ошибок</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let total = 0;
+        let success = 0;
+        let failed = 0;
+
+        function addLog(message, type = 'info') {
+            const log = document.getElementById('log');
+            const entry = document.createElement('div');
+            entry.className = `log-entry log-${type}`;
+            entry.textContent = message;
+            log.appendChild(entry);
+            log.scrollTop = log.scrollHeight;
+        }
+
+        function updateProgress() {
+            const processed = success + failed;
+            const percent = total > 0 ? Math.round((processed / total) * 100) : 0;
+            const fill = document.getElementById('progressFill');
+            fill.style.width = percent + '%';
+            fill.textContent = percent + '%';
+            
+            document.getElementById('totalCount').textContent = total;
+            document.getElementById('successCount').textContent = success;
+            document.getElementById('failCount').textContent = failed;
+        }
+
+        async function startGeocoding() {
+            const btn = document.getElementById('startBtn');
+            btn.disabled = true;
+            btn.textContent = 'Обработка...';
+            
+            document.getElementById('progress').style.display = 'block';
+            document.getElementById('stats').style.display = 'grid';
+            
+            try {
+                // Получаем рестораны без координат
+                addLog('🔍 Получение списка ресторанов...', 'info');
+                const response = await fetch('geocode_get_restaurants.php');
+                const data = await response.json();
+                
+                if (data.error) {
+                    addLog('❌ Ошибка: ' + data.error, 'error');
+                    btn.disabled = false;
+                    btn.textContent = 'Попробовать снова';
+                    return;
+                }
+                
+                const restaurants = data.restaurants;
+                total = restaurants.length;
+                
+                if (total === 0) {
+                    addLog('✅ Все рестораны уже имеют координаты!', 'success');
+                    btn.textContent = 'Готово';
+                    return;
+                }
+                
+                addLog(`📊 Найдено ${total} ресторанов без координат`, 'info');
+                updateProgress();
+                
+                // Обрабатываем каждый ресторан
+                for (const restaurant of restaurants) {
+                    addLog(`📍 Обработка: ${restaurant.name}`, 'info');
+                    
+                    try {
+                        const res = await fetch('geocode_process.php', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ restaurant })
+                        });
+                        
+                        const result = await res.json();
+                        
+                        if (result.success) {
+                            addLog(`✅ ${restaurant.name} - Координаты: ${result.lat}, ${result.lng}`, 'success');
+                            success++;
+                        } else {
+                            addLog(`❌ ${restaurant.name} - ${result.error}`, 'error');
+                            failed++;
+                        }
+                    } catch (err) {
+                        addLog(`❌ ${restaurant.name} - Ошибка запроса`, 'error');
+                        failed++;
+                    }
+                    
+                    updateProgress();
+                    
+                    // Задержка между запросами (Google API ограничение)
+                    await new Promise(resolve => setTimeout(resolve, 1000));
+                }
+                
+                addLog(`\n🎉 Готово! Успешно: ${success}, Ошибок: ${failed}`, 'success');
+                btn.textContent = 'Завершено';
+                
+            } catch (error) {
+                addLog('❌ Критическая ошибка: ' + error.message, 'error');
+                btn.disabled = false;
+                btn.textContent = 'Попробовать снова';
+            }
+        }
+    </script>
+</body>
+</html>

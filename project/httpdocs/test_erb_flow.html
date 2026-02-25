@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест ERB Flow</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .test-section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .test-section h2 {
+            margin-top: 0;
+            color: #2d3748;
+        }
+        .btn {
+            padding: 10px 20px;
+            background: #4299e1;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin: 5px;
+            font-size: 14px;
+        }
+        .btn:hover {
+            background: #3182ce;
+        }
+        pre {
+            background: #2d3748;
+            color: #68d391;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .success { color: #48bb78; font-weight: bold; }
+        .error { color: #f56565; font-weight: bold; }
+        .restaurant-item {
+            padding: 15px;
+            background: #f7fafc;
+            margin: 10px 0;
+            border-radius: 6px;
+            border: 2px solid #e2e8f0;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .restaurant-item:hover {
+            background: #edf2f7;
+            border-color: #4299e1;
+        }
+        .restaurant-item.has-coords {
+            border-color: #48bb78;
+        }
+        .restaurant-name {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .restaurant-address {
+            color: #718096;
+            font-size: 14px;
+        }
+        .restaurant-price {
+            font-size: 20px;
+            color: #2d3748;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 Тест ERB Flow → Карта</h1>
+    
+    <div class="test-section">
+        <h2>Шаг 1: Проверка API - Кухни</h2>
+        <button class="btn" onclick="testCuisines()">Загрузить кухни</button>
+        <div id="cuisines-result"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>Шаг 2: Проверка API - Блюда по кухне</h2>
+        <button class="btn" onclick="testDishes('Японская')">Загрузить японские блюда</button>
+        <button class="btn" onclick="testDishes('Кавказская')">Загрузить кавказские блюда</button>
+        <div id="dishes-result"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>Шаг 3: Проверка API - Рестораны с ценами (блюдо ID=33 "Поцелуй Гейши")</h2>
+        <button class="btn" onclick="testRestaurants(33)">Загрузить рестораны</button>
+        <div id="restaurants-result"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>Шаг 4: Переход на карту</h2>
+        <div id="map-links"></div>
+    </div>
+
+    <script>
+        async function testCuisines() {
+            const resultDiv = document.getElementById('cuisines-result');
+            resultDiv.innerHTML = '<p>Загрузка...</p>';
+            
+            try {
+                const res = await fetch('/api/erb_load_cuisines.php');
+                const data = await res.json();
+                
+                if (data.success) {
+                    resultDiv.innerHTML = `
+                        <p class="success">✓ Успешно загружено ${data.cuisines.length} кухонь</p>
+                        <pre>${JSON.stringify(data, null, 2)}</pre>
+                    `;
+                } else {
+                    resultDiv.innerHTML = `<p class="error">✗ Ошибка: ${data.error}</p>`;
+                }
+            } catch (e) {
+                resultDiv.innerHTML = `<p class="error">✗ Ошибка запроса: ${e.message}</p>`;
+            }
+        }
+
+        async function testDishes(cuisine) {
+            const resultDiv = document.getElementById('dishes-result');
+            resultDiv.innerHTML = '<p>Загрузка...</p>';
+            
+            try {
+                const res = await fetch(`/api/erb_load_dishes.php?cuisine=${encodeURIComponent(cuisine)}`);
+                const data = await res.json();
+                
+                if (data.success) {
+                    resultDiv.innerHTML = `
+                        <p class="success">✓ Успешно загружено ${data.dishes.length} блюд для "${cuisine}" кухни</p>
+                        <pre>${JSON.stringify(data, null, 2)}</pre>
+                    `;
+                } else {
+                    resultDiv.innerHTML = `<p class="error">✗ Ошибка: ${data.error}</p>`;
+                }
+            } catch (e) {
+                resultDiv.innerHTML = `<p class="error">✗ Ошибка запроса: ${e.message}</p>`;
+            }
+        }
+
+        async function testRestaurants(dishId) {
+            const resultDiv = document.getElementById('restaurants-result');
+            const mapLinksDiv = document.getElementById('map-links');
+            resultDiv.innerHTML = '<p>Загрузка...</p>';
+            mapLinksDiv.innerHTML = '';
+            
+            try {
+                const res = await fetch(`/api/erb_load_restaurants.php?dish_id=${dishId}`);
+                const data = await res.json();
+                
+                if (data.success && data.restaurants.length > 0) {
+                    resultDiv.innerHTML = `
+                        <p class="success">✓ Найдено ${data.restaurants.length} ресторанов с этим блюдом</p>
+                        <pre>${JSON.stringify(data, null, 2)}</pre>
+                    `;
+                    
+                    // Создаём кликабельные карточки ресторанов
+                    const restaurantsHtml = data.restaurants.map(r => {
+                        const lat = r.latitude || r.lat || '';
+                        const lng = r.longitude || r.lng || '';
+                        const hasCoords = lat && lng;
+                        const mapLink = hasCoords ? `index.php?lat=${lat}&lng=${lng}&zoom=16&restaurant_id=${r.id}` : '#';
+                        const coordsStatus = hasCoords ? '📍 Есть координаты' : '⚠️ Нет координат';
+                        
+                        return `
+                            <div class="restaurant-item ${hasCoords ? 'has-coords' : ''}" 
+                                 onclick="${hasCoords ? `window.location.href='${mapLink}'` : 'alert(\"У этого ресторана нет координат\")'}"
+                                 title="${hasCoords ? 'Кликните чтобы открыть на карте' : 'Координаты не указаны'}">
+                                <div class="restaurant-name">${r.name || '—'} ${hasCoords ? '📍' : ''}</div>
+                                <div class="restaurant-address">${r.address || ''}</div>
+                                <div class="restaurant-address">${coordsStatus}</div>
+                                <div class="restaurant-price">${r.price ? Number(r.price).toLocaleString('ru-RU') + ' ₸' : '—'}</div>
+                            </div>
+                        `;
+                    }).join('');
+                    
+                    mapLinksDiv.innerHTML = `
+                        <p><strong>Кликните на ресторан ниже, чтобы открыть его на карте:</strong></p>
+                        ${restaurantsHtml}
+                    `;
+                } else if (data.success) {
+                    resultDiv.innerHTML = `<p class="error">✗ Нет ресторанов с этим блюдом</p>`;
+                } else {
+                    resultDiv.innerHTML = `<p class="error">✗ Ошибка: ${data.error}</p>`;
+                }
+            } catch (e) {
+                resultDiv.innerHTML = `<p class="error">✗ Ошибка запроса: ${e.message}</p>`;
+            }
+        }
+
+        // Автоматически запускаем тест при загрузке страницы
+        window.addEventListener('DOMContentLoaded', () => {
+            console.log('🧪 Тестовая страница ERB Flow загружена');
+            console.log('Нажмите кнопки для проверки каждого шага');
+        });
+    </script>
+</body>
+</html>

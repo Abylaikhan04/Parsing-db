@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест API обновления ресторана</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #3865f7;
+        }
+        button {
+            background: #3865f7;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px 5px;
+        }
+        button:hover {
+            background: #2850d0;
+        }
+        .result {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f9f9f9;
+            border-left: 4px solid #3865f7;
+            white-space: pre-wrap;
+            font-family: monospace;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .error {
+            border-left-color: #e53e3e;
+            background: #fff5f5;
+        }
+        .success {
+            border-left-color: #38c172;
+            background: #f0fff4;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 Тест API обновления ресторана</h1>
+        
+        <div>
+            <h3>Тестовые данные:</h3>
+            <p><strong>User ID:</strong> 1</p>
+            <p><strong>Restaurant ID:</strong> 50 (Abo Doner)</p>
+            <p><strong>Email:</strong> AboGmail@gmail.com</p>
+        </div>
+
+        <button onclick="testGetRestaurant()">1️⃣ Получить данные ресторана</button>
+        <button onclick="testUpdateRestaurant()">2️⃣ Обновить ресторан (Кафе + Казахская)</button>
+        <button onclick="testUpdateRestaurant2()">3️⃣ Обновить ресторан (Ресторан + Европейская)</button>
+        
+        <div id="result" class="result"></div>
+    </div>
+
+    <script>
+        const API_URL = '/api/business_profile.php';
+
+        function showResult(data, isError = false) {
+            const resultDiv = document.getElementById('result');
+            resultDiv.className = 'result ' + (isError ? 'error' : 'success');
+            resultDiv.textContent = JSON.stringify(data, null, 2);
+        }
+
+        async function testGetRestaurant() {
+            console.log('📤 Запрос: Получить данные ресторана');
+            
+            try {
+                const response = await fetch(API_URL, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        user_id: 1
+                    })
+                });
+
+                const data = await response.json();
+                console.log('📥 Ответ:', data);
+                showResult(data, !data.success);
+            } catch (error) {
+                console.error('❌ Ошибка:', error);
+                showResult({ error: error.message }, true);
+            }
+        }
+
+        async function testUpdateRestaurant() {
+            console.log('📤 Запрос: Обновить ресторан (Кафе + Казахская)');
+            
+            const requestBody = {
+                update: true,
+                user_id: 1,
+                restaurant_id: 50,
+                name: 'Abo Doner',
+                type: 'cafe',
+                cuisines: 'Казахская',
+                address: 'Жунисова 4/13 Алматы',
+                phone: '87718648468'
+            };
+            
+            console.log('📦 Отправляемые данные:', requestBody);
+            
+            try {
+                const response = await fetch(API_URL, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(requestBody)
+                });
+
+                const data = await response.json();
+                console.log('📥 Ответ:', data);
+                
+                // Проверяем, изменились ли данные
+                if (data.success && data.restaurant) {
+                    console.log('🔍 Проверка изменений:');
+                    console.log('  type:', data.restaurant.type, '(ожидали: cafe)');
+                    console.log('  cuisines:', data.restaurant.cuisines, '(ожидали: Казахская)');
+                }
+                
+                showResult(data, !data.success);
+            } catch (error) {
+                console.error('❌ Ошибка:', error);
+                showResult({ error: error.message }, true);
+            }
+        }
+
+        async function testUpdateRestaurant2() {
+            console.log('📤 Запрос: Обновить ресторан (Ресторан + Европейская)');
+            
+            try {
+                const response = await fetch(API_URL, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        update: true,
+                        user_id: 1,
+                        restaurant_id: 50,
+                        name: 'Abo Doner',
+                        type: 'restaurant',
+                        cuisines: 'Европейская, Американская',
+                        address: 'Жунисова 4/13 Алматы',
+                        phone: '87718648468'
+                    })
+                });
+
+                const data = await response.json();
+                console.log('📥 Ответ:', data);
+                showResult(data, !data.success);
+            } catch (error) {
+                console.error('❌ Ошибка:', error);
+                showResult({ error: error.message }, true);
+            }
+        }
+
+        // Автоматически получаем данные при загрузке страницы
+        window.onload = () => {
+            console.log('✅ Страница загружена. Используйте кнопки для тестирования API.');
+        };
+    </script>
+</body>
+</html>

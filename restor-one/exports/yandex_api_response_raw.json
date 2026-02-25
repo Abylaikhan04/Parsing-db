@@ -1,0 +1,2715 @@
+{
+  "header": {
+    "text": "Найдено 13 результатов"
+  },
+  "blocks": [
+    {
+      "title": "",
+      "type": "filters",
+      "payload": {
+        "filters_meta_widget": {
+          "data": [
+            {
+              "id": "quickfilter:search_rating_4_9",
+              "type": "quickfilter",
+              "slug": "search_rating_4_9",
+              "payload": {
+                "state": "unselected",
+                "name": "Не ниже 4,9",
+                "icon": {
+                  "selected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eats-catalog/9429438/28ad2421474f1be779d982eed4fc0d81a8916a6ac996aa78b2eadf28f0a48cf9/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eats-catalog/9714431/2c6d18294d8a0dc08851b951a10b73bc7b7814168dddd8c5da838b9ad31d0705/orig"
+                  },
+                  "unselected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eats-catalog/9714431/2c6d18294d8a0dc08851b951a10b73bc7b7814168dddd8c5da838b9ad31d0705/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eats-catalog/9429438/28ad2421474f1be779d982eed4fc0d81a8916a6ac996aa78b2eadf28f0a48cf9/orig"
+                  }
+                },
+                "type": "binary"
+              }
+            },
+            {
+              "id": "quickfilter:search_restaurant",
+              "type": "quickfilter",
+              "slug": "search_restaurant",
+              "payload": {
+                "state": "unselected",
+                "name": "Рестораны",
+                "type": "binary"
+              }
+            },
+            {
+              "id": "quickfilter:search_top_rating",
+              "type": "quickfilter",
+              "slug": "search_top_rating",
+              "payload": {
+                "state": "unselected",
+                "name": "Топ",
+                "icon": {
+                  "selected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eats-catalog/9714431/f90cd2c47bea8578dc0779b44108efc155a8c304dece34098ac90a6e0b69b92c/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eats-catalog/9711263/15feaad5dc2f66cb14ec9ec76808609b1906be39419aa0d2d26721712c1109be/orig"
+                  },
+                  "unselected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eats-catalog/9429438/2c77af5c5bf8c63985051f3d16d78d264330696c55e6b560105e95668aebb169/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eats-catalog/9714431/f90cd2c47bea8578dc0779b44108efc155a8c304dece34098ac90a6e0b69b92c/orig"
+                  }
+                },
+                "type": "binary"
+              }
+            },
+            {
+              "id": "quickfilter:search_no_surge",
+              "type": "quickfilter",
+              "slug": "search_no_surge",
+              "payload": {
+                "state": "unselected",
+                "name": "Без высокого спроса",
+                "icon": {
+                  "selected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eats-catalog/9711263/5f74e3999605dbd34ba96e4a343b754d6dc4c0e1741a49cc0ea1e28b4c98f89a/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eats-catalog/9429438/c2c30a6d4f3ef6f1ceb9057777d8c1fecd9e7f48e16289b535a1154fa5bbc541/orig"
+                  },
+                  "unselected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eats-catalog/9429438/5ea57e62e26785080283804fcddae929c96a0479498ef4e0ae091c01c50924ec/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eats-catalog/9711263/5f74e3999605dbd34ba96e4a343b754d6dc4c0e1741a49cc0ea1e28b4c98f89a/orig"
+                  }
+                },
+                "type": "binary"
+              }
+            },
+            {
+              "id": "quickfilter:search_shop",
+              "type": "quickfilter",
+              "slug": "search_shop",
+              "payload": {
+                "state": "unselected",
+                "name": "Магазины",
+                "type": "binary"
+              }
+            },
+            {
+              "id": "quickfilter:search_rating_4_7",
+              "type": "quickfilter",
+              "slug": "search_rating_4_7",
+              "payload": {
+                "state": "unselected",
+                "name": "Не ниже 4,7",
+                "icon": {
+                  "selected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eats-catalog/9711263/15faeb368d6f9dd7dbb65f04c8dffe6e8ae03acff860e8915c7405ae9ea27749/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eats-catalog/13101227/9396ab549e3da1cedcf8b58e1630a1e57ff56be2158095a22e09769c6972c7bd/orig"
+                  },
+                  "unselected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eats-catalog/13101227/9396ab549e3da1cedcf8b58e1630a1e57ff56be2158095a22e09769c6972c7bd/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eats-catalog/9711263/15faeb368d6f9dd7dbb65f04c8dffe6e8ae03acff860e8915c7405ae9ea27749/orig"
+                  }
+                },
+                "type": "binary"
+              }
+            },
+            {
+              "id": "all:all",
+              "type": "all",
+              "slug": "all",
+              "payload": {
+                "state": "unselected",
+                "icon": {
+                  "selected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eats-catalog/9711263/e5826d541169758121d70fe3c37e2ae3add6bd2ff0243d0fe78d78e7e0660324/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eats-catalog/9714431/de9663f9563e83e2c84a59ec199f145356e4dedbdc8a420aa21ef648788c7c1e/orig"
+                  },
+                  "unselected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eats-catalog/9711263/e5826d541169758121d70fe3c37e2ae3add6bd2ff0243d0fe78d78e7e0660324/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eats-catalog/9714431/de9663f9563e83e2c84a59ec199f145356e4dedbdc8a420aa21ef648788c7c1e/orig"
+                  }
+                },
+                "bottom_sheet_link": {
+                  "main_slug": "all"
+                },
+                "type": "static"
+              }
+            },
+            {
+              "id": "group:rating_button",
+              "type": "group",
+              "slug": "rating_button",
+              "payload": {
+                "state": "unselected",
+                "name": "Рейтинг",
+                "icon": {
+                  "selected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eats-catalog/9429438/28ad2421474f1be779d982eed4fc0d81a8916a6ac996aa78b2eadf28f0a48cf9/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eats-catalog/9714431/2c6d18294d8a0dc08851b951a10b73bc7b7814168dddd8c5da838b9ad31d0705/orig"
+                  },
+                  "unselected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eats-catalog/9714431/2c6d18294d8a0dc08851b951a10b73bc7b7814168dddd8c5da838b9ad31d0705/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eats-catalog/9429438/28ad2421474f1be779d982eed4fc0d81a8916a6ac996aa78b2eadf28f0a48cf9/orig"
+                  }
+                },
+                "bottom_sheet_link": {
+                  "main_slug": "rating_bottom_sheet",
+                  "block_slug": "rating_block",
+                  "group_slug": "rating_group"
+                },
+                "type": "dynamic"
+              }
+            },
+            {
+              "id": "quickfilter:search_where_to_go",
+              "type": "quickfilter",
+              "slug": "search_where_to_go",
+              "payload": {
+                "state": "unselected",
+                "name": "Куда сходить",
+                "type": "binary"
+              }
+            },
+            {
+              "id": "all_promo_id",
+              "type": "promo_with_products",
+              "slug": "all_promo",
+              "payload": {
+                "state": "unselected",
+                "name": "С акциями",
+                "icon": {
+                  "selected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eda-images/9711422/19122b48-f806-11ee-8797-bed85527f455/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eda-images/9711422/0b0dfb03-f806-11ee-ad52-46619da93d01/orig"
+                  },
+                  "unselected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eda-images/9706557/1b8765c1-f806-11ee-8797-bed85527f455/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eda-images/9711422/19122b48-f806-11ee-8797-bed85527f455/orig"
+                  }
+                },
+                "type": "binary"
+              }
+            },
+            {
+              "id": "carouser_sorts_id",
+              "type": "sorts",
+              "slug": "carouser_sorts_slug",
+              "payload": {
+                "state": "unselected",
+                "name": "",
+                "icon": {
+                  "selected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eda-images/9709053/3868f898-f806-11ee-ad52-46619da93d01/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eda-images/9706557/2518092f-f806-11ee-ad52-46619da93d01/orig"
+                  },
+                  "unselected": {
+                    "dark": "https://avatars.mds.yandex.net/get-eda-images/9709053/35de17c5-f806-11ee-b127-5eb0712ecb01/orig",
+                    "light": "https://avatars.mds.yandex.net/get-eda-images/9709053/27abbb6f-f806-11ee-8797-bed85527f455/orig"
+                  }
+                },
+                "bottom_sheet_link": {
+                  "main_slug": "carousel_sorts_slug",
+                  "block_slug": "carousel_sorts_block_slug"
+                },
+                "type": "dynamic"
+              }
+            }
+          ],
+          "bottom_sheets": [
+            {
+              "slug": "all",
+              "layout": [
+                {
+                  "slug": "category_block",
+                  "name": "Категория",
+                  "type": "filters",
+                  "payload": {
+                    "groups": [
+                      {
+                        "slug": "category",
+                        "style": "flex",
+                        "filters": [
+                          "quickfilter:search_restaurant",
+                          "quickfilter:search_shop",
+                          "quickfilter:search_where_to_go"
+                        ],
+                        "payload": {
+                          "choice": "single",
+                          "style": "flex"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "slug": "delivery_block",
+                  "name": "Доставка",
+                  "type": "filters",
+                  "payload": {
+                    "groups": [
+                      {
+                        "slug": "delivery",
+                        "style": "flex",
+                        "filters": [
+                          "quickfilter:search_no_surge"
+                        ],
+                        "payload": {
+                          "choice": "multiple",
+                          "style": "flex"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "slug": "collection_block",
+                  "name": "Подборки",
+                  "type": "filters",
+                  "payload": {
+                    "groups": [
+                      {
+                        "slug": "collection",
+                        "style": "flex",
+                        "filters": [
+                          "quickfilter:search_top_rating"
+                        ],
+                        "payload": {
+                          "choice": "multiple",
+                          "style": "flex"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "slug": "promo_block",
+                  "name": "Акции",
+                  "type": "filters",
+                  "payload": {
+                    "groups": [
+                      {
+                        "slug": "promo",
+                        "style": "flex",
+                        "filters": [
+                          "all_promo_id"
+                        ],
+                        "payload": {
+                          "choice": "multiple",
+                          "style": "flex"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "slug": "sort_slug",
+                  "name": "Сортировка",
+                  "type": "sorts",
+                  "payload": {
+                    "sorts": {
+                      "current": "default",
+                      "default": "default",
+                      "list": [
+                        {
+                          "slug": "default",
+                          "description": "Популярные"
+                        },
+                        {
+                          "slug": "high_rating",
+                          "description": "Высокий рейтинг"
+                        },
+                        {
+                          "slug": "fast_delivery",
+                          "description": "Побыстрее"
+                        },
+                        {
+                          "slug": "cheap_first",
+                          "description": "Подешевле"
+                        },
+                        {
+                          "slug": "expensive_first",
+                          "description": "Подороже"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "slug": "rating_bottom_sheet",
+              "layout": [
+                {
+                  "slug": "rating_block",
+                  "type": "filters",
+                  "payload": {
+                    "groups": [
+                      {
+                        "slug": "rating_group",
+                        "style": "flex",
+                        "filters": [
+                          "quickfilter:search_rating_4_9",
+                          "quickfilter:search_rating_4_7"
+                        ],
+                        "payload": {
+                          "choice": "single",
+                          "style": "flex"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "slug": "carousel_sorts_slug",
+              "layout": [
+                {
+                  "slug": "carouser_sorts_slug",
+                  "type": "sorts",
+                  "payload": {
+                    "sorts": {
+                      "current": "default",
+                      "default": "default",
+                      "list": [
+                        {
+                          "slug": "default",
+                          "description": "Популярные"
+                        },
+                        {
+                          "slug": "high_rating",
+                          "description": "Высокий рейтинг"
+                        },
+                        {
+                          "slug": "fast_delivery",
+                          "description": "Побыстрее"
+                        },
+                        {
+                          "slug": "cheap_first",
+                          "description": "Подешевле"
+                        },
+                        {
+                          "slug": "expensive_first",
+                          "description": "Подороже"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "list": [
+            "all:all",
+            "carouser_sorts_id",
+            "quickfilter:search_restaurant",
+            "quickfilter:search_shop",
+            "all_promo_id",
+            "quickfilter:search_where_to_go",
+            "group:rating_button",
+            "quickfilter:search_no_surge",
+            "quickfilter:search_top_rating"
+          ],
+          "grid": [
+            [
+              "all:all",
+              "carouser_sorts_id",
+              "quickfilter:search_restaurant",
+              "quickfilter:search_shop",
+              "all_promo_id",
+              "quickfilter:search_where_to_go",
+              "group:rating_button",
+              "quickfilter:search_no_surge",
+              "quickfilter:search_top_rating"
+            ]
+          ],
+          "style": {
+            "width": 200
+          },
+          "result_message": {
+            "state": "found",
+            "message": "Найдено 13 результатов",
+            "button_message": ""
+          }
+        }
+      }
+    },
+    {
+      "title": "",
+      "type": "places",
+      "payload": [
+        {
+          "slug": "shoq_doner",
+          "title": "SHOQ Doner",
+          "brand": {
+            "slug": "shoq_doner"
+          },
+          "business": "restaurant",
+          "available": true,
+          "picture": {
+            "url": "/images/15386914/cdf2ffa9fe35c122b64d09dd1cf1cf85-{w}x{h}.jpg",
+            "ratio": 1.33
+          },
+          "tags": [
+            {
+              "title": "Фастфуд"
+            },
+            {
+              "title": "Бургеры"
+            },
+            {
+              "title": "Шаурма"
+            }
+          ],
+          "price_category": {
+            "title": "₸₸"
+          },
+          "items": [
+            {
+              "id": "3026501695",
+              "title": "Детский обед с говяжьим бургером",
+              "price": "4990 ₸",
+              "decimal_price": "4990",
+              "weight": "350 г",
+              "parent_category_id": "5004353603",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "/images/15660005/6909ae2a438c24af809b424e3aecab51-{w}x{h}.jpeg"
+                }
+              ],
+              "public_id": "ed369811-bc5e-46f4-92b1-3fb378026ba4",
+              "adult": false,
+              "badges": [],
+              "shipping_type": "all",
+              "has_required_option_groups": false
+            },
+            {
+              "id": "3026501677",
+              "title": "Детский обед с куриным бургером",
+              "price": "4590 ₸",
+              "decimal_price": "4590",
+              "weight": "350 г",
+              "parent_category_id": "5004353603",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "/images/15660005/6909ae2a438c24af809b424e3aecab51-{w}x{h}.jpeg"
+                }
+              ],
+              "public_id": "42b87d06-5c91-44c5-8d5a-74fa8f32eafe",
+              "adult": false,
+              "badges": [],
+              "shipping_type": "all",
+              "has_required_option_groups": false
+            }
+          ],
+          "available_to": "2026-01-03T23:30:00+05:00",
+          "delivery": {
+            "text": "20 – 30 мин"
+          },
+          "advertisements": {
+            "view_url": "https://em.market.ya.ru/mliZp3pIZGPEkN0DY4Ppd8x7WkRZ",
+            "click_url": "https://em.market.ya.ru/kZHKZnV0Oshku15fEYin2AUpXuKg",
+            "mark_advert": false,
+            "view_urls": [
+              "https://em.market.ya.ru/mliZp3pIZGPEkN0DY4Ppd8x7WkRZ"
+            ],
+            "adv_context": {
+              "base64_context": "th9zvwAeLmfv7tyZYuDxsSLtqthMecg-aSWLeWggx_GQUBEeR5KEtAS9Nt_TxnYTdUcgFY3j0mS1qjm3c1Kiys4mTFN3RoxAeQ3LI_0k7x3ASsEAxwUSoovbZrdgldboShEpwY0r1UDAwvtsHat1lf6Jce1Y7Yc2cskVgkDhsnFX2WB_TqaoKGJ-IMBJFT0X"
+            }
+          },
+          "analytics": "CgQIF0gCCg4IFBoKc2hvcV9kb25lcgoOCGkaCnNob3FfZG9uZXIKDggVGgpTSE9RIERvbmVyCgQIDygBCgUIFhIBAQoFCBMSAQEKBQghEgEACgUIIhIBAgo5CEkaGC0yMCUg0L3QsCDQutC+0YDQt9C40L3Rgxob4oCTMzAlINC90LAg0YDRj9C0INCx0LvRjtC0CkQISIIBEwoGcmF0aW5nEgk0LjQgKDIwMCmCASkKEWRlbGl2ZXJ5X2R1cmF0aW9uEhQyMOKAieKAk+KAiTMwINC80LjQvQoYCGMaFDIw4oCJ4oCT4oCJMzAg0LzQuNC9CjAIYhoO0KTQsNGB0YLRhNGD0LQaDtCR0YPRgNCz0LXRgNGLGgzQqNCw0YPRgNC80LA=",
+          "lower_meta": [
+            {
+              "payload": {
+                "text": {
+                  "value": "20 – 30 мин",
+                  "color": {
+                    "light": "#999588",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            },
+            {
+              "payload": {
+                "icon": {
+                  "type": "colored_icon",
+                  "icon": {
+                    "color": {
+                      "light": "#21201F",
+                      "dark": "#E0DEDA"
+                    },
+                    "url": "asset://rating_star"
+                  }
+                },
+                "text": {
+                  "value": "4.4 (200)",
+                  "color": {
+                    "light": "#21201F",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            }
+          ],
+          "chips": [
+            {
+              "payload": {
+                "text": {
+                  "value": "-20% на корзину",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            },
+            {
+              "payload": {
+                "text": {
+                  "value": "–30% на ряд блюд",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "pf_changs_kazakhstan",
+          "title": "P.F. Chang's",
+          "brand": {
+            "slug": "p_f_chang_s_kazakhstan"
+          },
+          "business": "restaurant",
+          "available": true,
+          "picture": {
+            "url": "/images/14921544/c174b0380233c08c280c406167b9b262-{w}x{h}.jpg",
+            "ratio": 1.33
+          },
+          "tags": [
+            {
+              "title": "Закуски"
+            },
+            {
+              "title": "Курица"
+            },
+            {
+              "title": "Ланчи"
+            },
+            {
+              "title": "Суши"
+            },
+            {
+              "title": "Китайская"
+            },
+            {
+              "title": "Японская"
+            }
+          ],
+          "price_category": {
+            "title": "₸₸"
+          },
+          "items": [
+            {
+              "id": "3027231515",
+              "title": "Mongolian beef premium lunch",
+              "price": "8300 ₸",
+              "decimal_price": "8300",
+              "weight": "220 г",
+              "parent_category_id": "5003884048",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "/images/17739317/0a342efcde8f6e8a5819dce2a1066a1d-{w}x{h}.jpeg"
+                }
+              ],
+              "public_id": "6511d197-4e55-44d3-8dd7-fe597ed16262",
+              "adult": false,
+              "badges": [],
+              "shipping_type": "all",
+              "has_required_option_groups": true
+            },
+            {
+              "id": "3017413448",
+              "title": "Mongolian chicken lunch",
+              "price": "3700 ₸",
+              "decimal_price": "3700",
+              "weight": "280 г",
+              "parent_category_id": "5003884048",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "/images/14586256/dd8b418922c54b999e93f42db23c00a4-{w}x{h}.jpeg"
+                }
+              ],
+              "public_id": "9c50ea59-f0ca-4c14-999e-6c1b06cba034",
+              "adult": false,
+              "badges": [],
+              "shipping_type": "all",
+              "has_required_option_groups": true
+            },
+            {
+              "id": "3017413435",
+              "title": "Mongolian beef standard lunch",
+              "price": "5900 ₸",
+              "decimal_price": "5900",
+              "weight": "220 г",
+              "parent_category_id": "5003884048",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "/images/14904645/1837d82713a4115a182193dda7debe48-{w}x{h}.jpeg"
+                }
+              ],
+              "public_id": "71556b2b-92ef-47ff-b216-53f192e0be84",
+              "adult": false,
+              "badges": [],
+              "shipping_type": "all",
+              "has_required_option_groups": true
+            }
+          ],
+          "available_to": "2026-01-03T23:00:00+05:00",
+          "delivery": {
+            "text": "55 – 65 мин"
+          },
+          "advertisements": {
+            "view_url": "https://em.market.ya.ru/tzZObV8P2BI3SAgIqcMOtJGxpBd8",
+            "click_url": "https://em.market.ya.ru/H89iPsfkQmIM-whn8Sp8-mS_06WD",
+            "mark_advert": false,
+            "view_urls": [
+              "https://em.market.ya.ru/tzZObV8P2BI3SAgIqcMOtJGxpBd8"
+            ],
+            "adv_context": {
+              "base64_context": "th9zvwAeLmfv7tyZYuDxsSLtqthMecg-aSWLeWggx_GQUBEeR5KEtAS9Nt_TxnYTdUcgFY3j0mS1qjm3c1Kiys4mTFN3RoxAeQ3LI_0k7x2DJ3y_mS9EoMxrBty5pKuLebwLqArSpcyq-9jsw0wLOlUIAmr8U079XiyNEsizIoxquSuawsqPxPdlpaiMpaH0"
+            }
+          },
+          "analytics": "CgQIF0gCChgIFBoUcGZfY2hhbmdzX2themFraHN0YW4KGghpGhZwX2ZfY2hhbmdfc19rYXpha2hzdGFuChAIFRoMUC5GLiBDaGFuZydzCgQIDygBCgUIFhIBAQoFCBMSAQEKBQghEgEBCgUIIhIBAwpGCEkaG+KAkzIwJSDQvdCwINGA0Y/QtCDQsdC70Y7QtBol0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8g0LTQvtGB0YLQsNCy0LrQsApECEiCARMKBnJhdGluZxIJNC42ICgyMDApggEpChFkZWxpdmVyeV9kdXJhdGlvbhIUNTXigInigJPigIk2NSDQvNC40L0KGAhjGhQ1NeKAieKAk+KAiTY1INC80LjQvQpcCGIaDtCX0LDQutGD0YHQutC4GgzQmtGD0YDQuNGG0LAaCtCb0LDQvdGH0LgaCNCh0YPRiNC4GhLQmtC40YLQsNC50YHQutCw0Y8aENCv0L/QvtC90YHQutCw0Y8=",
+          "lower_meta": [
+            {
+              "payload": {
+                "text": {
+                  "value": "55 – 65 мин",
+                  "color": {
+                    "light": "#999588",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            },
+            {
+              "payload": {
+                "icon": {
+                  "type": "colored_icon",
+                  "icon": {
+                    "color": {
+                      "light": "#21201F",
+                      "dark": "#E0DEDA"
+                    },
+                    "url": "asset://rating_star"
+                  }
+                },
+                "text": {
+                  "value": "4.6 (200)",
+                  "color": {
+                    "light": "#21201F",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            }
+          ],
+          "chips": [
+            {
+              "payload": {
+                "text": {
+                  "value": "–20% на ряд блюд",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            },
+            {
+              "payload": {
+                "text": {
+                  "value": "Бесплатная доставка",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "cheburekmi_cpfm3",
+          "title": "Чебурекми",
+          "brand": {
+            "slug": "cheburekmi_jdqri"
+          },
+          "business": "restaurant",
+          "available": true,
+          "picture": {
+            "url": "/images/17770654/9bb775595458ddf46ec23c77ddd51e30-{w}x{h}.jpg",
+            "ratio": 1.33
+          },
+          "tags": [
+            {
+              "title": "Комбо"
+            },
+            {
+              "title": "Закуски"
+            },
+            {
+              "title": "Фастфуд"
+            }
+          ],
+          "price_category": {
+            "title": "₸₸"
+          },
+          "items": [
+            {
+              "id": "3028385839",
+              "title": "Комбо Чебупати",
+              "price": "7280 ₸",
+              "decimal_price": "7280",
+              "weight": "800 г",
+              "parent_category_id": "5004738365",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "/images/17739317/c49e6201723142ef99d1c86d190bae3f-{w}x{h}.jpeg"
+                }
+              ],
+              "public_id": "e62eaf89-b305-4ad1-871f-8b170d24c7bd",
+              "adult": false,
+              "badges": [
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Жареное",
+                      "color": {
+                        "dark": "#FFFFFF",
+                        "light": "#FFFFFF"
+                      }
+                    },
+                    "background_color": {
+                      "dark": "#E8912E",
+                      "light": "#E8912E"
+                    },
+                    "type": "text_based"
+                  },
+                  "meta": {
+                    "type": "tag"
+                  }
+                },
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Комбо",
+                      "color": {
+                        "dark": "#FFFFFF",
+                        "light": "#FFFFFF"
+                      }
+                    },
+                    "background_color": {
+                      "dark": "#3C3B3A",
+                      "light": "#3C3B3A"
+                    },
+                    "type": "text_based"
+                  },
+                  "meta": {
+                    "type": "tag"
+                  }
+                }
+              ],
+              "shipping_type": "all",
+              "has_required_option_groups": false,
+              "features_preview": [
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Жареное",
+                      "color": {
+                        "light": "#FA9214",
+                        "dark": "#FA9214"
+                      }
+                    }
+                  },
+                  "type": "meta"
+                },
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Комбо",
+                      "color": {
+                        "light": "#373635",
+                        "dark": "#FFFFFF"
+                      }
+                    }
+                  },
+                  "type": "meta"
+                }
+              ]
+            },
+            {
+              "id": "3028339989",
+              "title": "Чебурек с моцареллой",
+              "price": "1400 ₸",
+              "decimal_price": "1400",
+              "weight": "140 г",
+              "parent_category_id": "5004733194",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "/images/17780910/b4659a9a5f6649fd8cca9c37e951b9b5-{w}x{h}.jpeg"
+                }
+              ],
+              "public_id": "dcbaf2e6-b58d-4b40-ad10-5c87d24859b9",
+              "adult": false,
+              "badges": [
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Жареное",
+                      "color": {
+                        "dark": "#FFFFFF",
+                        "light": "#FFFFFF"
+                      }
+                    },
+                    "background_color": {
+                      "dark": "#E8912E",
+                      "light": "#E8912E"
+                    },
+                    "type": "text_based"
+                  },
+                  "meta": {
+                    "type": "tag"
+                  }
+                },
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Мегапорция",
+                      "color": {
+                        "dark": "#FFFFFF",
+                        "light": "#FFFFFF"
+                      }
+                    },
+                    "background_color": {
+                      "dark": "#3C3B3A",
+                      "light": "#3C3B3A"
+                    },
+                    "type": "text_based"
+                  },
+                  "meta": {
+                    "type": "tag"
+                  }
+                }
+              ],
+              "shipping_type": "all",
+              "has_required_option_groups": false,
+              "features_preview": [
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Жареное",
+                      "color": {
+                        "light": "#FA9214",
+                        "dark": "#FA9214"
+                      }
+                    }
+                  },
+                  "type": "meta"
+                },
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Мегапорция",
+                      "color": {
+                        "light": "#373635",
+                        "dark": "#FFFFFF"
+                      }
+                    }
+                  },
+                  "type": "meta"
+                }
+              ]
+            },
+            {
+              "id": "3028343758",
+              "title": "Чебурек с ветчиной и сыром XL",
+              "price": "2520 ₸",
+              "decimal_price": "2520",
+              "weight": "230 г",
+              "parent_category_id": "5004733559",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "/images/17739317/2999e1a38d3b416f8169665f82bc5af3-{w}x{h}.jpeg"
+                }
+              ],
+              "public_id": "d66a0c97-bc33-44dd-93bd-493c08a427c5",
+              "adult": false,
+              "badges": [
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Жареное",
+                      "color": {
+                        "dark": "#FFFFFF",
+                        "light": "#FFFFFF"
+                      }
+                    },
+                    "background_color": {
+                      "dark": "#E8912E",
+                      "light": "#E8912E"
+                    },
+                    "type": "text_based"
+                  },
+                  "meta": {
+                    "type": "tag"
+                  }
+                },
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Мегапорция",
+                      "color": {
+                        "dark": "#FFFFFF",
+                        "light": "#FFFFFF"
+                      }
+                    },
+                    "background_color": {
+                      "dark": "#3C3B3A",
+                      "light": "#3C3B3A"
+                    },
+                    "type": "text_based"
+                  },
+                  "meta": {
+                    "type": "tag"
+                  }
+                }
+              ],
+              "shipping_type": "all",
+              "has_required_option_groups": false,
+              "features_preview": [
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Жареное",
+                      "color": {
+                        "light": "#FA9214",
+                        "dark": "#FA9214"
+                      }
+                    }
+                  },
+                  "type": "meta"
+                },
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Мегапорция",
+                      "color": {
+                        "light": "#373635",
+                        "dark": "#FFFFFF"
+                      }
+                    }
+                  },
+                  "type": "meta"
+                }
+              ]
+            },
+            {
+              "id": "3028369168",
+              "title": "Пирог пепперони ",
+              "price": "4899 ₸",
+              "decimal_price": "4899",
+              "weight": "445 г",
+              "parent_category_id": "5004735561",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "/images/17778899/42c43684588a43828898a8a6604386f4-{w}x{h}.jpeg"
+                }
+              ],
+              "public_id": "fe921443-b73d-40bc-98f6-dffb6b5e3207",
+              "adult": false,
+              "badges": [
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Жареное",
+                      "color": {
+                        "dark": "#FFFFFF",
+                        "light": "#FFFFFF"
+                      }
+                    },
+                    "background_color": {
+                      "dark": "#E8912E",
+                      "light": "#E8912E"
+                    },
+                    "type": "text_based"
+                  },
+                  "meta": {
+                    "type": "tag"
+                  }
+                },
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Мегапорция",
+                      "color": {
+                        "dark": "#FFFFFF",
+                        "light": "#FFFFFF"
+                      }
+                    },
+                    "background_color": {
+                      "dark": "#3C3B3A",
+                      "light": "#3C3B3A"
+                    },
+                    "type": "text_based"
+                  },
+                  "meta": {
+                    "type": "tag"
+                  }
+                }
+              ],
+              "shipping_type": "all",
+              "has_required_option_groups": false,
+              "features_preview": [
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Жареное",
+                      "color": {
+                        "light": "#FA9214",
+                        "dark": "#FA9214"
+                      }
+                    }
+                  },
+                  "type": "meta"
+                },
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Мегапорция",
+                      "color": {
+                        "light": "#373635",
+                        "dark": "#FFFFFF"
+                      }
+                    }
+                  },
+                  "type": "meta"
+                }
+              ]
+            },
+            {
+              "id": "3028340717",
+              "title": "Мини-чебуреки охотничьи ",
+              "price": "1680 ₸",
+              "decimal_price": "1680",
+              "weight": "150 г",
+              "parent_category_id": "5004733276",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "/images/17778899/61a21288cc5341e2bd3d33a9b30b9f32-{w}x{h}.jpeg"
+                }
+              ],
+              "public_id": "24915b62-96dc-45ac-b87f-c2508e9265a0",
+              "adult": false,
+              "badges": [
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Жареное",
+                      "color": {
+                        "dark": "#FFFFFF",
+                        "light": "#FFFFFF"
+                      }
+                    },
+                    "background_color": {
+                      "dark": "#E8912E",
+                      "light": "#E8912E"
+                    },
+                    "type": "text_based"
+                  },
+                  "meta": {
+                    "type": "tag"
+                  }
+                }
+              ],
+              "shipping_type": "all",
+              "has_required_option_groups": false,
+              "features_preview": [
+                {
+                  "payload": {
+                    "text": {
+                      "value": "Жареное",
+                      "color": {
+                        "light": "#FA9214",
+                        "dark": "#FA9214"
+                      }
+                    }
+                  },
+                  "type": "meta"
+                }
+              ]
+            }
+          ],
+          "show_more": {
+            "title": "Показать еще"
+          },
+          "available_to": "2026-01-03T22:00:00+05:00",
+          "delivery": {
+            "text": "50 – 60 мин"
+          },
+          "analytics": "CgQIF0gCChQIFBoQY2hlYnVyZWttaV9jcGZtMwoUCGkaEGNoZWJ1cmVrbWlfamRxcmkKFggVGhLQp9C10LHRg9GA0LXQutC80LgKBAgPKAEKBQgWEgEBCgUIExIBAAoFCCESAQIKBQgiEgEFCikISRol0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8g0LTQvtGB0YLQsNCy0LrQsApDCEiCARIKBnJhdGluZxIINC44ICgxMSmCASkKEWRlbGl2ZXJ5X2R1cmF0aW9uEhQ1MOKAieKAk+KAiTYwINC80LjQvQoYCGMaFDUw4oCJ4oCT4oCJNjAg0LzQuNC9Ci4IYhoK0JrQvtC80LHQvhoO0JfQsNC60YPRgdC60LgaDtCk0LDRgdGC0YTRg9C0",
+          "lower_meta": [
+            {
+              "payload": {
+                "text": {
+                  "value": "50 – 60 мин",
+                  "color": {
+                    "light": "#999588",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            },
+            {
+              "payload": {
+                "icon": {
+                  "type": "colored_icon",
+                  "icon": {
+                    "color": {
+                      "light": "#21201F",
+                      "dark": "#E0DEDA"
+                    },
+                    "url": "asset://rating_star"
+                  }
+                },
+                "text": {
+                  "value": "4.8 (11)",
+                  "color": {
+                    "light": "#21201F",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            }
+          ],
+          "chips": [
+            {
+              "payload": {
+                "text": {
+                  "value": "Бесплатная доставка",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "coffee_boom_tokni",
+          "title": "Coffee BOOM",
+          "brand": {
+            "slug": "coffee_boom_jonrm"
+          },
+          "business": "restaurant",
+          "available": true,
+          "picture": {
+            "url": "/images/1219753/7395e5de61794f81aed6fc3e6fabc211-{w}x{h}.jpg",
+            "ratio": 1.33
+          },
+          "tags": [
+            {
+              "title": "Фастфуд"
+            },
+            {
+              "title": "Европейская"
+            },
+            {
+              "title": "Бургеры"
+            },
+            {
+              "title": "Пицца"
+            },
+            {
+              "title": "Салаты"
+            },
+            {
+              "title": "Завтраки"
+            },
+            {
+              "title": "Десерты"
+            },
+            {
+              "title": "Выпечка"
+            }
+          ],
+          "price_category": {
+            "title": "₸₸"
+          },
+          "items": [
+            {
+              "id": "3024250739",
+              "title": "Фитнес обед",
+              "price": "3400 ₸",
+              "decimal_price": "3400",
+              "weight": "310 г",
+              "parent_category_id": "5004405811",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "/images/15475554/58bc235faa5c0135dcb1e76f59c87aa4-{w}x{h}.jpeg"
+                }
+              ],
+              "public_id": "7e11f6a3-92a7-4327-baf4-77cd6540c2f8",
+              "adult": false,
+              "badges": [],
+              "shipping_type": "all",
+              "has_required_option_groups": false
+            }
+          ],
+          "available_to": "2026-01-03T22:00:00+05:00",
+          "delivery": {
+            "text": "20 – 30 мин"
+          },
+          "analytics": "CgQIF0gCChUIFBoRY29mZmVlX2Jvb21fdG9rbmkKFQhpGhFjb2ZmZWVfYm9vbV9qb25ybQoPCBUaC0NvZmZlZSBCT09NCgQIDygBCgUIFhIBAQoFCBMSAQAKBQghEgEDCgUIIhIBAQo8CEkaG+KAkzMwJSDQvdCwINGA0Y/QtCDQsdC70Y7QtBob4oCTMTAlINC90LAg0YDRj9C0INCx0LvRjtC0CkQISIIBEwoGcmF0aW5nEgk0LjUgKDIwMCmCASkKEWRlbGl2ZXJ5X2R1cmF0aW9uEhQyMOKAieKAk+KAiTMwINC80LjQvQoYCGMaFDIw4oCJ4oCT4oCJMzAg0LzQuNC9CoYBCGIaDtCk0LDRgdGC0YTRg9C0GhbQldCy0YDQvtC/0LXQudGB0LrQsNGPGg7QkdGD0YDQs9C10YDRixoK0J/QuNGG0YbQsBoM0KHQsNC70LDRgtGLGhDQl9Cw0LLRgtGA0LDQutC4Gg7QlNC10YHQtdGA0YLRixoO0JLRi9C/0LXRh9C60LA=",
+          "lower_meta": [
+            {
+              "payload": {
+                "text": {
+                  "value": "20 – 30 мин",
+                  "color": {
+                    "light": "#999588",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            },
+            {
+              "payload": {
+                "icon": {
+                  "type": "colored_icon",
+                  "icon": {
+                    "color": {
+                      "light": "#21201F",
+                      "dark": "#E0DEDA"
+                    },
+                    "url": "asset://rating_star"
+                  }
+                },
+                "text": {
+                  "value": "4.5 (200)",
+                  "color": {
+                    "light": "#21201F",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            }
+          ],
+          "chips": [
+            {
+              "payload": {
+                "text": {
+                  "value": "–30% на ряд блюд",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            },
+            {
+              "payload": {
+                "text": {
+                  "value": "–10% на ряд блюд",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "kulikov_vc69h",
+          "title": "Kulikov",
+          "brand": {
+            "slug": "kulikov"
+          },
+          "business": "shop",
+          "available": true,
+          "picture": {
+            "url": "https://eda.yandex/images/1472406/f15a4eb80b2aa0c51e4d0f4803677a77.png",
+            "ratio": 1.33
+          },
+          "tags": [
+            {
+              "title": "Кондитерская"
+            }
+          ],
+          "price_category": {
+            "title": "₸₸"
+          },
+          "items": [
+            {
+              "id": "409ef546-b793-4f3f-b51f-526066f99f9d",
+              "title": "\"ГД\" Котлеты с пюре (0,270 кг.)",
+              "price": "2590 ₸",
+              "decimal_price": "2590",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/18030408/1611dcde821a9f9fabbaa02047e1e5d7/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "409ef546-b793-4f3f-b51f-526066f99f9d",
+              "adult": false,
+              "badges": [],
+              "shipping_type": "all"
+            },
+            {
+              "id": "7c1222be-f535-47eb-9602-854921cf401f",
+              "title": "\"ГД\" Фрикасе с курицей и грибами (0,320 кг.)",
+              "price": "2690 ₸",
+              "decimal_price": "2690",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/17717759/985149a4d7a2040fd91f63d5ef74be5d/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "7c1222be-f535-47eb-9602-854921cf401f",
+              "adult": false,
+              "badges": [],
+              "shipping_type": "all"
+            },
+            {
+              "id": "548c51fd-a0bc-4cf1-a424-80eb39421229",
+              "title": "\"ГД\" Шницель с рисом и овощами (0,310 кг.)",
+              "price": "2590 ₸",
+              "decimal_price": "2590",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/18030408/6c4d24acbf923f7214b416d42c6cfb36/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "548c51fd-a0bc-4cf1-a424-80eb39421229",
+              "adult": false,
+              "badges": [],
+              "shipping_type": "all"
+            },
+            {
+              "id": "91e0d526-539e-403c-8659-02a0df0738b3",
+              "title": "\"ГД\" Киноа с лососем и овощами  (0,290 кг.)",
+              "price": "3590 ₸",
+              "decimal_price": "3590",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/17780111/428248c484e9a87d728da0a3e8feb6be/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "91e0d526-539e-403c-8659-02a0df0738b3",
+              "adult": false,
+              "badges": [],
+              "shipping_type": "all"
+            }
+          ],
+          "available_to": "2026-01-03T22:30:00+05:00",
+          "delivery": {
+            "text": "15 – 25 мин"
+          },
+          "analytics": "CgQIF0gCChEIFBoNa3VsaWtvdl92YzY5aAoLCGkaB2t1bGlrb3YKCwgVGgdLdWxpa292CgQIDygECgUIFhIBAQoFCBMSAQAKBQghEgEECgUIIhIBBAopCEkaJdCR0LXRgdC/0LvQsNGC0L3QsNGPINC00L7RgdGC0LDQstC60LAKLghIggEpChFkZWxpdmVyeV9kdXJhdGlvbhIUMTXigInigJPigIkyNSDQvNC40L0KGAhjGhQxNeKAieKAk+KAiTI1INC80LjQvQocCGIaGNCa0L7QvdC00LjRgtC10YDRgdC60LDRjw==",
+          "lower_meta": [
+            {
+              "payload": {
+                "text": {
+                  "value": "15 – 25 мин",
+                  "color": {
+                    "light": "#999588",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            }
+          ],
+          "chips": [
+            {
+              "payload": {
+                "text": {
+                  "value": "Бесплатная доставка",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "lavka_kaz",
+          "title": "Яндекс Лавка",
+          "brand": {
+            "slug": "lavka_kaz"
+          },
+          "business": "store",
+          "available": true,
+          "picture": {
+            "url": "https://eda.yandex/images/3534679/54d92ea93f5e25f46f3601fe77d207f7-{w}x{h}.png",
+            "ratio": 1.33
+          },
+          "tags": [
+            {
+              "title": "Продукты"
+            },
+            {
+              "title": "Пироги"
+            },
+            {
+              "title": "Пицца"
+            },
+            {
+              "title": "Вегетарианская"
+            },
+            {
+              "title": "Выпечка"
+            },
+            {
+              "title": "Завтраки"
+            },
+            {
+              "title": "Стейки"
+            }
+          ],
+          "price_category": {
+            "title": "₸"
+          },
+          "items": [
+            {
+              "id": "4cb4bc88d52b4169baf2537590b1bf16000200020001",
+              "title": "Chicken cutlet with puree and vegetables",
+              "price": "1779 ₸",
+              "decimal_price": "1779",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-grocery-goods/2998515/d66b03ae-1bcd-41b5-8568-28c6ac15372f/{w}x{h}"
+                }
+              ],
+              "adult": false,
+              "badges": [],
+              "external_link": "kotleta-kurinaya-s-kartofelnym-pyure-i-ovoshami-segodnya-335-gram",
+              "shipping_type": "delivery"
+            },
+            {
+              "id": "7cd6af7d72014b78b575ed3c3aa23f66000100020000",
+              "title": "Chicken pilaf",
+              "price": "1659 ₸",
+              "decimal_price": "1659",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-grocery-goods/2750890/96c1ec7a-e57b-4a77-a2d0-326daf7461c3/{w}x{h}"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-grocery-goods/2783132/0ea5fe69-dd03-4138-9687-89d126ca64e7/{w}x{h}"
+                }
+              ],
+              "adult": false,
+              "badges": [],
+              "external_link": "plov-s-kuricej-segodnya-350-gram",
+              "shipping_type": "delivery"
+            },
+            {
+              "id": "dc4fcd5858954218ae8850b2a108e087000100020000",
+              "title": "Chicken kebab with rice and sauce",
+              "price": "1789 ₸",
+              "decimal_price": "1789",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-grocery-goods/2888787/a765d180-e5ba-46b4-843c-52b0e209b42e/{w}x{h}"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-grocery-goods/2783132/d698f9cf-d9ba-4dfa-91c9-c935f8ba75a5/{w}x{h}"
+                }
+              ],
+              "adult": false,
+              "badges": [],
+              "external_link": "lyulya-kurinyj-s-risom-i-sousom-segodnya-250-gram",
+              "shipping_type": "delivery"
+            },
+            {
+              "id": "9b5dd7a4dbae45c0b793853b521ea00e000200020000",
+              "title": "Chicken cutlets with mashed potatoes",
+              "price": "2049 ₸",
+              "decimal_price": "2049",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-grocery-goods/2750890/9573ff73-9750-4fe0-bfc5-4b2c925dd51f/{w}x{h}"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-grocery-goods/2750890/a3cb9688-c32b-4f7c-98dc-9a013ca478ab/{w}x{h}"
+                }
+              ],
+              "adult": false,
+              "badges": [],
+              "external_link": "kotlety-kurinye-s-pyure-damdala-330-gram",
+              "shipping_type": "delivery"
+            },
+            {
+              "id": "fb59dfe5f9b84e6d8314c7ece46a11d0000200020000",
+              "title": "Lavkadan Bavarian Meat Pizza",
+              "price": "4199 ₸",
+              "decimal_price": "4199",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-grocery-goods/2888787/df3fee2b-5459-4864-8314-3ff02dfa073f/{w}x{h}"
+                }
+              ],
+              "adult": false,
+              "badges": [],
+              "external_link": "no_translation-465-gram",
+              "shipping_type": "delivery"
+            }
+          ],
+          "show_more": {
+            "title": "Показать еще"
+          },
+          "delivery": {
+            "text": "20 – 40 мин"
+          },
+          "analytics": "CgQIF0gCCg0IFBoJbGF2a2Ffa2F6Cg0IaRoJbGF2a2Ffa2F6ChsIFRoX0K/QvdC00LXQutGBINCb0LDQstC60LAKBAgPKAQKBQgWEgEBCgUIExIBAAoFCCESAQUKBQgiEgEFCgIISQouCEiCASkKEWRlbGl2ZXJ5X2R1cmF0aW9uEhQyMOKAieKAk+KAiTQwINC80LjQvQoYCGMaFDIw4oCJ4oCT4oCJNDAg0LzQuNC9CnwIYhoQ0J/RgNC+0LTRg9C60YLRixoM0J/QuNGA0L7Qs9C4GgrQn9C40YbRhtCwGhzQktC10LPQtdGC0LDRgNC40LDQvdGB0LrQsNGPGg7QktGL0L/QtdGH0LrQsBoQ0JfQsNCy0YLRgNCw0LrQuBoM0KHRgtC10LnQutC4",
+          "lower_meta": [
+            {
+              "payload": {
+                "text": {
+                  "value": "20 – 40 мин",
+                  "color": {
+                    "light": "#999588",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "fix_c3r5p",
+          "title": "Fix price",
+          "brand": {
+            "slug": "fix_mdv6l"
+          },
+          "business": "shop",
+          "available": true,
+          "picture": {
+            "url": "https://eda.yandex/images/1447609/fe2cf2bfc7eec31778f32607ffe34313.png",
+            "ratio": 1.33
+          },
+          "tags": [
+            {
+              "title": "Авторская"
+            }
+          ],
+          "price_category": {
+            "title": "₸₸"
+          },
+          "items": [
+            {
+              "id": "4da95ea5-e343-42c9-bfe3-e92f37b17aa8",
+              "title": "Тарелка обеденная, O'Kitchen, 26,5 см",
+              "price": "999 ₸",
+              "decimal_price": "999",
+              "weight": "425 г",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/18425188/f8305d34814258c6605e61f941801483/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/13583683/e14fc361c29e7624f2d9df2baaf2d5dd/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "4da95ea5-e343-42c9-bfe3-e92f37b17aa8",
+              "adult": false,
+              "badges": [],
+              "in_stock": 3,
+              "shipping_type": "all"
+            },
+            {
+              "id": "714de658-fb7b-46c5-96c7-1b9e1bb3f591",
+              "title": "Тарелка обеденная \"Opal Gold Line\", 25 с",
+              "price": "1099 ₸",
+              "decimal_price": "1099",
+              "weight": "485 г",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/18014981/39d83f984e377c4152c3c6ce0e9507d6/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/17780111/472fbdeac6adf2962b1e9cacd61717f4/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "714de658-fb7b-46c5-96c7-1b9e1bb3f591",
+              "adult": false,
+              "badges": [],
+              "in_stock": 8,
+              "shipping_type": "all"
+            },
+            {
+              "id": "23087864-39a7-4856-9ca4-2f6da06f147d",
+              "title": "Тарелка обеденная, O’Kitchen, 26,5 см, в ассортименте",
+              "price": "1099 ₸",
+              "decimal_price": "1099",
+              "weight": "745 г",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/16489290/d39f0a43ec046457a55eb3f41a7da384/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/17772865/734ef9ee5ac36df6d935f710582f3b07/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/17772865/5f79745b9978cf61b42479dd18cfd71a/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15059495/f6fcc2574b32387d787b005fde73eee5/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/17772865/e15807bbcfc412864f28dbe839d6129e/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/18014981/fbaf3911b80b0dd8f2ee4de786d5e2e0/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/16066946/3179af8910212f6620ff29b8921f05c6/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/17780910/aa868eb74634f73a1c605e7273a015f3/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "23087864-39a7-4856-9ca4-2f6da06f147d",
+              "adult": false,
+              "badges": [],
+              "in_stock": 14,
+              "shipping_type": "all"
+            },
+            {
+              "id": "f7966a5a-d57a-4482-937c-c8aa697df2a2",
+              "title": "Тарелка обеденная, TUN ART, 26,5 см, в ассортименте",
+              "price": "1299 ₸",
+              "decimal_price": "1299",
+              "weight": "504 г",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/16289781/7cd4f6df8e2755280b46035bcf2284b5/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15305317/b5bd3792fc77d9adee825c8e6d4eacbb/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/16289781/7befb5e981c2bd2389ca008ac147df81/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15252145/ffd35d3e327401825fa1b6210a857aff/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "f7966a5a-d57a-4482-937c-c8aa697df2a2",
+              "adult": false,
+              "badges": [],
+              "in_stock": 24,
+              "shipping_type": "all"
+            },
+            {
+              "id": "72fa74ed-5659-485a-aac1-52bd3d78b281",
+              "title": "Тарелка обеденная, O’Kitchen, 23 см, в ассортименте",
+              "price": "1299 ₸",
+              "decimal_price": "1299",
+              "weight": "600 г",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15282095/e1afc1d0807a2aaeb8868296c5121289/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15386914/c642a5f0e75abdaccdc86bde03ef3dfc/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15282095/8e14f4c9d72a63a5af4eace1fe680221/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15377433/ab3e72c864cb762f2567251ccb8d7ba9/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15305317/f01ddf52ee22e9ce071de620f567beda/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/14586256/f00263a707c6df7c08815c4a58d72e16/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15413107/d4b202ab4f2e447f259135c2cac31ae2/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15382203/2bbec9644db44f4e91e68be183d220a0/{w}x{h}",
+                  "scale": "aspect_fill"
+                },
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15305317/fbe7e47e84f2d4456c4b70f0cb8e0771/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "72fa74ed-5659-485a-aac1-52bd3d78b281",
+              "adult": false,
+              "badges": [],
+              "in_stock": 12,
+              "shipping_type": "all"
+            }
+          ],
+          "show_more": {
+            "title": "Показать еще"
+          },
+          "available_to": "2026-01-03T20:00:00+05:00",
+          "delivery": {
+            "text": "35 – 45 мин"
+          },
+          "analytics": "CgQIF0gCCg0IFBoJZml4X2MzcjVwCg0IaRoJZml4X21kdjZsCg0IFRoJRml4IHByaWNlCgQIDygECgUIFhIBAQoFCBMSAQAKBQghEgEGCgUIIhIBBQopCEkaJdCR0LXRgdC/0LvQsNGC0L3QsNGPINC00L7RgdGC0LDQstC60LAKLghIggEpChFkZWxpdmVyeV9kdXJhdGlvbhIUMzXigInigJPigIk0NSDQvNC40L0KGAhjGhQzNeKAieKAk+KAiTQ1INC80LjQvQoWCGIaEtCQ0LLRgtC+0YDRgdC60LDRjw==",
+          "lower_meta": [
+            {
+              "payload": {
+                "text": {
+                  "value": "35 – 45 мин",
+                  "color": {
+                    "light": "#999588",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            }
+          ],
+          "chips": [
+            {
+              "payload": {
+                "text": {
+                  "value": "Бесплатная доставка",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "carefood",
+          "title": "Carefood",
+          "brand": {
+            "slug": "carefood"
+          },
+          "business": "shop",
+          "available": true,
+          "picture": {
+            "url": "https://eda.yandex/images/14739469/3cd34e48fb478f7c0f04ce84abb92996.png",
+            "ratio": 1.33
+          },
+          "tags": [
+            {
+              "title": "Авторская"
+            }
+          ],
+          "price_category": {
+            "title": "₸₸"
+          },
+          "items": [
+            {
+              "id": "15ecbcae-ff5a-418c-ab35-f4f17f2fe046",
+              "title": "Лапша Доширак Сытный обед Говядина 110 г.",
+              "price": "918 ₸",
+              "decimal_price": "918",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/14549513/097078192522db8d4e971a79b8c01673/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "15ecbcae-ff5a-418c-ab35-f4f17f2fe046",
+              "adult": false,
+              "badges": [],
+              "in_stock": 9999,
+              "shipping_type": "all"
+            },
+            {
+              "id": "d817a9a7-7871-451c-9af5-2e1336ee1e3b",
+              "title": "ТАРЕЛКА ОБЕДЕННАЯ 20 СМ \"BASILICO\", LAVA GREY 9309347",
+              "price": "792 ₸",
+              "decimal_price": "792",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15377433/d1bd0e5f103b78d2267226de4179a14d/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "d817a9a7-7871-451c-9af5-2e1336ee1e3b",
+              "adult": false,
+              "badges": [],
+              "in_stock": 9999,
+              "shipping_type": "all"
+            },
+            {
+              "id": "5a0832ec-9380-41d4-8326-000efa23100b",
+              "title": "Лапша Доширак Сытный обед Курица 110 г.",
+              "price": "937 ₸",
+              "decimal_price": "937",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/13873613/3732d93ed2f664c341285e70e332e396/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "5a0832ec-9380-41d4-8326-000efa23100b",
+              "adult": false,
+              "badges": [],
+              "in_stock": 9999,
+              "shipping_type": "all"
+            },
+            {
+              "id": "81b21c87-fd82-4729-a588-62e602778c5c",
+              "title": "Сухой корм для собак Chappi «Сытный мясной обед. С говядиной по-домашнему» 15кг",
+              "price": "26390 ₸",
+              "decimal_price": "26390",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/14571459/b87cb15fe9fd124d4d0b26ef1a3342ab/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "81b21c87-fd82-4729-a588-62e602778c5c",
+              "adult": false,
+              "badges": [],
+              "in_stock": 9999,
+              "shipping_type": "all"
+            },
+            {
+              "id": "e355b71d-f2df-4b2f-9a4e-9081a41d9ed8",
+              "title": "TZLine Тарелка обеденная 23 см с утолщенным краем WL-991014",
+              "price": "3712 ₸",
+              "decimal_price": "3712",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15282095/a2b3db9b01e026b69621f6c2c9c01638/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "e355b71d-f2df-4b2f-9a4e-9081a41d9ed8",
+              "adult": false,
+              "badges": [],
+              "in_stock": 9999,
+              "shipping_type": "all"
+            }
+          ],
+          "show_more": {
+            "title": "Показать еще"
+          },
+          "available_to": "2026-01-03T20:00:00+05:00",
+          "delivery": {
+            "text": "30 – 40 мин"
+          },
+          "analytics": "CgQIF0gCCgwIFBoIY2FyZWZvb2QKDAhpGghjYXJlZm9vZAoMCBUaCENhcmVmb29kCgQIDygECgUIFhIBAQoFCBMSAQAKBQghEgEHCgUIIhIBBQopCEkaJdCR0LXRgdC/0LvQsNGC0L3QsNGPINC00L7RgdGC0LDQstC60LAKLghIggEpChFkZWxpdmVyeV9kdXJhdGlvbhIUMzDigInigJPigIk0MCDQvNC40L0KGAhjGhQzMOKAieKAk+KAiTQwINC80LjQvQoWCGIaEtCQ0LLRgtC+0YDRgdC60LDRjw==",
+          "lower_meta": [
+            {
+              "payload": {
+                "text": {
+                  "value": "30 – 40 мин",
+                  "color": {
+                    "light": "#999588",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            }
+          ],
+          "chips": [
+            {
+              "payload": {
+                "text": {
+                  "value": "Бесплатная доставка",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "okadzaki_r7bh4",
+          "title": "Okadzaki",
+          "brand": {
+            "slug": "okadzaki_1671017717"
+          },
+          "business": "restaurant",
+          "available": true,
+          "picture": {
+            "url": "/images/18030408/197f788aaa06379c2a1642184d528b5d-{w}x{h}.jpg",
+            "ratio": 1.33
+          },
+          "tags": [
+            {
+              "title": "Фастфуд"
+            },
+            {
+              "title": "Десерты"
+            },
+            {
+              "title": "Пицца"
+            },
+            {
+              "title": "Суши"
+            },
+            {
+              "title": "Халяль"
+            }
+          ],
+          "price_category": {
+            "title": "₸₸"
+          },
+          "items": [
+            {
+              "id": "3017721490",
+              "title": "Фитнес обед с рисом",
+              "price": "3200 ₸",
+              "decimal_price": "3200",
+              "weight": "250 г",
+              "parent_category_id": "5003912157",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "/images/15231005/826dfc853337998ed3d018d4ce05887e-{w}x{h}.jpeg"
+                }
+              ],
+              "public_id": "534a65b5-4923-4cde-b465-44d55c005eff",
+              "adult": false,
+              "badges": [],
+              "shipping_type": "all",
+              "has_required_option_groups": false
+            }
+          ],
+          "available_to": "2026-01-04T00:00:00+05:00",
+          "delivery": {
+            "text": "50 – 60 мин"
+          },
+          "analytics": "CgQIF0gCChIIFBoOb2thZHpha2lfcjdiaDQKFwhpGhNva2FkemFraV8xNjcxMDE3NzE3CgwIFRoIT2thZHpha2kKBAgPKAEKBQgWEgEBCgUIExIBAAoFCCESAQgKBQgiEgEBCkYISRob4oCTNTAlINC90LAg0YDRj9C0INCx0LvRjtC0GiXQkdC10YHQv9C70LDRgtC90LDRjyDQtNC+0YHRgtCw0LLQutCwCkQISIIBEwoGcmF0aW5nEgk0LjggKDIwMCmCASkKEWRlbGl2ZXJ5X2R1cmF0aW9uEhQ1MOKAieKAk+KAiTYwINC80LjQvQoYCGMaFDUw4oCJ4oCT4oCJNjAg0LzQuNC9CkYIYhoO0KTQsNGB0YLRhNGD0LQaDtCU0LXRgdC10YDRgtGLGgrQn9C40YbRhtCwGgjQodGD0YjQuBoM0KXQsNC70Y/Qu9GM",
+          "lower_meta": [
+            {
+              "payload": {
+                "text": {
+                  "value": "50 – 60 мин",
+                  "color": {
+                    "light": "#999588",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            },
+            {
+              "payload": {
+                "icon": {
+                  "type": "colored_icon",
+                  "icon": {
+                    "color": {
+                      "light": "#21201F",
+                      "dark": "#E0DEDA"
+                    },
+                    "url": "asset://rating_star"
+                  }
+                },
+                "text": {
+                  "value": "4.8 (200)",
+                  "color": {
+                    "light": "#21201F",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            }
+          ],
+          "chips": [
+            {
+              "payload": {
+                "text": {
+                  "value": "–50% на ряд блюд",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            },
+            {
+              "payload": {
+                "text": {
+                  "value": "Бесплатная доставка",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "metro_jdwkf",
+          "title": "Метро",
+          "brand": {
+            "slug": "metro_cxqf7"
+          },
+          "business": "shop",
+          "available": true,
+          "picture": {
+            "url": "https://eda.yandex/images/1381342/28c773099155250286da336dbaf60367.png",
+            "ratio": 1.33
+          },
+          "tags": [
+            {
+              "title": "Авторская"
+            }
+          ],
+          "price_category": {
+            "title": "₸₸"
+          },
+          "items": [
+            {
+              "id": "48387376-b592-4e71-9609-ae0e043583cf",
+              "title": "Сухой корм для собак Chappi «Сытный мясной обед. С говядиной по-домашнему» 15кг",
+              "price": "18989 ₸",
+              "decimal_price": "18989",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15437042/b27717dc07e621b287816c2a39f83502/{w}x{h}",
+                  "scale": "aspect_fit"
+                }
+              ],
+              "public_id": "48387376-b592-4e71-9609-ae0e043583cf",
+              "adult": false,
+              "badges": [],
+              "in_stock": 9999,
+              "shipping_type": "all"
+            },
+            {
+              "id": "e566c487-28a9-48d8-8f7c-42aeea5b3c4e",
+              "title": "Набор тарелок обеденные 6 шт*24 см",
+              "price": "6158 ₸",
+              "decimal_price": "6158",
+              "price_discount_value": 45,
+              "decimal_old_price": "11250",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/3508185/3881d54181929e29b19982a279bb511b/{w}x{h}",
+                  "scale": "aspect_fit"
+                }
+              ],
+              "public_id": "e566c487-28a9-48d8-8f7c-42aeea5b3c4e",
+              "adult": false,
+              "badges": [
+                {
+                  "payload": {
+                    "text": {
+                      "value": "–45%",
+                      "color": {
+                        "dark": "#FFFFFF",
+                        "light": "#FFFFFF"
+                      }
+                    },
+                    "background_color": {
+                      "dark": "#029154",
+                      "light": "#029154"
+                    },
+                    "type": "text_based"
+                  },
+                  "meta": {
+                    "type": "price_discount"
+                  }
+                }
+              ],
+              "in_stock": 9999,
+              "shipping_type": "all"
+            },
+            {
+              "id": "7061286c-60f2-460f-b072-db408cffe057",
+              "title": "Лапша Доширак Сытный обед Курица 110 г.",
+              "price": "827 ₸",
+              "decimal_price": "827",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/14835768/63400ec13b45b12771bd5d38e7d870d6/{w}x{h}",
+                  "scale": "aspect_fit"
+                }
+              ],
+              "public_id": "7061286c-60f2-460f-b072-db408cffe057",
+              "adult": false,
+              "badges": [],
+              "in_stock": 9999,
+              "shipping_type": "all"
+            },
+            {
+              "id": "062dc23c-9d1b-4f43-9d4e-d4af4a18396a",
+              "title": "Тарелка Metro Professional Fine Dining обеденная 30 см.",
+              "price": "3358 ₸",
+              "decimal_price": "3358",
+              "price_discount_value": 42,
+              "decimal_old_price": "5807",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/15143849/bae235852bd0ae322c1fbfa6efd845d1/{w}x{h}",
+                  "scale": "aspect_fit"
+                }
+              ],
+              "public_id": "062dc23c-9d1b-4f43-9d4e-d4af4a18396a",
+              "adult": false,
+              "badges": [
+                {
+                  "payload": {
+                    "text": {
+                      "value": "–42%",
+                      "color": {
+                        "dark": "#FFFFFF",
+                        "light": "#FFFFFF"
+                      }
+                    },
+                    "background_color": {
+                      "dark": "#029154",
+                      "light": "#029154"
+                    },
+                    "type": "text_based"
+                  },
+                  "meta": {
+                    "type": "price_discount"
+                  }
+                }
+              ],
+              "in_stock": 9999,
+              "shipping_type": "all"
+            },
+            {
+              "id": "e2ab67ed-c392-4dee-9ad1-ea9c4a886117",
+              "title": "\"METRO PROFESSIONAL\" Тарелка обеденная 30x30см",
+              "price": "8062 ₸",
+              "decimal_price": "8062",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/14667178/16bd278cde18696039c53346ea76d3ae/{w}x{h}",
+                  "scale": "aspect_fit"
+                }
+              ],
+              "public_id": "e2ab67ed-c392-4dee-9ad1-ea9c4a886117",
+              "adult": false,
+              "badges": [],
+              "in_stock": 9999,
+              "shipping_type": "all"
+            }
+          ],
+          "show_more": {
+            "title": "Показать еще"
+          },
+          "available_to": "2026-01-03T20:30:00+05:00",
+          "delivery": {
+            "text": "60 – 90 мин"
+          },
+          "analytics": "CgQIF0gCCg8IFBoLbWV0cm9famR3a2YKDwhpGgttZXRyb19jeHFmNwoOCBUaCtCc0LXRgtGA0L4KBAgPKAQKBQgWEgEBCgUIExIBAAoFCCESAQkKBQgiEgEFCikISRol0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8g0LTQvtGB0YLQsNCy0LrQsAouCEiCASkKEWRlbGl2ZXJ5X2R1cmF0aW9uEhQ2MOKAieKAk+KAiTkwINC80LjQvQoYCGMaFDYw4oCJ4oCT4oCJOTAg0LzQuNC9ChYIYhoS0JDQstGC0L7RgNGB0LrQsNGP",
+          "lower_meta": [
+            {
+              "payload": {
+                "text": {
+                  "value": "60 – 90 мин",
+                  "color": {
+                    "light": "#999588",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            }
+          ],
+          "chips": [
+            {
+              "payload": {
+                "text": {
+                  "value": "Бесплатная доставка",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "pf_changs",
+          "title": "P.F. Chang’s Ala-Park",
+          "brand": {
+            "slug": "pfchangs_alapark_kz"
+          },
+          "business": "restaurant",
+          "available": true,
+          "picture": {
+            "url": "/images/14921544/c174b0380233c08c280c406167b9b262-{w}x{h}.jpg",
+            "ratio": 1.33
+          },
+          "tags": [
+            {
+              "title": "Японская"
+            },
+            {
+              "title": "Китайская"
+            },
+            {
+              "title": "Ланчи"
+            },
+            {
+              "title": "Суши"
+            },
+            {
+              "title": "Вок"
+            },
+            {
+              "title": "Курица"
+            }
+          ],
+          "price_category": {
+            "title": "₸₸"
+          },
+          "items": [
+            {
+              "id": "3023943560",
+              "title": "Mongolian beef standart lunch",
+              "price": "5900 ₸",
+              "decimal_price": "5900",
+              "weight": "220 г",
+              "parent_category_id": "5004377189",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "/images/14904645/1837d82713a4115a182193dda7debe48-{w}x{h}.jpeg"
+                }
+              ],
+              "public_id": "cfce3d00-6b7d-4995-947a-39cc425402db",
+              "adult": false,
+              "badges": [],
+              "shipping_type": "all",
+              "has_required_option_groups": true
+            },
+            {
+              "id": "3023943576",
+              "title": "Mongolian chicken lunch",
+              "price": "3700 ₸",
+              "decimal_price": "3700",
+              "weight": "280 г",
+              "parent_category_id": "5004377189",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "/images/14586256/dd8b418922c54b999e93f42db23c00a4-{w}x{h}.jpeg"
+                }
+              ],
+              "public_id": "1ba4f989-578f-4860-8a94-245f666664c8",
+              "adult": false,
+              "badges": [],
+              "shipping_type": "all",
+              "has_required_option_groups": true
+            }
+          ],
+          "available_to": "2026-01-03T23:00:00+05:00",
+          "delivery": {
+            "text": "40 – 50 мин"
+          },
+          "analytics": "CgQIF0gCCg0IFBoJcGZfY2hhbmdzChcIaRoTcGZjaGFuZ3NfYWxhcGFya19regobCBUaF1AuRi4gQ2hhbmfigJlzIEFsYS1QYXJrCgQIDygBCgUIFhIBAQoFCBMSAQAKBQghEgEKCgUIIhIBAgopCEkaJdCR0LXRgdC/0LvQsNGC0L3QsNGPINC00L7RgdGC0LDQstC60LAKRAhIggETCgZyYXRpbmcSCTQuOCAoMTA0KYIBKQoRZGVsaXZlcnlfZHVyYXRpb24SFDQw4oCJ4oCT4oCJNTAg0LzQuNC9ChgIYxoUNDDigInigJPigIk1MCDQvNC40L0KVAhiGhDQr9C/0L7QvdGB0LrQsNGPGhLQmtC40YLQsNC50YHQutCw0Y8aCtCb0LDQvdGH0LgaCNCh0YPRiNC4GgbQktC+0LoaDNCa0YPRgNC40YbQsA==",
+          "lower_meta": [
+            {
+              "payload": {
+                "text": {
+                  "value": "40 – 50 мин",
+                  "color": {
+                    "light": "#999588",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            },
+            {
+              "payload": {
+                "icon": {
+                  "type": "colored_icon",
+                  "icon": {
+                    "color": {
+                      "light": "#21201F",
+                      "dark": "#E0DEDA"
+                    },
+                    "url": "asset://rating_star"
+                  }
+                },
+                "text": {
+                  "value": "4.8 (104)",
+                  "color": {
+                    "light": "#21201F",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            }
+          ],
+          "chips": [
+            {
+              "payload": {
+                "text": {
+                  "value": "Бесплатная доставка",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "astore",
+          "title": "A-store",
+          "brand": {
+            "slug": "astore_alma-ata"
+          },
+          "business": "shop",
+          "available": true,
+          "picture": {
+            "url": "https://eda.yandex/images/1327512/ed54196fbf211afdef19be653ef350f0.png",
+            "ratio": 1.33
+          },
+          "tags": [
+            {
+              "title": "Авторская"
+            }
+          ],
+          "price_category": {
+            "title": "₸₸"
+          },
+          "items": [
+            {
+              "id": "921baaa0-70a7-4e34-b7f6-1d25f4586879",
+              "title": "Лапша Доширак Сытный обед Курица 110 г.",
+              "price": "864 ₸",
+              "decimal_price": "864",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/14835768/63400ec13b45b12771bd5d38e7d870d6/{w}x{h}",
+                  "scale": "aspect_fit"
+                }
+              ],
+              "public_id": "921baaa0-70a7-4e34-b7f6-1d25f4586879",
+              "adult": false,
+              "badges": [],
+              "in_stock": 9999,
+              "shipping_type": "all"
+            }
+          ],
+          "available_to": "2026-01-03T21:30:00+05:00",
+          "delivery": {
+            "text": "35 – 45 мин"
+          },
+          "analytics": "CgQIF0gCCgoIFBoGYXN0b3JlChMIaRoPYXN0b3JlX2FsbWEtYXRhCgsIFRoHQS1zdG9yZQoECA8oBAoFCBYSAQEKBQgTEgEACgUIIRIBCwoFCCISAQEKKQhJGiXQkdC10YHQv9C70LDRgtC90LDRjyDQtNC+0YHRgtCw0LLQutCwCi4ISIIBKQoRZGVsaXZlcnlfZHVyYXRpb24SFDM14oCJ4oCT4oCJNDUg0LzQuNC9ChgIYxoUMzXigInigJPigIk0NSDQvNC40L0KFghiGhLQkNCy0YLQvtGA0YHQutCw0Y8=",
+          "lower_meta": [
+            {
+              "payload": {
+                "text": {
+                  "value": "35 – 45 мин",
+                  "color": {
+                    "light": "#999588",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            }
+          ],
+          "chips": [
+            {
+              "payload": {
+                "text": {
+                  "value": "Бесплатная доставка",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "aptekaplyus",
+          "title": "АПТЕКАПЛЮС",
+          "brand": {
+            "slug": "aptekaplus"
+          },
+          "business": "shop",
+          "available": true,
+          "picture": {
+            "url": "https://eda.yandex/images/14440961/4c9170ca656b8e003d0cb319290d939c.png",
+            "ratio": 1.33
+          },
+          "tags": [],
+          "price_category": {
+            "title": "₸₸"
+          },
+          "items": [
+            {
+              "id": "6a6e43a2-d5c8-43e0-86e4-706a4a9cb144",
+              "title": "ФРУТО НЯНЯ Пюре полноценный обед индейка/овощи 100гр",
+              "price": "740 ₸",
+              "decimal_price": "740",
+              "parent_category_id": "",
+              "search_type": "menu",
+              "gallery": [
+                {
+                  "url": "https://avatars.mds.yandex.net/get-eda/14046028/6cc52321620d187d383d5f2125e31eb0/{w}x{h}",
+                  "scale": "aspect_fill"
+                }
+              ],
+              "public_id": "6a6e43a2-d5c8-43e0-86e4-706a4a9cb144",
+              "adult": false,
+              "badges": [],
+              "in_stock": 14,
+              "shipping_type": "all"
+            }
+          ],
+          "available_to": "2026-01-03T19:30:00+05:00",
+          "delivery": {
+            "text": "35 – 45 мин"
+          },
+          "analytics": "CgQIF0gCCg8IFBoLYXB0ZWthcGx5dXMKDghpGgphcHRla2FwbHVzChgIFRoU0JDQn9Ci0JXQmtCQ0J/Qm9Cu0KEKBAgPKAQKBQgWEgEBCgUIExIBAAoFCCESAQwKBQgiEgEBCikISRol0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8g0LTQvtGB0YLQsNCy0LrQsAouCEiCASkKEWRlbGl2ZXJ5X2R1cmF0aW9uEhQzNeKAieKAk+KAiTQ1INC80LjQvQoYCGMaFDM14oCJ4oCT4oCJNDUg0LzQuNC9",
+          "lower_meta": [
+            {
+              "payload": {
+                "text": {
+                  "value": "35 – 45 мин",
+                  "color": {
+                    "light": "#999588",
+                    "dark": "#F3F0E7"
+                  }
+                },
+                "type": "info"
+              }
+            }
+          ],
+          "chips": [
+            {
+              "payload": {
+                "text": {
+                  "value": "Бесплатная доставка",
+                  "color": {
+                    "dark": "#48C600",
+                    "light": "#239808"
+                  }
+                },
+                "background_color": {
+                  "dark": "#48C6001A",
+                  "light": "#2398081A"
+                },
+                "type": "text_based"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "adult_dialog": {
+    "title": "Вам уже есть 21 год?",
+    "text": "",
+    "description": "Подтвердите свой возраст, чтобы заказывать товары для взрослых. ",
+    "accept_button_text": "Да, мне есть 21 год",
+    "decline_button_text": "Нет"
+  },
+  "analytics": "CgQIF0gBCgwIGBoI0L7QsdC10LQKKAgZGiQxNzY3NDQzMjU0MTQ2MDY3LTMyNDYwOTAzNDM3OTMzNzUwNjcKLAhkGijQndCw0LnQtNC10L3QviAxMyDRgNC10LfRg9C70YzRgtCw0YLQvtCyCtUBCGYaB2FsbDphbGwaEWNhcm91c2VyX3NvcnRzX2lkGh1xdWlja2ZpbHRlcjpzZWFyY2hfcmVzdGF1cmFudBoXcXVpY2tmaWx0ZXI6c2VhcmNoX3Nob3AaDGFsbF9wcm9tb19pZBoecXVpY2tmaWx0ZXI6c2VhcmNoX3doZXJlX3RvX2dvGhNncm91cDpyYXRpbmdfYnV0dG9uGhtxdWlja2ZpbHRlcjpzZWFyY2hfbm9fc3VyZ2UaHXF1aWNrZmlsdGVyOnNlYXJjaF90b3BfcmF0aW5nCuIBCGcaHXF1aWNrZmlsdGVyOnNlYXJjaF9yZXN0YXVyYW50GhdxdWlja2ZpbHRlcjpzZWFyY2hfc2hvcBoecXVpY2tmaWx0ZXI6c2VhcmNoX3doZXJlX3RvX2dvGhtxdWlja2ZpbHRlcjpzZWFyY2hfbm9fc3VyZ2UaHXF1aWNrZmlsdGVyOnNlYXJjaF90b3BfcmF0aW5nGgxhbGxfcHJvbW9faWQaHXF1aWNrZmlsdGVyOnNlYXJjaF9yYXRpbmdfNF85Gh1xdWlja2ZpbHRlcjpzZWFyY2hfcmF0aW5nXzRfNwoRCB1SDQoECB4gAQoFCCASAQ0KBQgbEgENCgUIHBIBDQoECCdYAQ==",
+  "currency": {
+    "code": "KZT",
+    "sign": "₸",
+    "template": "$VALUE$ $SIGN$$CURRENCY$",
+    "text": "тенге"
+  }
+}

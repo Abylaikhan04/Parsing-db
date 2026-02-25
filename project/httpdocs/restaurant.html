@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Детали заведения</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:1rem;background:#f8f9fa;color:#222}
+    .container{max-width:900px;margin:0 auto;background:#fff;padding:1rem;border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,0.08)}
+    .hero{display:flex;gap:1rem}
+    .hero img{width:320px;height:220px;object-fit:cover;border-radius:8px}
+    .meta{flex:1}
+    h1{margin:0 0 .5rem}
+    .cuisines{margin-top:.5rem}
+    .menu{margin-top:1rem}
+    .dish{display:flex;justify-content:space-between;padding:.75rem;border-bottom:1px solid #eee}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div id="content">Загрузка...</div>
+  </div>
+
+  <script>
+    const PLACEHOLDER = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400"><rect width="100%" height="100%" fill="#f3f4f6"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#9ca3af" font-family="Arial" font-size="24">Фото недоступно</text></svg>');
+
+    function getParam(name){
+      const u = new URL(location.href);
+      return u.searchParams.get(name);
+    }
+
+    async function load() {
+      const id = getParam('id');
+      const el = document.getElementById('content');
+      if (!id) { el.innerHTML = '<p>Не указан id заведения</p>'; return; }
+      try {
+        const res = await fetch('/api/restaurant_details.php?id=' + encodeURIComponent(id));
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const payload = await res.json();
+        if (payload.error) { el.innerHTML = '<p>'+payload.error+'</p>'; return; }
+        const r = payload.restaurant;
+        const menu = payload.menu || [];
+        const img = r.image_url || r.img_url || '';
+
+        el.innerHTML = `
+          <div class="hero">
+            <div><img src="${img || PLACEHOLDER}" alt="${escapeHtml(r.name)}" onerror="this.onerror=null;this.src='${PLACEHOLDER}'"></div>
+            <div class="meta">
+              <h1>${escapeHtml(r.name)}</h1>
+              <div>${escapeHtml(r.address || '')}</div>
+              <div style="margin-top:.5rem; color:#666">Телефон: ${escapeHtml(r.phone || '')}</div>
+              <div class="cuisines">Кухни: ${Array.isArray(r.cuisines) ? r.cuisines.map(c=>escapeHtml(c)).join(', ') : escapeHtml(r.cuisines || '')}</div>
+            </div>
+          </div>
+          <section class="menu">
+            <h2>Меню</h2>
+            ${menu.length ? menu.map(d => `<div class="dish"><div>${escapeHtml(d.name)}</div><div>${d.price ? Number(d.price).toLocaleString() + ' ₸' : ''}</div></div>`).join('') : '<p>Меню не найдено.</p>'}
+          </section>
+        `;
+      } catch (err) {
+        console.error(err);
+        el.innerHTML = '<p>Ошибка загрузки данных</p>';
+      }
+    }
+
+    function escapeHtml(s) { if (s==null) return ''; return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+
+    load();
+  </script>
+</body>
+</html>

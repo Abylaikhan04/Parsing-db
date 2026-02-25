@@ -1,0 +1,3 @@
+restaurant_id,name,address,platform,url,status,notes,search_wolt,search_yandex,search_glovo
+299,"ЛАГМАН ЦЕНТР ""Ас-Казан"" Саина-Жандосова","ул. Жандосова 186, Алматы",wolt,https://wolt.com/ru/kaz/almaty/restaurant/as-qazan-zhandosov,ready,,, , 
+365,"Tabuko - доставка суши и пиццы","улица Рыскулбекова 28/4, Алматы",wolt,https://wolt.com/ru/kaz/almaty/restaurant/tabuko1,ready,,, , 

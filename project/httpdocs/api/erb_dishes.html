@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блюда - Единый Реестр Блюд</title>
+    <link rel="stylesheet" href="erb_styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="erb_main.html" class="logo">Restor-1</a>
+            
+            <nav class="nav-links">
+                <a href="erb_cuisines.html" class="nav-link">Единый Реестр Блюд</a>
+                <a href="index.php" class="nav-link">Заведения</a>
+            </nav>
+
+            <div class="header-actions">
+                <select class="language-selector" onchange="changeLanguage(this.value)">
+                    <option value="ru">Русский</option>
+                    <option value="kz">Қазақша</option>
+                    <option value="en">English</option>
+                </select>
+                <a href="registr_login/Registr_login_profile_mainPage.html" class="btn-login">Войти</a>
+                <a href="registr_login/Registr_login_profile_mainPage.html" class="btn-register">Регистрация</a>
+                <a href="registr_login/user_profile.html" class="btn-profile">Личный кабинет</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="page-header">
+            <a href="erb_cuisines.html" class="back-button">
+                ← Назад к кухням
+            </a>
+            <h1 class="page-title" id="cuisineTitle">Узбекская кухня</h1>
+        </div>
+
+        <!-- Loading State -->
+        <div id="loadingState" style="text-align: center; padding: 40px; display: none;">
+            <p style="font-size: 18px; color: var(--text-medium);">Загрузка блюд...</p>
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState" style="text-align: center; padding: 40px; display: none;">
+            <p style="font-size: 18px; color: var(--text-medium);">Блюда не найдены для этой кухни.</p>
+        </div>
+
+        <!-- Dishes Grid -->
+        <div class="dishes-grid" id="dishesGrid">
+            <!-- Dishes will be loaded here dynamically -->
+        </div>
+    </main>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const cuisineName = urlParams.get('cuisine') || 'Узбекская кухня';
+        const cuisineCode = urlParams.get('code') || 'UZ';
+
+        // Установим заголовок
+        document.getElementById('cuisineTitle').textContent = cuisineName;
+        document.title = `${cuisineName} - Единый Реестр Блюд`;
+
+        function changeLanguage(lang) {
+            console.log('Language changed to:', lang);
+        }
+
+        function goToDishDetail(dishId, dishName) {
+            window.location.href = `erb_dish_detail.html?id=${dishId}&name=${encodeURIComponent(dishName)}`;
+        }
+
+        // Загрузка блюд
+        async function loadDishes() {
+            const loadingState = document.getElementById('loadingState');
+            const emptyState = document.getElementById('emptyState');
+            const dishesGrid = document.getElementById('dishesGrid');
+
+            loadingState.style.display = 'block';
+            emptyState.style.display = 'none';
+            dishesGrid.innerHTML = '';
+
+            try {
+                const response = await fetch(`api/erb_load_dishes.php?cuisine=${encodeURIComponent(cuisineName)}`);
+                const data = await response.json();
+
+                loadingState.style.display = 'none';
+
+                if (data.success && data.dishes && data.dishes.length > 0) {
+                    data.dishes.forEach(dish => {
+                        const dishCard = createDishCard(dish);
+                        dishesGrid.appendChild(dishCard);
+                    });
+                } else {
+                    emptyState.style.display = 'block';
+                }
+            } catch (error) {
+                console.error('Error loading dishes:', error);
+                loadingState.style.display = 'none';
+                emptyState.style.display = 'block';
+            }
+        }
+
+        function createDishCard(dish) {
+            const card = document.createElement('a');
+            card.href = `erb_dish_detail.html?id=${dish.id}&name=${encodeURIComponent(dish.name)}`;
+            card.className = 'dish-card';
+
+            // Определим изображение
+            let imageUrl = dish.image_url || '';
+            if (!imageUrl || imageUrl === 'NULL' || imageUrl === '') {
+                imageUrl = 'https://via.placeholder.com/320x240/e5e7eb/6b7280?text=' + encodeURIComponent(dish.name);
+            }
+
+            card.innerHTML = `
+                <img src="${imageUrl}" alt="${dish.name}" class="dish-image" 
+                     onerror="this.src='https://via.placeholder.com/320x240/e5e7eb/6b7280?text=${encodeURIComponent(dish.name)}'">
+                <div class="dish-content">
+                    <h3 class="dish-name">${dish.name}</h3>
+                    <p class="dish-category">${dish.category || cuisineName}</p>
+                    <span class="dish-badge">${cuisineCode}</span>
+                </div>
+            `;
+
+            return card;
+        }
+
+        // Загружаем блюда при загрузке страницы
+        loadDishes();
+    </script>
+</body>
+</html>

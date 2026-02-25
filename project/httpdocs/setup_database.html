@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Настройка базы данных - Restor-1</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            max-width: 800px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #21a038;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .subtitle {
+            color: #6b7280;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+        .step {
+            background: #f5f7fb;
+            border-left: 4px solid #21a038;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+        }
+        .step h3 {
+            color: #111827;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+        .step p {
+            color: #6b7280;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+        .btn {
+            display: inline-block;
+            background: #21a038;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            margin-top: 1rem;
+        }
+        .btn:hover {
+            background: #1b8030;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(33, 160, 56, 0.4);
+        }
+        .btn-secondary {
+            background: #3865f7;
+        }
+        .btn-secondary:hover {
+            background: #2651e0;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        .feature {
+            text-align: center;
+            padding: 1rem;
+            background: white;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+        }
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+        .feature-text {
+            color: #111827;
+            font-weight: 600;
+        }
+        .result {
+            background: #e8f5e9;
+            border: 2px solid #21a038;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            display: none;
+        }
+        .result.show {
+            display: block;
+        }
+        .result h3 {
+            color: #1b8030;
+            margin-bottom: 1rem;
+        }
+        .result pre {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🍽️ Настройка базы данных Restor-1</h1>
+        <p class="subtitle">Заполните базу данных тестовыми блюдами и ресторанами в стиле Yandex-Eda</p>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🍕</div>
+                <div class="feature-text">27 блюд</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🏪</div>
+                <div class="feature-text">7 кухонь</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">💰</div>
+                <div class="feature-text">Реальные цены</div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🎨</div>
+                <div class="feature-text">Красивые карточки</div>
+            </div>
+        </div>
+
+        <div class="step">
+            <h3>📦 Что будет добавлено:</h3>
+            <p><strong>Кухни:</strong> Европейская, Итальянская, Японская, Азиатская, Кавказская, Американская, Узбекская</p>
+            <p><strong>Блюда:</strong> Цезарь, Паста Карбонара, Стейк, Пицца Маргарита, Филадельфия, Хачапури, Бургер, Плов и другие популярные блюда</p>
+            <p><strong>Цены:</strong> Автоматически привязываются к существующим ресторанам в БД</p>
+        </div>
+
+        <div class="step">
+            <h3>⚠️ Важно:</h3>
+            <p>Скрипт НЕ удаляет существующие данные. Он только добавляет новые блюда или обновляет описания существующих.</p>
+        </div>
+
+        <button class="btn" onclick="populateDatabase()">
+            🚀 Заполнить базу данных
+        </button>
+
+        <button class="btn btn-secondary" onclick="window.location.href='../registr_login/Registr_login_profile_mainPage.html'">
+            👀 Посмотреть результат
+        </button>
+
+        <div id="result" class="result">
+            <h3>Результат:</h3>
+            <pre id="resultText"></pre>
+        </div>
+    </div>
+
+    <script>
+        async function populateDatabase() {
+            const btn = event.target;
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '⏳ Загрузка...';
+            btn.disabled = true;
+
+            try {
+                const response = await fetch('../api/populate_test_data.php');
+                const data = await response.json();
+                
+                const resultDiv = document.getElementById('result');
+                const resultText = document.getElementById('resultText');
+                
+                resultDiv.classList.add('show');
+                resultText.textContent = JSON.stringify(data, null, 2);
+                
+                if (data.success) {
+                    btn.innerHTML = '✅ Успешно заполнено!';
+                    btn.style.background = '#16a34a';
+                    
+                    // Показываем сообщение об успехе
+                    setTimeout(() => {
+                        if (confirm('База данных успешно заполнена! Хотите посмотреть результат?')) {
+                            window.location.href = '../registr_login/Registr_login_profile_mainPage.html';
+                        }
+                    }, 1000);
+                } else {
+                    btn.innerHTML = '❌ Ошибка';
+                    btn.style.background = '#e53e3e';
+                    btn.disabled = false;
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                const resultDiv = document.getElementById('result');
+                const resultText = document.getElementById('resultText');
+                
+                resultDiv.classList.add('show');
+                resultText.textContent = 'Ошибка: ' + error.message;
+                
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+            }
+        }
+    </script>
+</body>
+</html>

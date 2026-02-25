@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Инструкция по запуску сервера</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        .error-box {
+            background: #fee;
+            border-left: 4px solid #f44;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .solution {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .code {
+            background: #2d3748;
+            color: #68d391;
+            padding: 15px;
+            border-radius: 6px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            margin: 10px 0;
+        }
+        .step {
+            margin: 20px 0;
+            padding: 15px;
+            background: #f7fafc;
+            border-radius: 6px;
+        }
+        .step-number {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background: #667eea;
+            color: white;
+            text-align: center;
+            line-height: 30px;
+            border-radius: 50%;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            margin: 10px 10px 10px 0;
+            cursor: pointer;
+            border: none;
+            font-size: 16px;
+        }
+        .btn:hover {
+            background: #5568d3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚨 Ошибка: ERR_CONNECTION_REFUSED</h1>
+        <p style="color: #718096; font-size: 18px;">Локальный сервер не запущен</p>
+
+        <div class="error-box">
+            <strong>Что произошло:</strong><br>
+            Браузер не может подключиться к localhost, потому что веб-сервер не работает.
+        </div>
+
+        <div class="solution">
+            <h2>✅ Решение (3 простых шага)</h2>
+            
+            <div class="step">
+                <span class="step-number">1</span>
+                <strong>Откройте командную строку</strong>
+                <ul>
+                    <li>Нажмите <kbd>Win + R</kbd></li>
+                    <li>Введите: <code>cmd</code></li>
+                    <li>Нажмите Enter</li>
+                </ul>
+            </div>
+
+            <div class="step">
+                <span class="step-number">2</span>
+                <strong>Перейдите в папку проекта</strong>
+                <div class="code">cd C:\Users\nurik\Downloads\15.12 14_42\httpdocs</div>
+                <button class="btn" onclick="copyToClipboard('cd C:\\Users\\nurik\\Downloads\\15.12 14_42\\httpdocs')">📋 Копировать команду</button>
+            </div>
+
+            <div class="step">
+                <span class="step-number">3</span>
+                <strong>Запустите сервер</strong>
+                <div class="code">python -m http.server 8000</div>
+                <button class="btn" onclick="copyToClipboard('python -m http.server 8000')">📋 Копировать команду</button>
+            </div>
+
+            <div style="margin-top: 30px; text-align: center;">
+                <p style="font-size: 18px; color: #4caf50;">✓ Сервер запустится на <strong>http://localhost:8000</strong></p>
+                <a href="http://localhost:8000/test_erb_flow.html" class="btn" target="_blank">🧪 Открыть тестовую страницу</a>
+                <a href="http://localhost:8000/registr_login/Registr_login_profile_mainPage.html" class="btn" target="_blank">🏠 Открыть главную</a>
+            </div>
+        </div>
+
+        <div class="warning">
+            <strong>⚠️ ВАЖНО:</strong><br>
+            Python сервер НЕ выполняет PHP код! Для работы API (erb_load_cuisines.php, erb_load_dishes.php) нужен PHP сервер.
+            
+            <h3 style="margin-top: 15px;">Для полной работы установите:</h3>
+            <ul>
+                <li><strong>OpenServer</strong> (рекомендуется) - <a href="https://ospanel.io/" target="_blank">ospanel.io</a></li>
+                <li><strong>XAMPP</strong> - <a href="https://www.apachefriends.org/" target="_blank">apachefriends.org</a></li>
+            </ul>
+        </div>
+
+        <hr style="margin: 30px 0; border: none; border-top: 1px solid #e2e8f0;">
+
+        <h2>🎯 Альтернативный способ</h2>
+        <p>Дважды кликните на файл:</p>
+        <div class="code">C:\Users\nurik\Downloads\15.12 14_42\start_server.bat</div>
+        <button class="btn" onclick="openBatFile()">📂 Открыть папку с файлом</button>
+    </div>
+
+    <script>
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                alert('✓ Команда скопирована в буфер обмена!\n\nВставьте её в командную строку (Ctrl+V)');
+            }).catch(err => {
+                prompt('Скопируйте эту команду:', text);
+            });
+        }
+
+        function openBatFile() {
+            alert('Откройте проводник Windows и перейдите в папку:\nC:\\Users\\nurik\\Downloads\\15.12 14_42\\\n\nНайдите файл start_server.bat и дважды кликните на него');
+        }
+
+        // Проверка доступности сервера
+        function checkServer() {
+            fetch('http://localhost:8000')
+                .then(() => {
+                    document.body.innerHTML = `
+                        <div class="container" style="text-align: center;">
+                            <h1 style="color: #4caf50;">✓ Сервер работает!</h1>
+                            <p style="font-size: 24px; margin: 30px 0;">Переходим к тестированию...</p>
+                            <a href="http://localhost:8000/test_erb_flow.html" class="btn" style="font-size: 20px;">🧪 Открыть тесты</a>
+                            <a href="http://localhost:8000/registr_login/Registr_login_profile_mainPage.html" class="btn" style="font-size: 20px;">🏠 Главная страница</a>
+                        </div>
+                    `;
+                })
+                .catch(() => {
+                    setTimeout(checkServer, 2000);
+                });
+        }
+
+        // Автоматическая проверка каждые 2 секунды
+        setTimeout(checkServer, 2000);
+    </script>
+</body>
+</html>

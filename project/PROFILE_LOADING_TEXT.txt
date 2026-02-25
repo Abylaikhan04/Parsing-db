@@ -1,0 +1,89 @@
+ТЕКСТ ДЛЯ СТРАНИЦЫ ЗАГРУЗКИ ПРОФИЛЯ
+=====================================
+
+Вариант 1 (короткий):
+⏳ Загружаем ваш профиль...
+
+Вариант 2 (с деталями):
+🔄 Загрузка профиля
+   • Получаем данные пользователя...
+   • Загружаем избранные рестораны...
+   • Подготавливаем отзывы...
+
+Вариант 3 (мотивирующий):
+✨ Готовим ваш персональный профиль...
+   Скоро увидите все ваши любимые места!
+
+Вариант 4 (с анимацией текста):
+Загрузка.
+Загрузка..
+Загрузка...
+
+Вариант 5 (информативный для бизнеса):
+📊 Загружаем данные вашего ресторана...
+   • Информация о заведении
+   • Статистика избранного
+   • Отзывы клиентов
+
+РЕКОМЕНДАЦИИ ПО ИСПОЛЬЗОВАНИЮ:
+================================
+
+1. Для обычных пользователей используйте Вариант 1 или 3
+2. Для бизнес-аккаунтов можно использовать Вариант 5
+3. Добавьте CSS анимацию вращения или пульсации
+4. Время отображения: 0.5-2 секунды (пока идут запросы к API)
+
+CSS ДЛЯ АНИМАЦИИ:
+==================
+
+.loading-spinner {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid var(--primary);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.loading-text {
+    font-size: 1.2rem;
+    color: #718096;
+    margin-top: 1rem;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+HTML ПРИМЕР:
+=============
+
+<div class="loading-container" style="text-align: center; padding: 3rem;">
+    <div class="loading-spinner"></div>
+    <p class="loading-text">⏳ Загружаем ваш профиль...</p>
+</div>
+
+JAVASCRIPT ДЛЯ ДИНАМИЧЕСКОЙ ЗАГРУЗКИ:
+======================================
+
+// Показать загрузку перед вызовом loadProfile()
+function showLoading() {
+    document.querySelector('.profile-content').innerHTML = `
+        <div class="loading-container" style="text-align: center; padding: 3rem;">
+            <div class="loading-spinner"></div>
+            <p class="loading-text">⏳ Загружаем ваш профиль...</p>
+        </div>
+    `;
+}
+
+// В начале скрипта
+showLoading();
+loadProfile(); // затем загружаем реальные данные

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Единый Реестр Блюд - Выберите кухню</title>
+    <link rel="stylesheet" href="erb_styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="erb_main.html" class="logo">Restor-1</a>
+            
+            <nav class="nav-links">
+                <a href="erb_cuisines.html" class="nav-link">Единый Реестр Блюд</a>
+                <a href="index.php" class="nav-link">Заведения</a>
+            </nav>
+
+            <div class="header-actions">
+                <select class="language-selector" onchange="changeLanguage(this.value)">
+                    <option value="ru">Русский</option>
+                    <option value="kz">Қазақша</option>
+                    <option value="en">English</option>
+                </select>
+                <a href="registr_login/Registr_login_profile_mainPage.html" class="btn-login">Войти</a>
+                <a href="registr_login/Registr_login_profile_mainPage.html" class="btn-register">Регистрация</a>
+                <a href="registr_login/user_profile.html" class="btn-profile">Личный кабинет</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="page-header">
+            <a href="erb_main.html" class="back-button">
+                ← Назад к блюдам
+            </a>
+            <h1 class="page-title">Единый Реестр Блюд - Выберите кухню</h1>
+        </div>
+
+        <div class="cuisines-grid" id="cuisinesGrid">
+            <!-- Cuisine cards will be loaded here -->
+            <div class="cuisine-card" onclick="goToDishes('Казахская кухня', 'KZ')">
+                <div class="cuisine-code">KZ</div>
+                <div class="cuisine-name">Казахская кухня</div>
+            </div>
+
+            <div class="cuisine-card" onclick="goToDishes('Узбекская кухня', 'UZ')">
+                <div class="cuisine-code">UZ</div>
+                <div class="cuisine-name">Узбекская кухня</div>
+            </div>
+
+            <div class="cuisine-card" onclick="goToDishes('Турецкая кухня', 'TR')">
+                <div class="cuisine-code">TR</div>
+                <div class="cuisine-name">Турецкая кухня</div>
+            </div>
+
+            <div class="cuisine-card" onclick="goToDishes('Грузинская кухня', 'GE')">
+                <div class="cuisine-code">GE</div>
+                <div class="cuisine-name">Грузинская кухня</div>
+            </div>
+
+            <div class="cuisine-card" onclick="goToDishes('Итальянская кухня', 'IT')">
+                <div class="cuisine-code">IT</div>
+                <div class="cuisine-name">Итальянская кухня</div>
+            </div>
+
+            <div class="cuisine-card" onclick="goToDishes('Японская кухня', 'JP')">
+                <div class="cuisine-code">JP</div>
+                <div class="cuisine-name">Японская кухня</div>
+            </div>
+
+            <div class="cuisine-card" onclick="goToDishes('Китайская кухня', 'CN')">
+                <div class="cuisine-code">CN</div>
+                <div class="cuisine-name">Китайская кухня</div>
+            </div>
+
+            <div class="cuisine-card" onclick="goToDishes('Корейская кухня', 'KR')">
+                <div class="cuisine-code">KR</div>
+                <div class="cuisine-name">Корейская кухня</div>
+            </div>
+
+            <div class="cuisine-card" onclick="goToDishes('Русская кухня', 'RU')">
+                <div class="cuisine-code">RU</div>
+                <div class="cuisine-name">Русская кухня</div>
+            </div>
+
+            <div class="cuisine-card" onclick="goToDishes('Французская кухня', 'FR')">
+                <div class="cuisine-code">FR</div>
+                <div class="cuisine-name">Французская кухня</div>
+            </div>
+
+            <div class="cuisine-card" onclick="goToDishes('Мексиканская кухня', 'MX')">
+                <div class="cuisine-code">MX</div>
+                <div class="cuisine-name">Мексиканская кухня</div>
+            </div>
+
+            <div class="cuisine-card" onclick="goToDishes('Индийская кухня', 'IN')">
+                <div class="cuisine-code">IN</div>
+                <div class="cuisine-name">Индийская кухня</div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function changeLanguage(lang) {
+            console.log('Language changed to:', lang);
+        }
+
+        function goToDishes(cuisineName, cuisineCode) {
+            // Переход на страницу блюд с параметром кухни
+            window.location.href = `erb_dishes.html?cuisine=${encodeURIComponent(cuisineName)}&code=${cuisineCode}`;
+        }
+
+        // Загрузка кухонь из базы данных
+        async function loadCuisines() {
+            try {
+                const response = await fetch('api/erb_load_cuisines.php');
+                const data = await response.json();
+                
+                if (data.success && data.cuisines && data.cuisines.length > 0) {
+                    console.log('Loaded cuisines from database:', data.cuisines);
+                    // Можно динамически отобразить кухни из БД
+                }
+            } catch (error) {
+                console.log('Using static cuisine list');
+            }
+        }
+
+        // Загружаем кухни при загрузке страницы
+        loadCuisines();
+    </script>
+</body>
+</html>

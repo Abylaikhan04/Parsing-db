@@ -1,0 +1,11 @@
+restaurant_id,slug,name,url,platform,status
+1,basta_pasta,"Баста Паста",https://eda.yandex.kz/almaty/r/basta_pasta,yandex,ready
+2,shokoladnitsa,"Шоколадница",https://eda.yandex.kz/almaty/r/shokoladnitsa,yandex,ready
+3,kfc_dostyk,"KFC Достык",https://eda.yandex.kz/almaty/r/kfc_dostyk,yandex,ready
+4,burger_king,"Burger King",https://eda.yandex.kz/almaty/r/burger_king,yandex,ready
+5,pizza_hut,"Pizza Hut",https://eda.yandex.kz/almaty/r/pizza_hut,yandex,ready
+6,dodo_pizza,"Додо Пицца",https://eda.yandex.kz/almaty/r/dodo_pizza,yandex,ready
+7,papa_johns,"Papa John's",https://eda.yandex.kz/almaty/r/papa_johns,yandex,ready
+8,dominos_pizza,"Domino's Pizza",https://eda.yandex.kz/almaty/r/dominos_pizza,yandex,ready
+9,sushi_master,"Суши Мастер",https://eda.yandex.kz/almaty/r/sushi_master,yandex,ready
+10,tanuki,"Тануки",https://eda.yandex.kz/almaty/r/tanuki,yandex,ready
